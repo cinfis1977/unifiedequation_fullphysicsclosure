@@ -1,0 +1,69 @@
+{
+  "J_observed": 41,
+  "builder_mode": "nist_processed_compressed_hdf5_v3",
+  "decode_diagnostics": {
+    "alice": {
+      "raw_unique": [
+        1,
+        2,
+        3
+      ],
+      "setting_encoding": "onehot_bitflag_low2bits"
+    },
+    "alice_invalid_settings": 2,
+    "bob": {
+      "raw_unique": [
+        1,
+        2
+      ],
+      "setting_encoding": "onehot_bitflag_low2bits"
+    },
+    "bob_invalid_settings": 0,
+    "window_mask_uint16": 112
+  },
+  "dropped_invalid": 2,
+  "is_real_data": true,
+  "notes": "Built from processed event/click semantics, not waveform reconstruction.",
+  "observed_counts_complete": true,
+  "observed_payload_hash": "04017ff70cbbf92be88dbad09c6198380e907134255761fa53e6eb45c5edb873",
+  "observed_terms": {
+    "N_0p_apb": 2022,
+    "N_p0_abp": 1882,
+    "N_pp_ab": 3983,
+    "N_pp_apbp": 38
+  },
+  "processing_metadata": {
+    "alice_badSyncInfo_shape": [
+      4,
+      264328
+    ],
+    "alice_bitoffset": 28,
+    "alice_pk": 90,
+    "alice_radius": 4,
+    "aligned_length_used": 203681462,
+    "bob_badSyncInfo_shape": [
+      4,
+      264318
+    ],
+    "bob_bitoffset": 37,
+    "bob_pk": 125,
+    "bob_radius": 5,
+    "raw_array_lengths": {
+      "alice_click": 203681462,
+      "alice_setting": 213469615,
+      "bob_click": 203681462,
+      "bob_setting": 213469608
+    }
+  },
+  "run_id": "02_54_CH_pockel_100kHz.run4.afterTimingfix2.dat.compressed.build",
+  "settings_counts": {
+    "00": 50928270,
+    "01": 50924566,
+    "10": 50912954,
+    "11": 50915670
+  },
+  "source_label": "raw_event_table_builder_v3",
+  "source_path": "C:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\data\\nist\\hdf5\\2015_09_18\\02_54_CH_pockel_100kHz.run4.afterTimingfix2.dat.compressed.build.hdf5",
+  "trials_valid": 203681460,
+  "window": "slots5-7"
+}

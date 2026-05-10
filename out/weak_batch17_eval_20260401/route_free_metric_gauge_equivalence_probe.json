@@ -1,0 +1,86 @@
+{
+  "appearance": [
+    {
+      "point_count": 17,
+      "dL": 0.125,
+      "original_correlation_norm": 0.010581663007522578,
+      "bare_contractive_relative_residual": 0.00011071934028248379,
+      "full_metric_gauge_relative_residual": 1.9801007887731043e-08,
+      "metric_gauge_norm_min": 0.00046133372499618995,
+      "metric_gauge_norm_max": 0.00046811310826756287,
+      "metric_gauge_over_generator_max": 0.002111222634545618
+    },
+    {
+      "point_count": 33,
+      "dL": 0.0625,
+      "original_correlation_norm": 0.014745059320768708,
+      "bare_contractive_relative_residual": 0.00010989055634134672,
+      "full_metric_gauge_relative_residual": 1.0355791959718804e-08,
+      "metric_gauge_norm_min": 0.00046122594372749286,
+      "metric_gauge_norm_max": 0.0004682214649883083,
+      "metric_gauge_over_generator_max": 0.0021117113308828975
+    },
+    {
+      "point_count": 65,
+      "dL": 0.03125,
+      "original_correlation_norm": 0.020695518776178912,
+      "bare_contractive_relative_residual": 0.00010947433269150469,
+      "full_metric_gauge_relative_residual": 5.2692247329534855e-09,
+      "metric_gauge_norm_min": 0.000461172056345004,
+      "metric_gauge_norm_max": 0.0004682756474220518,
+      "metric_gauge_over_generator_max": 0.0021119556974227224
+    },
+    {
+      "point_count": 129,
+      "dL": 0.015625,
+      "original_correlation_norm": 0.02915610781512881,
+      "bare_contractive_relative_residual": 0.00010926575370339946,
+      "full_metric_gauge_relative_residual": 2.6542384218051717e-09,
+      "metric_gauge_norm_min": 0.0004611451162841098,
+      "metric_gauge_norm_max": 0.0004683027424469927,
+      "metric_gauge_over_generator_max": 0.0021120778978672913
+    }
+  ],
+  "disappearance": [
+    {
+      "point_count": 17,
+      "dL": 0.125,
+      "original_correlation_norm": 0.011466526140143724,
+      "bare_contractive_relative_residual": 0.00010262556219175479,
+      "full_metric_gauge_relative_residual": 1.8382023305990857e-08,
+      "metric_gauge_norm_min": 0.00046133372499618995,
+      "metric_gauge_norm_max": 0.00046811310826756287,
+      "metric_gauge_over_generator_max": 0.002111222634545618
+    },
+    {
+      "point_count": 33,
+      "dL": 0.0625,
+      "original_correlation_norm": 0.015977974803729807,
+      "bare_contractive_relative_residual": 0.00010185826215128413,
+      "full_metric_gauge_relative_residual": 9.612777771097825e-09,
+      "metric_gauge_norm_min": 0.00046122594372749286,
+      "metric_gauge_norm_max": 0.0004682214649883083,
+      "metric_gauge_over_generator_max": 0.0021117113308828975
+    },
+    {
+      "point_count": 65,
+      "dL": 0.03125,
+      "original_correlation_norm": 0.022425914102920923,
+      "bare_contractive_relative_residual": 0.00010147291319293072,
+      "full_metric_gauge_relative_residual": 4.890999821876577e-09,
+      "metric_gauge_norm_min": 0.000461172056345004,
+      "metric_gauge_norm_max": 0.0004682756474220518,
+      "metric_gauge_over_generator_max": 0.0021119556974227224
+    },
+    {
+      "point_count": 129,
+      "dL": 0.015625,
+      "original_correlation_norm": 0.03159386060351462,
+      "bare_contractive_relative_residual": 0.00010127980542634293,
+      "full_metric_gauge_relative_residual": 2.4636819568932014e-09,
+      "metric_gauge_norm_min": 0.0004611451162841098,
+      "metric_gauge_norm_max": 0.0004683027424469927,
+      "metric_gauge_over_generator_max": 0.0021120778978672913
+    }
+  ]
+}

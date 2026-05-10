@@ -1,0 +1,82 @@
+{
+  "projectors": {
+    "appearance_idempotency_error": 0.0,
+    "disappearance_idempotency_error": 0.0,
+    "appearance_hermiticity_error": 0.0,
+    "disappearance_hermiticity_error": 0.0
+  },
+  "kernel_shapes": {
+    "M_E": [
+      6,
+      6
+    ],
+    "M_Q": [
+      5,
+      5
+    ],
+    "K_EQ": [
+      6,
+      5
+    ],
+    "Sigma_E": [
+      6,
+      6
+    ],
+    "R_E": [
+      6,
+      6
+    ]
+  },
+  "hermitian_forms": {
+    "M_E_error": 0.0,
+    "M_Q_error": 0.0,
+    "K_EE_error": 0.0,
+    "K_QQ_error": 0.0,
+    "Gamma_E_error": 0.0,
+    "Gamma_Q_error": 0.0,
+    "Sigma_E_error": 1.6821768483863203e-06,
+    "C_app_error": 0.0,
+    "C_dis_error": 0.0
+  },
+  "positive_forms": {
+    "M_E_min_eig": 1.0,
+    "M_Q_min_eig": 1.0,
+    "K_EE_min_eig": 0.0024999999999999944,
+    "K_QQ_min_eig": 0.0046208833866839575,
+    "Gamma_E_min_eig": -1.5217490414519407e-18,
+    "Gamma_Q_min_eig": 0.0046208833866839575,
+    "C_app_min_eig": -5.673093032630336e-23,
+    "C_dis_min_eig": 2.5048395026120624e-23
+  },
+  "skew_forms": {
+    "B_E_skew_error": 0.0,
+    "B_Q_skew_error": 0.0
+  },
+  "transport_norms": {
+    "T_app_norm": 0.0013102814719903684,
+    "T_dis_norm": 0.007347412758083085,
+    "C_x_norm": 1.9516361985972246
+  },
+  "fixed_flavor_pullback": {
+    "H_app_hermiticity_error": 0.0,
+    "H_dis_hermiticity_error": 0.0,
+    "H_app_trace_abs": 1.0587911840678754e-22,
+    "H_dis_trace_abs": 1.6940658945086007e-21,
+    "H_app_norm": 3.9283941956396176e-07,
+    "H_dis_norm": 2.3711370236789723e-05,
+    "app_lindblad_count": 2,
+    "dis_lindblad_count": 4,
+    "app_rate_min": 8.177582090942353e-07,
+    "dis_rate_min": 2.927152162273998e-13,
+    "app_op_norms": [
+      1.0000000000000002,
+      1.0
+    ],
+    "dis_op_norms": [
+      1.0,
+      1.0000000000000002,
+      1.0,
+      1.0
+    ]
+  }
+}

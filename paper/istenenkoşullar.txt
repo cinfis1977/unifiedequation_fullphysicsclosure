@@ -1,0 +1,6 @@
+math completion, 
+math wise foundational form validation,
+full geo/physical math sector by sector(weak and strong for now),
+full geo/physical hook + microphysics math sector by sector(weak and strong for now),
+closed all open circles(when possible),
+AND ALL MODEL FAITHFULL.

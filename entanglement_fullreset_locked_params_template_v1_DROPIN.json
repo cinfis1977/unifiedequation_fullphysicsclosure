@@ -1,0 +1,57 @@
+{
+  "version": "entanglement_fullreset_v1_prelock",
+  "creation_note": "Template only. These values are not paper-facing and must be replaced by a preregistered locked parameter file before any real-data evaluation.",
+  "no_target_run_fit": true,
+  "state_space": {
+    "local_basis": ["0", "up", "down"],
+    "dimension": 9
+  },
+  "solver": {
+    "n_steps": 256,
+    "lambda_max": 1.0,
+    "project_every": 8,
+    "positivity_tol": 1e-10
+  },
+  "source_state": {
+    "alpha_k": 0.7853981633974483,
+    "phi_k": 0.0,
+    "p_mix": 0.0,
+    "p_vac": 0.0,
+    "mix_even_weight": 0.5
+  },
+  "hamiltonian": {
+    "omega_a": 0.0,
+    "omega_b": 0.0,
+    "j_xy": 1.0,
+    "j_z": 0.0,
+    "g_lock_plane": 0.0,
+    "chi_plus": 0.0,
+    "chi_cross": 0.0
+  },
+  "dissipators": {
+    "loss": {
+      "gamma_a_up": 0.0,
+      "gamma_a_down": 0.0,
+      "gamma_b_up": 0.0,
+      "gamma_b_down": 0.0
+    },
+    "common": {
+      "gamma_common": 0.0
+    },
+    "pair": {
+      "gamma_pair": 0.0
+    }
+  },
+  "measurement": {
+    "a": {"theta": 0.0, "phi": 0.0, "eta": 1.0},
+    "ap": {"theta": 1.5707963267948966, "phi": 0.0, "eta": 1.0},
+    "b": {"theta": 0.7853981633974483, "phi": 0.0, "eta": 1.0},
+    "bp": {"theta": -0.7853981633974483, "phi": 0.0, "eta": 1.0}
+  },
+  "geometry": {
+    "q_plus": 0.0,
+    "q_cross": 0.0,
+    "delta_theta": {"a": 0.0, "ap": 0.0, "b": 0.0, "bp": 0.0},
+    "delta_phi": {"a": 0.0, "ap": 0.0, "b": 0.0, "bp": 0.0}
+  }
+}

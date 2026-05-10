@@ -1,0 +1,19 @@
+{
+  "run_id": "NONREAL_WIRING_ONLY",
+  "window": "slots4-8",
+  "is_real_data": false,
+  "source_label": "nonreal_wiring_fixture",
+  "counts": {
+    "N_pp_ab": 220,
+    "N_p0_abp": 40,
+    "N_0p_apb": 35,
+    "N_pp_apbp": 18
+  },
+  "settings_counts": {
+    "00": 1000,
+    "01": 1000,
+    "10": 1000,
+    "11": 1000
+  },
+  "notes": "Non-real fixture for wiring/smoke only. Do not use as evidence."
+}

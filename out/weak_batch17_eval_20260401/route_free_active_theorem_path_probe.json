@@ -1,0 +1,54 @@
+{
+  "canonical_entrypoint": "weak_route_free_active_theorem_path_v1.propagate_intrinsic_route_free_energy_frame_runtime",
+  "canonical_substrate_law": "theta_prime = mu_w * (1 + q^2 + p^2 + (xi_ord - 1)^2) * sin(2 theta)",
+  "source_audit": {
+    "active_module_count": 11,
+    "forbidden_symbol_count": 20,
+    "finding_count": 0,
+    "findings": []
+  },
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "point_count": 9,
+    "L_start": 0.0,
+    "L_end": 2.0,
+    "max_reduced_trace_error": 1.3322676295501878e-15,
+    "max_joint_trace_error": 1.1102230246251565e-15,
+    "max_hermiticity_error": 0.0,
+    "min_reduced_density_eig": 0.0,
+    "min_joint_density_eig": -6.150159473858636e-16,
+    "target_probability_initial": 0.0,
+    "target_probability_final": 0.004907275040637661,
+    "target_probability_min": 0.0,
+    "target_probability_max": 0.004907275040637661,
+    "final_reduced_diag": [
+      0.004907275040637661,
+      0.9919290383423487,
+      0.0031636866170123273
+    ]
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "point_count": 9,
+    "L_start": 0.0,
+    "L_end": 2.0,
+    "max_reduced_trace_error": 6.217248937900877e-15,
+    "max_joint_trace_error": 6.217248937900877e-15,
+    "max_hermiticity_error": 0.0,
+    "min_reduced_density_eig": 0.0,
+    "min_joint_density_eig": -1.430393652953295e-15,
+    "target_probability_initial": 0.9999999999999999,
+    "target_probability_final": 0.9919248212964812,
+    "target_probability_min": 0.9919248212964812,
+    "target_probability_max": 0.9999999999999999,
+    "final_reduced_diag": [
+      0.004907377725250013,
+      0.9919248212964812,
+      0.0031678009782635467
+    ]
+  }
+}

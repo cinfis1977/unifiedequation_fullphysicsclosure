@@ -1,0 +1,239 @@
+{
+  "current_label": "route-free active weak theorem candidate with accepted intrinsic substrate law",
+  "full_physics_closure": false,
+  "benchmark_result": null,
+  "benchmark_ran": false,
+  "canonical_entrypoint": "weak_route_free_active_theorem_path_v1.propagate_intrinsic_route_free_energy_frame_runtime",
+  "source_audit": {
+    "active_module_count": 11,
+    "forbidden_symbol_count": 20,
+    "finding_count": 0,
+    "findings": []
+  },
+  "required_doc_status": {
+    "CLOSURE_ONLY_PROTOCOL.md": true,
+    "WEAK_ROUTE_FREE_ACTIVE_THEOREM_PATH_2026-05-08.md": true,
+    "WEAK_ROUTE_FREE_ACTIVE_THEOREM_STATEMENT_2026-05-08.md": true,
+    "WEAK_ROUTE_FREE_INTRINSIC_SUBSTRATE_ACCEPTANCE_2026-05-08.md": true,
+    "WEAK_ROUTE_FREE_INTRINSIC_SUBSTRATE_DYNAMICS_2026-05-08.md": true,
+    "WEAK_ROUTE_FREE_INTRINSIC_SUBSTRATE_VARIATIONAL_DERIVATION_2026-05-08.md": true,
+    "WEAK_ROUTE_FREE_CONTINUOUS_NONAUTONOMOUS_GKSL_THEOREM_2026-05-08.md": true,
+    "WEAK_ROUTE_FREE_FROZEN_STEP_ERROR_BOUND_2026-05-08.md": true,
+    "WEAK_ROUTE_FREE_LEGACY_QUARANTINE_BOUNDARY_2026-05-08.md": true,
+    "WEAK_ROUTE_FREE_PAPER_FINAL_INSERT_2026-05-08.md": true,
+    "WEAK_ROUTE_FREE_PHYSICAL_UNIT_HANDOFF_AUDIT_2026-05-08.md": true,
+    "WEAK_ROUTE_FREE_PHYSICAL_FEATURE_PULLBACK_FIX_2026-05-08.md": true,
+    "WEAK_ROUTE_FREE_RUNTIME_CORRELATION_SEPARATION_2026-05-08.md": true,
+    "WEAK_ROUTE_FREE_STABLE_LIOUVILLIAN_STEP_2026-05-09.md": true,
+    "WEAK_ROUTE_FREE_NUMERICAL_RUNTIME_STATUS_2026-05-09.md": true
+  },
+  "required_json_status": {
+    "active_path": true,
+    "intrinsic_dynamics": true,
+    "variational": true,
+    "frozen_bound": true,
+    "frozen_refinement": true
+  },
+  "required_probe_status": {
+    "active_path": true,
+    "intrinsic_dynamics": true,
+    "variational": true,
+    "frozen_bound": true,
+    "frozen_refinement": true
+  },
+  "source_hashes": {
+    "weak_route_free_kernel_core_v1.py": {
+      "path": "weak_route_free_kernel_core_v1.py",
+      "exists": true,
+      "mtime_ns": 1778260977000000000,
+      "sha256": "e317f830f7710abee9c7e008e63a2e44c7b39925b50ad1891bc875af7bf298e3"
+    },
+    "weak_route_free_exact_history_kernel_v1.py": {
+      "path": "weak_route_free_exact_history_kernel_v1.py",
+      "exists": true,
+      "mtime_ns": 1778232973000000000,
+      "sha256": "2e7671da5ce480def218384f5fa028b5e21b16fe372259e22b344fc94f5a60db"
+    },
+    "weak_route_free_cp_dilation_v1.py": {
+      "path": "weak_route_free_cp_dilation_v1.py",
+      "exists": true,
+      "mtime_ns": 1778232974000000000,
+      "sha256": "7df665440d2571368c7e5f80992cedaeba9399e51664965b54fadf30170d7710"
+    },
+    "weak_route_free_response_noise_split_v1.py": {
+      "path": "weak_route_free_response_noise_split_v1.py",
+      "exists": true,
+      "mtime_ns": 1778232974000000000,
+      "sha256": "9725a2414554941502a02b7c8cf59222b6588a217b6f2b76cbc0f2f4809f1200"
+    },
+    "weak_route_free_physical_q_covariance_v1.py": {
+      "path": "weak_route_free_physical_q_covariance_v1.py",
+      "exists": true,
+      "mtime_ns": 1778232974000000000,
+      "sha256": "6c394ab615d7c002245c61b530c0c67d666a7dbf199cada131bd3896c78b45d4"
+    },
+    "weak_route_free_energy_frame_cp_helpers_v1.py": {
+      "path": "weak_route_free_energy_frame_cp_helpers_v1.py",
+      "exists": true,
+      "mtime_ns": 1778285321000000000,
+      "sha256": "90d718e8f8d64b1c4de2c6c6fea4940aedb97133458cc0bc47d7b6351fb171d6"
+    },
+    "weak_route_free_energy_frame_cp_v1.py": {
+      "path": "weak_route_free_energy_frame_cp_v1.py",
+      "exists": true,
+      "mtime_ns": 1778232974000000000,
+      "sha256": "15d7095e45bf6a2d09ec5019334580a66f9914a550682b583c78d77b8ba83ecc"
+    },
+    "weak_route_free_energy_frame_auxiliary_reproduction_v1.py": {
+      "path": "weak_route_free_energy_frame_auxiliary_reproduction_v1.py",
+      "exists": true,
+      "mtime_ns": 1778232595000000000,
+      "sha256": "986355d11d33d44e82f673bae33c4726f44c10ea188a936e1d3da2869db92b5f"
+    },
+    "weak_route_free_energy_frame_enlarged_cp_dynamics_v1.py": {
+      "path": "weak_route_free_energy_frame_enlarged_cp_dynamics_v1.py",
+      "exists": true,
+      "mtime_ns": 1778233112000000000,
+      "sha256": "9985ec59add518bdc46b307a1673bcb58cf4ffc54f017c6ebdd8fefc4324442a"
+    },
+    "weak_route_free_energy_frame_runtime_v1.py": {
+      "path": "weak_route_free_energy_frame_runtime_v1.py",
+      "exists": true,
+      "mtime_ns": 1778267066000000000,
+      "sha256": "2951e62f9257c25b61df6d4be54d667d466cf535d2bb818087ee7ac78d54a276"
+    },
+    "weak_route_free_intrinsic_substrate_dynamics_v1.py": {
+      "path": "weak_route_free_intrinsic_substrate_dynamics_v1.py",
+      "exists": true,
+      "mtime_ns": 1778247489000000000,
+      "sha256": "4699ef5f96b7b5aea9ce2584943ffeedd1b7967f0979a53d1b0f9fc7e3a2a831"
+    }
+  },
+  "producer_hashes": {
+    "active_path": {
+      "path": "tmp_route_free_active_theorem_path_probe.py",
+      "exists": true,
+      "mtime_ns": 1778255320000000000,
+      "sha256": "7d185669bd2b0f49dfe1a5b6f309d4528460be4d9e65ce85e2b195882963a15d"
+    },
+    "intrinsic_dynamics": {
+      "path": "tmp_route_free_intrinsic_substrate_dynamics_probe.py",
+      "exists": true,
+      "mtime_ns": 1778247489000000000,
+      "sha256": "19fb9f6d47a7b9cb9206796aa865b1ba5f13616aa8a8df9ca86c51317a892ac1"
+    },
+    "variational": {
+      "path": "tmp_route_free_intrinsic_substrate_variational_probe.py",
+      "exists": true,
+      "mtime_ns": 1778253468000000000,
+      "sha256": "6161da86e88220ed52a2783cfc819d718d10f8e67451bc9077587a3d5e48c864"
+    },
+    "frozen_bound": {
+      "path": "tmp_route_free_frozen_step_bound_probe.py",
+      "exists": true,
+      "mtime_ns": 1778255919000000000,
+      "sha256": "e9118e9b487439fdde15d3c7eb8972f474588c0f7b47c21e227f34ac8846a240"
+    },
+    "frozen_refinement": {
+      "path": "tmp_route_free_frozen_step_refinement_probe.py",
+      "exists": true,
+      "mtime_ns": 1778256157000000000,
+      "sha256": "d2530722322b91175dbca6db98d08a2dbe0bc147da810d914093cbbb0ef121ba"
+    }
+  },
+  "artifact_hashes": {
+    "active_path": {
+      "path": "out\\weak_batch17_eval_20260401\\route_free_active_theorem_path_probe.json",
+      "exists": true,
+      "mtime_ns": 1778285688000000000,
+      "sha256": "2deb63e4137c4c5ed3e0dc455fc64cdbac20ef4275175f18d8645e7fbdfa7f80"
+    },
+    "intrinsic_dynamics": {
+      "path": "out\\weak_batch17_eval_20260401\\route_free_intrinsic_substrate_dynamics_probe.json",
+      "exists": true,
+      "mtime_ns": 1778285703000000000,
+      "sha256": "34ea0f867592d10c97076b9a65792284162d420987bef860b4ffb8dcd848d880"
+    },
+    "variational": {
+      "path": "out\\weak_batch17_eval_20260401\\route_free_intrinsic_substrate_variational_probe.json",
+      "exists": true,
+      "mtime_ns": 1778253871000000000,
+      "sha256": "4a64932bea32ef2e0fb472efce7df4f6e738a3d227aaf1fd6c82fa6eb0f2fef5"
+    },
+    "frozen_bound": {
+      "path": "out\\weak_batch17_eval_20260401\\route_free_frozen_step_bound_probe.json",
+      "exists": true,
+      "mtime_ns": 1778286397000000000,
+      "sha256": "310921c55581306fb4df71e83f1c431f8a7e68d23a185c9ee65b0c700a8876bc"
+    },
+    "frozen_refinement": {
+      "path": "out\\weak_batch17_eval_20260401\\route_free_frozen_step_refinement_probe.json",
+      "exists": true,
+      "mtime_ns": 1778287315000000000,
+      "sha256": "22a99b7b01334bbf65784feb48b107760d166e082faaae766a5dcd68e15a0a81"
+    }
+  },
+  "artifact_freshness": {
+    "active_path": {
+      "artifact": "active_path",
+      "artifact_path": "out\\weak_batch17_eval_20260401\\route_free_active_theorem_path_probe.json",
+      "artifact_exists": true,
+      "artifact_mtime_ns": 1778285688000000000,
+      "newest_source_mtime_ns": 1778285321000000000,
+      "is_fresh": true,
+      "missing_sources": [],
+      "source_count": 12
+    },
+    "intrinsic_dynamics": {
+      "artifact": "intrinsic_dynamics",
+      "artifact_path": "out\\weak_batch17_eval_20260401\\route_free_intrinsic_substrate_dynamics_probe.json",
+      "artifact_exists": true,
+      "artifact_mtime_ns": 1778285703000000000,
+      "newest_source_mtime_ns": 1778285321000000000,
+      "is_fresh": true,
+      "missing_sources": [],
+      "source_count": 12
+    },
+    "variational": {
+      "artifact": "variational",
+      "artifact_path": "out\\weak_batch17_eval_20260401\\route_free_intrinsic_substrate_variational_probe.json",
+      "artifact_exists": true,
+      "artifact_mtime_ns": 1778253871000000000,
+      "newest_source_mtime_ns": 1778253468000000000,
+      "is_fresh": true,
+      "missing_sources": [],
+      "source_count": 3
+    },
+    "frozen_bound": {
+      "artifact": "frozen_bound",
+      "artifact_path": "out\\weak_batch17_eval_20260401\\route_free_frozen_step_bound_probe.json",
+      "artifact_exists": true,
+      "artifact_mtime_ns": 1778286397000000000,
+      "newest_source_mtime_ns": 1778285321000000000,
+      "is_fresh": true,
+      "missing_sources": [],
+      "source_count": 12
+    },
+    "frozen_refinement": {
+      "artifact": "frozen_refinement",
+      "artifact_path": "out\\weak_batch17_eval_20260401\\route_free_frozen_step_refinement_probe.json",
+      "artifact_exists": true,
+      "artifact_mtime_ns": 1778287315000000000,
+      "newest_source_mtime_ns": 1778285321000000000,
+      "is_fresh": true,
+      "missing_sources": [],
+      "source_count": 12
+    }
+  },
+  "gate_pass": true,
+  "failure_count": 0,
+  "failures": [],
+  "checked_objects": {
+    "active_path": "canonical entrypoint, source audit, trace, positivity",
+    "intrinsic_dynamics": "admissibility, energy contraction, passivity",
+    "variational": "gradient-flow identity and nonpositive potential derivative",
+    "frozen_bound": "finite sample M/K/h and conservative global bound",
+    "frozen_refinement": "nested-grid self-convergence",
+    "legacy_quarantine": "documented boundary; no legacy imports in active source graph"
+  }
+}

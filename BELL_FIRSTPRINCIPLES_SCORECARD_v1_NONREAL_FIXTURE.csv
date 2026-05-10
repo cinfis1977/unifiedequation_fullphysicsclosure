@@ -1,0 +1,2 @@
+run,window,J_observed,J_model,sign_match,abs_delta_J,params_hash,provider,engine,observed_source_path,observed_payload_hash,summary_path
+NONREAL_WIRING_ONLY,slots4-8,127.0,-353.5533904750756,False,480.5533904750756,78db17b5a9d23cfd00d4d85672024ba87ff53aba2b49debf64dfe05228d49a2c,ENTANGLEMENT_SECTOR_ADAPTER_V1,UnifiedGKSLv2,/mnt/data/bell_observed_nonreal_fixture_v1.json,bb66d3d707f111ed06333cb64cd1fa06b2542b4206a630e58d5d806675226d5d,/mnt/data/bell_eval_nonreal_fixture_v1_summary.json

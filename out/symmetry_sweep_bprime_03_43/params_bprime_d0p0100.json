@@ -1,0 +1,129 @@
+{
+  "mode": "P",
+  "substrate_params": {
+    "d_B": 0.2,
+    "r_c": 0.6,
+    "gamma_A": 0.15,
+    "r_phi": 0.8,
+    "gamma_C": 0.18,
+    "lambda_L": 0.25,
+    "eps_dir": 1e-12,
+    "eps_den": 1e-12
+  },
+  "bridge_params": {
+    "beta_C": 0.7,
+    "r_M": 0.8,
+    "r_kappa": 0.6,
+    "r_LSigma": 0.3,
+    "r_pb": 0.2,
+    "eps": 1e-12
+  },
+  "hamiltonian_params": {
+    "g_lock": 0.35,
+    "g_shear": 0.22,
+    "g_omega_bias": 1.0,
+    "g_branch_bias": 0.9,
+    "g_pair_phase": 0.5,
+    "g_pair_exchange": 1.0,
+    "g_same_exchange": 0.6,
+    "g_cross_kappa": 0.5,
+    "eps": 1e-12
+  },
+  "measurement_params": {
+    "setting_angle_map_A": {
+      "a": 0.0,
+      "a_prime": 0.7853981633974483
+    },
+    "setting_angle_map_B": {
+      "b": 0.39269908169872414,
+      "b_prime": -0.38269908169872413
+    },
+    "detector_A": {
+      "eta_plus": 0.82,
+      "eta_minus": 0.82
+    },
+    "detector_B": {
+      "eta_plus": 0.82,
+      "eta_minus": 0.82
+    },
+    "eps": 1e-12
+  },
+  "gate_params": {
+    "setting_pair_gate_map": {
+      "(\"a\", \"b\")": {
+        "mode": "gaussian",
+        "delta": 0.5,
+        "t_center": 0.0,
+        "clamp_q": true,
+        "asymmetry_gain": 1.0,
+        "zero_share_scale": 0.5
+      },
+      "(\"a\", \"b_prime\")": {
+        "mode": "gaussian",
+        "delta": 0.5,
+        "t_center": 0.0,
+        "clamp_q": true,
+        "asymmetry_gain": 1.0,
+        "zero_share_scale": 0.5
+      },
+      "(\"a_prime\", \"b\")": {
+        "mode": "gaussian",
+        "delta": 0.5,
+        "t_center": 0.0,
+        "clamp_q": true,
+        "asymmetry_gain": 1.0,
+        "zero_share_scale": 0.5
+      },
+      "(\"a_prime\", \"b_prime\")": {
+        "mode": "gaussian",
+        "delta": 0.5,
+        "t_center": 0.0,
+        "clamp_q": true,
+        "asymmetry_gain": 1.0,
+        "zero_share_scale": 0.5
+      }
+    },
+    "default_spec": {
+      "mode": "gaussian",
+      "delta": 0.5,
+      "t_center": 0.0,
+      "clamp_q": true,
+      "asymmetry_gain": 1.0,
+      "zero_share_scale": 0.5
+    },
+    "eps": 1e-12
+  },
+  "layout": {
+    "ab": [
+      "a",
+      "b"
+    ],
+    "ab_prime": [
+      "a",
+      "b_prime"
+    ],
+    "a_prime_b": [
+      "a_prime",
+      "b"
+    ],
+    "a_prime_b_prime": [
+      "a_prime",
+      "b_prime"
+    ]
+  },
+  "evolution": {
+    "t_final": 1.0,
+    "num_steps": 128,
+    "method": "rk4",
+    "renormalize_trace_each_step": true,
+    "enforce_hermiticity_each_step": true,
+    "eps": 1e-12
+  },
+  "spacing": 1.0,
+  "times": null,
+  "local_radius_cells": 1.5,
+  "path_step_size": null,
+  "path_max_steps": 256,
+  "path_min_flux_norm": 1e-12,
+  "path_max_length": null
+}

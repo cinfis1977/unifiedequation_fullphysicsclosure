@@ -1,0 +1,57 @@
+{
+  "best_scale": 1.5,
+  "frozen_remeasure": {
+    "aux_v2_scale": 1.5,
+    "combined_total": 7.261049681958386,
+    "dchi2_minos_medium": 0.035,
+    "dchi2_nova_medium": 5.533,
+    "strong_total": 2.0856726819583856,
+    "t2k_penalty": 0.392623,
+    "weak_total_medium": 5.175377
+  },
+  "scan_results": [
+    {
+      "aux_v2_scale": 0.0,
+      "combined_total": 1.2946118692564404,
+      "dchi2_minos_low": 0.032,
+      "dchi2_nova_low": 0.019,
+      "strong_total": 1.6362348692564405,
+      "t2k_penalty": 0.392623,
+      "weak_total": -0.341623
+    },
+    {
+      "aux_v2_scale": 0.5,
+      "combined_total": 2.271498429271423,
+      "dchi2_minos_low": 0.032,
+      "dchi2_nova_low": 0.839,
+      "strong_total": 1.793121429271423,
+      "t2k_penalty": 0.392623,
+      "weak_total": 0.478377
+    },
+    {
+      "aux_v2_scale": 1.0,
+      "combined_total": 4.599431453571378,
+      "dchi2_minos_low": 0.032,
+      "dchi2_nova_low": 3.014,
+      "strong_total": 1.9460544535713779,
+      "t2k_penalty": 0.392623,
+      "weak_total": 2.653377
+    },
+    {
+      "aux_v2_scale": 1.5,
+      "combined_total": 7.409049681958386,
+      "dchi2_minos_low": 0.032,
+      "dchi2_nova_low": 5.684,
+      "strong_total": 2.0856726819583856,
+      "t2k_penalty": 0.392623,
+      "weak_total": 5.323377
+    }
+  ],
+  "scan_scales": [
+    0.0,
+    0.5,
+    1.0,
+    1.5
+  ],
+  "selection_rule": "maximize low-res combined_total = weak_total + strong_total with strong exact_transport_v1_operator and hybrid explicit-support impact map"
+}

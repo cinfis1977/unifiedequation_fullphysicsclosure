@@ -1,0 +1,20 @@
+{
+  "steps": 12,
+  "true_energy_substeps": 3,
+  "rows": [
+    {
+      "k_common_scale": 1.5,
+      "dchi2_NOvA": 0.016,
+      "dchi2_MINOS": 0.038,
+      "T2K_penalty": 0.392623,
+      "TOTAL": -0.338623
+    }
+  ],
+  "best": {
+    "k_common_scale": 1.5,
+    "dchi2_NOvA": 0.016,
+    "dchi2_MINOS": 0.038,
+    "T2K_penalty": 0.392623,
+    "TOTAL": -0.338623
+  }
+}

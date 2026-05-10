@@ -1,0 +1,94 @@
+{
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "grid": {
+      "point_count": 17,
+      "L_start": 0.0,
+      "L_end": 2.0
+    },
+    "density": {
+      "final_trace_real": 1.0,
+      "final_trace_imag": 0.0,
+      "max_trace_error": 2.220446049250313e-16,
+      "max_hermiticity_error": 0.0,
+      "min_density_eig": 0.0,
+      "final_diag": [
+        0.0056594293349551865,
+        0.9911631593501697,
+        0.003177411314875107
+      ]
+    },
+    "substrate": {
+      "x_start": [
+        0.08,
+        -0.03,
+        0.4,
+        -0.2,
+        0.92
+      ],
+      "x_end": [
+        0.0901947458203927,
+        -0.03758564638921545,
+        0.4019801326693246,
+        -0.20158095268280599,
+        0.922460265391431
+      ]
+    },
+    "route_free_split_terms": {
+      "max_h_geo_norm": 1.8792383598694203e-08,
+      "max_response_hamiltonian_norm": 1.2481005042749769e-15,
+      "max_force_noise_coeff_norm": 0.00032400256361410384,
+      "min_response_block_eig": -3.12359865778604e-06,
+      "min_force_noise_block_eig": 1.6475746622835746e-09,
+      "min_force_noise_lag0_eig": 8.18649158001719e-05
+    }
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "grid": {
+      "point_count": 17,
+      "L_start": 0.0,
+      "L_end": 2.0
+    },
+    "density": {
+      "final_trace_real": 0.9999999999999999,
+      "final_trace_imag": 0.0,
+      "max_trace_error": 2.220446049250313e-16,
+      "max_hermiticity_error": 0.0,
+      "min_density_eig": 0.0,
+      "final_diag": [
+        0.005662824744431902,
+        0.9909651726355353,
+        0.0033720026200326674
+      ]
+    },
+    "substrate": {
+      "x_start": [
+        0.08,
+        -0.03,
+        0.4,
+        -0.2,
+        0.92
+      ],
+      "x_end": [
+        0.0901947458203927,
+        -0.03758564638921545,
+        0.4019801326693246,
+        -0.20158095268280599,
+        0.922460265391431
+      ]
+    },
+    "route_free_split_terms": {
+      "max_h_geo_norm": 5.440390028560774e-07,
+      "max_response_hamiltonian_norm": 1.835383636201827e-15,
+      "max_force_noise_coeff_norm": 0.00035131861562531487,
+      "min_response_block_eig": -3.1921314919005247e-06,
+      "min_force_noise_block_eig": 2.2405030373211498e-12,
+      "min_force_noise_lag0_eig": 1.1742041553268445e-07
+    }
+  }
+}

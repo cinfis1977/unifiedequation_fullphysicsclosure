@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "description": "Substrate-derived observable-native weak profile built from explicit-rate or explicit-noosc pack sources. This uses a route-family edge/mixed/bulk engine instead of direct spectral-moment-to-observable formulas.",
+    "source_packs": [
+      "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\nova_channels_bootstrap_rate_kernel_v1.json",
+      "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\minos_channels_explicit_noosc_v1.json"
+    ],
+    "dm31_ref_eV2": 0.0025,
+    "notes": [
+      "Metrics are extracted from explicit rate_kernel or explicit no-oscillation signal sources.",
+      "Observables are derived through a 3-route substrate engine: edge_coherent, mixed_bridge, bulk_return.",
+      "Delta and Lambda come from delay/lock mean-variance structure; Omega comes from oriented holonomy sum; phi_gate comes from route gate phases.",
+      "Does not use historical weak knob translation."
+    ]
+  },
+  "default": {
+    "chi0": 0.0318469905051316,
+    "delta_mean": -0.0004360285285769953,
+    "delta_var": 5.753458222015217e-05,
+    "drive_center_km": -1.0,
+    "drive_frequency": 0.004076392584023037,
+    "drive_phase": 0.11157729964598562,
+    "drive_width_km": 157.73278986306065,
+    "lambda_mean": 0.0002170625380080512,
+    "lambda_var": 3.466681522120949e-05,
+    "omega_even": 0.0002412522279484698,
+    "omega_odd": 1.584969561906796e-05,
+    "p0": 0.0,
+    "phi0": 0.007847544612673474,
+    "phi_gate": 0.00017097745727271766,
+    "q0": 0.0,
+    "xi0": 0.8383330967675693,
+    "xi_target": 1.0
+  },
+  "types": {
+    "appearance": {
+      "chi0": 0.0018890937075436336,
+      "delta_mean": -0.0003569458389132505,
+      "delta_var": 4.2829736007283934e-05,
+      "drive_center_km": -1.0,
+      "drive_frequency": 0.0038785094488762877,
+      "drive_phase": 0.07934398716495579,
+      "drive_width_km": 122.37174192267192,
+      "lambda_mean": 0.00011860004638298833,
+      "lambda_var": 3.3631546455404144e-05,
+      "omega_even": 0.00028116804797389817,
+      "omega_odd": 1.375749376516446e-05,
+      "p0": 0.0,
+      "phi0": 0.004601148072541906,
+      "phi_gate": 0.00012968835267707316,
+      "q0": 0.0,
+      "xi0": 0.8766661935351386,
+      "xi_target": 1.0
+    },
+    "disappearance": {
+      "chi0": 0.061804887302719574,
+      "delta_mean": -0.00051511121824074,
+      "delta_var": 7.223942843302042e-05,
+      "drive_center_km": -1.0,
+      "drive_frequency": 0.004274275719169786,
+      "drive_phase": 0.14381061212701543,
+      "drive_width_km": 193.09383780344936,
+      "lambda_mean": 0.0003155250296331141,
+      "lambda_var": 3.570208398701483e-05,
+      "omega_even": 0.00020133640792304147,
+      "omega_odd": 1.794189747297146e-05,
+      "p0": 0.0,
+      "phi0": 0.011093941152805042,
+      "phi_gate": 0.00021226656186836213,
+      "q0": 0.0,
+      "xi0": 0.8,
+      "xi_target": 1.0
+    }
+  },
+  "channels": {
+    "NOvA_app_FHC": {
+      "delta_mean": -0.0003569458389132505,
+      "delta_var": 4.2829736007283934e-05,
+      "lambda_mean": 0.00011860004638298833,
+      "lambda_var": 3.3631546455404144e-05,
+      "omega_even": 0.00028116804797389817,
+      "omega_odd": 1.375749376516446e-05,
+      "phi_gate": 0.00012968835267707316,
+      "drive_frequency": 0.0038785094488762877,
+      "drive_phase": 0.07934398716495579,
+      "drive_width_km": 122.37174192267192,
+      "drive_center_km": -1.0,
+      "xi_target": 1.0,
+      "q0": 0.0,
+      "p0": 0.0,
+      "phi0": 0.004601148072541906,
+      "chi0": 0.0018890937075436336,
+      "xi0": 0.8766661935351386
+    },
+    "MINOS_dis_FHC": {
+      "delta_mean": -0.00051511121824074,
+      "delta_var": 7.223942843302042e-05,
+      "lambda_mean": 0.0003155250296331141,
+      "lambda_var": 3.570208398701483e-05,
+      "omega_even": 0.00020133640792304147,
+      "omega_odd": 1.794189747297146e-05,
+      "phi_gate": 0.00021226656186836213,
+      "drive_frequency": 0.004274275719169786,
+      "drive_phase": 0.14381061212701543,
+      "drive_width_km": 193.09383780344936,
+      "drive_center_km": -1.0,
+      "xi_target": 1.0,
+      "q0": 0.0,
+      "p0": 0.0,
+      "phi0": 0.011093941152805042,
+      "chi0": 0.061804887302719574,
+      "xi0": 0.8
+    }
+  }
+}

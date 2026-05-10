@@ -1,0 +1,16 @@
+{
+  "final_audit": {
+    "trace_real": 0.9999999999999999,
+    "trace_imag": 0.0,
+    "trace_error": 1.1102230246251565e-16,
+    "min_eigenvalue": 1.1110473652209407e-11,
+    "max_eigenvalue": 0.9999999999888893,
+    "hermiticity_error": 0.0,
+    "purity": 0.9999999999777789
+  },
+  "final_observables": {
+    "pop0": 0.7701511534889671
+  },
+  "dimension": 2,
+  "engine": "UnifiedGKSLv2"
+}

@@ -1,0 +1,121 @@
+{
+  "amplitude_core_used": true,
+  "anti_fallback": {
+    "missing_modules": [],
+    "pdg_call_poison_active": true,
+    "poisoned_targets": [
+      "strong_sigma_tot_energy_scan_v2.sigma_tot_pdg_mb",
+      "strong_sigma_tot_energy_scan_v2_AIAR_FIX2.sigma_tot_pdg_mb",
+      "strong_rho_energy_scan_v3.sigma_tot_pdg_mb",
+      "strong_rho_energy_scan_v3.dsigma_dlns_pdg_mb",
+      "strong_rho_energy_scan_v3.rho_sm_proxy",
+      "strong_rho_energy_scan_v3_AIAR_FIX2.sigma_tot_pdg_mb",
+      "strong_rho_energy_scan_v3_AIAR_FIX2.dsigma_dlns_pdg_mb",
+      "strong_rho_energy_scan_v3_AIAR_FIX2.rho_sm_proxy",
+      "integration_artifacts.mastereq.strong_pdg_stateful_dynamics.scan_sigma_tot_stateful",
+      "integration_artifacts.mastereq.strong_pdg_stateful_dynamics.scan_rho_stateful"
+    ]
+  },
+  "chi2": {
+    "ndof": 4,
+    "rho": 1800.265280114788,
+    "sigma_tot_mb": null,
+    "telemetry": {
+      "rho": {
+        "kind": "diag"
+      }
+    },
+    "total": 1800.265280114788
+  },
+  "framing": {
+    "note": "C4 is HEPData-like IO closure (CSV+cov paths) over the amplitude-core; not a physical-accuracy claim.",
+    "stability_not_accuracy": true
+  },
+  "geo": {
+    "A_locked": -0.003,
+    "bridge_mode": "exact_full_closure_v2_operator",
+    "exact_bridge_sign": -1.0,
+    "geo_applied_in_evolution": false,
+    "geo_applied_in_exact_bridge": true
+  },
+  "integrity": {
+    "ImF_positive": true,
+    "S_abs_le_1": true,
+    "chiI_nonnegative": true,
+    "no_nan_inf": true,
+    "rho_finite": true,
+    "rho_reasonable_bound": true,
+    "sigma_tot_nonnegative": true
+  },
+  "io": {
+    "cov_rho_csv": null,
+    "cov_sigma_tot_csv": null,
+    "data_csv": "C:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\data\\hepdata\\pdg_rho_clean_for_runner.csv",
+    "data_loaded_from_paths": true
+  },
+  "microphysics": {
+    "A_str_abs_mean_avg": 3.855890546401929e-06,
+    "A_str_phase_mean_avg": 1.8447340840634028,
+    "N_s_mean_avg": 0.8639129940165513,
+    "O_coherence_abs_mean_avg": 0.16296579751190268,
+    "O_mix_angle_mean_avg": 0.1661715632744128,
+    "O_pop_bulk_mean_avg": 0.027805537119924922,
+    "O_pop_edge_mean_avg": 0.9721944628800748,
+    "O_weight_mean_avg": 0.999977909425201,
+    "c1_abs_mean_avg": 0.012328077614411877,
+    "delta_geo_mean_avg": 0.92028742575079,
+    "delta_t_eff_mean_avg": 1.8403372684127812,
+    "gamma_eff_mean_avg": 1.2159081054410366,
+    "j_filter_mean_avg": 0.7648788440295913,
+    "omega_eff_mean_avg": 0.48197243243132915,
+    "psi_lock_mean_avg": 0.11832854437184309
+  },
+  "pack": {
+    "meta": {
+      "name": "STRONG C5A PDG rho table (paths + diag)",
+      "note": "Real-data reproduction pack for paper-facing IO. Uses diagonal uncertainties from the CSV (no full covariance provided)."
+    },
+    "path": "out\\strong_c5a_exactbridge_v2op_signfix_aux15\\_tmp_packs\\pdg_rho_pack__geo.json"
+  },
+  "pars": {
+    "R0": 2.0,
+    "aux_memory_gamma": 0.09,
+    "aux_memory_omega": 0.48,
+    "aux_phase0": 0.0,
+    "aux_sheet_gamma": 0.22,
+    "aux_sheet_omega": 1.35,
+    "aux_v2_scale": 1.5,
+    "b_max": 12.0,
+    "chiI_cap": 40.0,
+    "chiI_floor": 0.0,
+    "dt_max": 0.05,
+    "ell0": 1.0,
+    "ell_slope": 0.06,
+    "g0": 0.8,
+    "g_slope": 0.08,
+    "geo_A": 0.0,
+    "geo_omega": 1.0,
+    "geo_phi0": 0.0,
+    "geo_template": "cos",
+    "kappa_R": 0.15,
+    "kappa_junc": 0.35,
+    "lambda_I": 0.6,
+    "lambda_R": 1.2,
+    "lambda_lock": 0.55,
+    "nb": 600,
+    "omega_T": 0.24,
+    "omega_phi": 0.28,
+    "omega_split0": 0.4,
+    "s0_GeV2": 1.0,
+    "sigma_norm_mb": 1.0,
+    "t0": 0.0,
+    "v_R": 0.3,
+    "v_bulk0": 0.86,
+    "v_bulk_slope": 0.03,
+    "v_edge0": 1.25,
+    "v_edge_slope": 0.04,
+    "zeta0": 0.22,
+    "zeta_slope": 0.02
+  },
+  "pdg_baseline_used": false
+}

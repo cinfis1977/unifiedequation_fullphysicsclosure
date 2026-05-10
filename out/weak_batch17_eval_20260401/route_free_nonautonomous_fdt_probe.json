@@ -1,0 +1,110 @@
+{
+  "appearance": [
+    {
+      "point_count": 17,
+      "dL": 0.125,
+      "interval_count": 16,
+      "max_port_adjoint_residual_norm": 0.0,
+      "max_covariance_generator_residual_norm": 3.428548309156935e-19,
+      "interval_response_norm": 7.107409227852575e-06,
+      "interval_correction_norm": 5.0762944307775176e-05,
+      "correlation_point_norm": 0.010581663007522578,
+      "interval_identity_residual_norm": 4.003935099977549e-07,
+      "interval_identity_relative_residual": 0.056334663892531965,
+      "correction_over_response": 7.1422571404563175
+    },
+    {
+      "point_count": 33,
+      "dL": 0.0625,
+      "interval_count": 32,
+      "max_port_adjoint_residual_norm": 0.0,
+      "max_covariance_generator_residual_norm": 3.428548309156935e-19,
+      "interval_response_norm": 5.027695735382221e-06,
+      "interval_correction_norm": 3.5940110300795974e-05,
+      "correlation_point_norm": 0.014745059320768708,
+      "interval_identity_residual_norm": 9.940304170651506e-08,
+      "interval_identity_relative_residual": 0.019771093347389714,
+      "correction_over_response": 7.148425877856687
+    },
+    {
+      "point_count": 65,
+      "dL": 0.03125,
+      "interval_count": 64,
+      "max_port_adjoint_residual_norm": 0.0,
+      "max_covariance_generator_residual_norm": 3.428548309156935e-19,
+      "interval_response_norm": 3.5554709944337987e-06,
+      "interval_correction_norm": 2.5421924232992984e-05,
+      "correlation_point_norm": 0.020695518776178912,
+      "interval_identity_residual_norm": 2.473402563393682e-08,
+      "interval_identity_relative_residual": 0.006956610157320567,
+      "correction_over_response": 7.150086239711083
+    },
+    {
+      "point_count": 129,
+      "dL": 0.015625,
+      "interval_count": 128,
+      "max_port_adjoint_residual_norm": 0.0,
+      "max_covariance_generator_residual_norm": 4.84869951806108e-19,
+      "interval_response_norm": 2.5141601028557416e-06,
+      "interval_correction_norm": 1.797754219846136e-05,
+      "correlation_point_norm": 0.02915610781512881,
+      "interval_identity_residual_norm": 6.1670355316725914e-09,
+      "interval_identity_relative_residual": 0.0024529207685173604,
+      "correction_over_response": 7.150516062219481
+    }
+  ],
+  "disappearance": [
+    {
+      "point_count": 17,
+      "dL": 0.125,
+      "interval_count": 16,
+      "max_port_adjoint_residual_norm": 0.0,
+      "max_covariance_generator_residual_norm": 3.428548309156935e-19,
+      "interval_response_norm": 7.739775700115015e-06,
+      "interval_correction_norm": 7.05996729602242e-05,
+      "correlation_point_norm": 0.011466526140143724,
+      "interval_identity_residual_norm": 5.406145207793562e-07,
+      "interval_identity_relative_residual": 0.06984886148203527,
+      "correction_over_response": 9.121669114929917
+    },
+    {
+      "point_count": 33,
+      "dL": 0.0625,
+      "interval_count": 32,
+      "max_port_adjoint_residual_norm": 0.0,
+      "max_covariance_generator_residual_norm": 3.428548309156935e-19,
+      "interval_response_norm": 5.475030966969294e-06,
+      "interval_correction_norm": 4.9983491922803435e-05,
+      "correlation_point_norm": 0.015977974803729807,
+      "interval_identity_residual_norm": 1.3417014583104635e-07,
+      "interval_identity_relative_residual": 0.024505824102272852,
+      "correction_over_response": 9.12935328116908
+    },
+    {
+      "point_count": 65,
+      "dL": 0.03125,
+      "interval_count": 64,
+      "max_port_adjoint_residual_norm": 0.0,
+      "max_covariance_generator_residual_norm": 3.534066705296719e-19,
+      "interval_response_norm": 3.871817401639602e-06,
+      "interval_correction_norm": 3.535517682912161e-05,
+      "correlation_point_norm": 0.022425914102920923,
+      "interval_identity_residual_norm": 3.338438407447761e-08,
+      "interval_identity_relative_residual": 0.008622406640442365,
+      "correction_over_response": 9.131416376751064
+    },
+    {
+      "point_count": 129,
+      "dL": 0.015625,
+      "interval_count": 128,
+      "max_port_adjoint_residual_norm": 0.0,
+      "max_covariance_generator_residual_norm": 4.923877637158511e-19,
+      "interval_response_norm": 2.737856560174839e-06,
+      "interval_correction_norm": 2.5001968799296442e-05,
+      "correlation_point_norm": 0.03159386060351462,
+      "interval_identity_residual_norm": 8.324109959697717e-09,
+      "interval_identity_relative_residual": 0.0030403747518336537,
+      "correction_over_response": 9.131949848278326
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "canonical_entrypoint": "weak_route_free_active_theorem_path_v1.propagate_intrinsic_route_free_energy_frame_runtime",
+  "canonical_substrate_law": "theta_prime = mu_w * (1 + q^2 + p^2 + (xi_ord - 1)^2) * sin(2 theta)",
+  "point_counts": [
+    9,
+    17,
+    33
+  ],
+  "note": "Nested-grid self-convergence of the active theorem runtime; not a benchmark and not a fitted tuning procedure.",
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "point_counts": [
+      9,
+      17,
+      33
+    ],
+    "runs": [
+      {
+        "n_points": 9,
+        "h": 0.25,
+        "runtime_summary": {
+          "point_count": 9,
+          "L_start": 0.0,
+          "L_end": 2.0,
+          "max_reduced_trace_error": 1.3322676295501878e-15,
+          "max_joint_trace_error": 1.1102230246251565e-15,
+          "max_hermiticity_error": 0.0,
+          "min_reduced_density_eig": 0.0,
+          "min_joint_density_eig": -6.150159473858636e-16,
+          "target_probability_initial": 0.0,
+          "target_probability_final": 0.004907275040637661,
+          "target_probability_min": 0.0,
+          "target_probability_max": 0.004907275040637661,
+          "final_reduced_diag": [
+            0.004907275040637661,
+            0.9919290383423487,
+            0.0031636866170123273
+          ]
+        }
+      },
+      {
+        "n_points": 17,
+        "h": 0.125,
+        "runtime_summary": {
+          "point_count": 17,
+          "L_start": 0.0,
+          "L_end": 2.0,
+          "max_reduced_trace_error": 1.9984014443252818e-15,
+          "max_joint_trace_error": 1.9984014443252818e-15,
+          "max_hermiticity_error": 0.0,
+          "min_reduced_density_eig": -2.7890959542587573e-16,
+          "min_joint_density_eig": -7.6154132602156e-16,
+          "target_probability_initial": 0.0,
+          "target_probability_final": 0.004896798295190519,
+          "target_probability_min": 0.0,
+          "target_probability_max": 0.004896798295190519,
+          "final_reduced_diag": [
+            0.004896798295190519,
+            0.9919248614624403,
+            0.0031783402423704245
+          ]
+        }
+      },
+      {
+        "n_points": 33,
+        "h": 0.0625,
+        "runtime_summary": {
+          "point_count": 33,
+          "L_start": 0.0,
+          "L_end": 2.0,
+          "max_reduced_trace_error": 8.215650382226158e-15,
+          "max_joint_trace_error": 8.104628079763643e-15,
+          "max_hermiticity_error": 0.0,
+          "min_reduced_density_eig": -2.916297487154908e-16,
+          "min_joint_density_eig": -1.226451640490585e-15,
+          "target_probability_initial": 0.0,
+          "target_probability_final": 0.004891978358886795,
+          "target_probability_min": 0.0,
+          "target_probability_max": 0.004891978358886795,
+          "final_reduced_diag": [
+            0.004891978358886795,
+            0.9919224165244327,
+            0.003185605116673018
+          ]
+        }
+      }
+    ],
+    "pair_errors": [
+      {
+        "coarse_points": 9,
+        "fine_points": 17,
+        "coarse_h": 0.25,
+        "fine_h": 0.125,
+        "max_reduced_rho_fro_error": 0.0005231578838651247,
+        "final_reduced_rho_fro_error": 0.0005231578838651247,
+        "target_probability_delta": 1.0476745447142097e-05
+      },
+      {
+        "coarse_points": 17,
+        "fine_points": 33,
+        "coarse_h": 0.125,
+        "fine_h": 0.0625,
+        "max_reduced_rho_fro_error": 0.0002575464269163521,
+        "final_reduced_rho_fro_error": 0.0002575464269163521,
+        "target_probability_delta": 4.819936303723446e-06
+      }
+    ],
+    "empirical_orders": [
+      {
+        "from_pairs": "9->17 and 17->33",
+        "max_error_order_base2": 1.0224138783548418
+      }
+    ]
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "point_counts": [
+      9,
+      17,
+      33
+    ],
+    "runs": [
+      {
+        "n_points": 9,
+        "h": 0.25,
+        "runtime_summary": {
+          "point_count": 9,
+          "L_start": 0.0,
+          "L_end": 2.0,
+          "max_reduced_trace_error": 6.217248937900877e-15,
+          "max_joint_trace_error": 6.217248937900877e-15,
+          "max_hermiticity_error": 0.0,
+          "min_reduced_density_eig": 0.0,
+          "min_joint_density_eig": -1.430393652953295e-15,
+          "target_probability_initial": 0.9999999999999999,
+          "target_probability_final": 0.9919248212964812,
+          "target_probability_min": 0.9919248212964812,
+          "target_probability_max": 0.9999999999999999,
+          "final_reduced_diag": [
+            0.004907377725250013,
+            0.9919248212964812,
+            0.0031678009782635467
+          ]
+        }
+      },
+      {
+        "n_points": 17,
+        "h": 0.125,
+        "runtime_summary": {
+          "point_count": 17,
+          "L_start": 0.0,
+          "L_end": 2.0,
+          "max_reduced_trace_error": 8.881784197001252e-15,
+          "max_joint_trace_error": 8.659739592076221e-15,
+          "max_hermiticity_error": 0.0,
+          "min_reduced_density_eig": 0.0,
+          "min_joint_density_eig": -3.2492888730296556e-15,
+          "target_probability_initial": 0.9999999999999999,
+          "target_probability_final": 0.9919206254660354,
+          "target_probability_min": 0.9919206254660354,
+          "target_probability_max": 0.9999999999999999,
+          "final_reduced_diag": [
+            0.004896900642603412,
+            0.9919206254660354,
+            0.003182473891361471
+          ]
+        }
+      },
+      {
+        "n_points": 33,
+        "h": 0.0625,
+        "runtime_summary": {
+          "point_count": 33,
+          "L_start": 0.0,
+          "L_end": 2.0,
+          "max_reduced_trace_error": 2.2648549702353193e-14,
+          "max_joint_trace_error": 2.2870594307278225e-14,
+          "max_hermiticity_error": 0.0,
+          "min_reduced_density_eig": 0.0,
+          "min_joint_density_eig": -3.155201935702529e-15,
+          "target_probability_initial": 0.9999999999999999,
+          "target_probability_final": 0.9919181711764283,
+          "target_probability_min": 0.9919181711764283,
+          "target_probability_max": 0.9999999999999999,
+          "final_reduced_diag": [
+            0.00489208054221601,
+            0.9919181711764283,
+            0.0031897482813783634
+          ]
+        }
+      }
+    ],
+    "pair_errors": [
+      {
+        "coarse_points": 9,
+        "fine_points": 17,
+        "coarse_h": 0.25,
+        "fine_h": 0.125,
+        "max_reduced_rho_fro_error": 0.0005231567383665308,
+        "final_reduced_rho_fro_error": 0.0005231567383665308,
+        "target_probability_delta": 4.1958304457523354e-06
+      },
+      {
+        "coarse_points": 17,
+        "fine_points": 33,
+        "coarse_h": 0.125,
+        "fine_h": 0.0625,
+        "max_reduced_rho_fro_error": 0.00025754587941066536,
+        "final_reduced_rho_fro_error": 0.00025754587941066536,
+        "target_probability_delta": 2.4542896071011455e-06
+      }
+    ],
+    "empirical_orders": [
+      {
+        "from_pairs": "9->17 and 17->33",
+        "max_error_order_base2": 1.022413786408089
+      }
+    ]
+  }
+}

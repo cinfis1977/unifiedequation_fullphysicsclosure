@@ -1,0 +1,3991 @@
+{
+  "current_label": "route-free analytic universal auxiliary/Kossakowski audit, diagnostic-only",
+  "full_physics_closure": false,
+  "benchmark_result": null,
+  "benchmark_relevance": "none; numerical theorem diagnostic only",
+  "diagnostic_only": true,
+  "interpretation": "Auxiliary Hamiltonian and Kossakowski sampled K terms should be channel-independent because they are induced by the Q-sector energy-frame generator; total spread is driven by H_int.",
+  "summary": {
+    "artifact": "out\\weak_batch17_eval_20260401\\route_free_analytic_k_supremum_candidate_129_depth8_workers12_py314_fastpc.json",
+    "pack_step_count": 384,
+    "all_step_count": 128,
+    "max_within_pack_auxiliary_hamiltonian_spread": 0.0,
+    "max_within_pack_kossakowski_dissipator_nuclear_spread": 0.0,
+    "max_within_pack_total_spread": 7.161150021978667e-07,
+    "max_across_all_auxiliary_hamiltonian_spread": 0.00036333378237534314,
+    "max_across_all_kossakowski_dissipator_nuclear_spread": 0.0004999676229046263,
+    "max_across_all_total_spread": 0.0008185189211514771
+  },
+  "within_pack_step_spreads": [
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 0,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0213797484702209e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 1,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.158296021537596e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 2,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.3564774634761915e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 3,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.579815539579912e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 4,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.6448471272984032e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 5,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.781862521871595e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 6,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.9206665175045814e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 7,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.994720346662265e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 8,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.0456409632977355e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 9,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.2513544231059788e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 10,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.758840168815002e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 11,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.6703418951908665e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 12,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.0123485464612094e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 13,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.730625785249071e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 14,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.69052812615739e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 15,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.73715382775837e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 16,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0691044858473012e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 17,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.2472560518368616e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 18,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.4682393299943197e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 19,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.4742790877464093e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 20,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.5008648633217832e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 21,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.4866417612517582e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 22,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.3759387239775309e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 23,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.3532153983800664e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 24,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.2588926123194202e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 25,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.167160499211629e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 26,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0936689408497322e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 27,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0508886742792911e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 28,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0768278023670468e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 29,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.1332737272261653e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 30,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.1421622320053736e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 31,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.1949302892500825e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 32,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.2388989297298925e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 33,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.1921292817143603e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 34,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.165863895115837e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 35,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.1004274079104686e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 36,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.788291622213081e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 37,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.443484949719826e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 38,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.114497813201807e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 39,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.8913350836306035e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 40,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.8131875387261895e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 41,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.887918207165627e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 42,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.111129220732941e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 43,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.4751885644726766e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 44,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.9693744245760007e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 45,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.5785082068778028e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 46,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.2843606265900695e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 47,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0686394302976215e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 48,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.150626508520565e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 49,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.097125486670006e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 50,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.403645366211003e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 51,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.95787972525956e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 52,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.656349148927264e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 53,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.1598579129020485e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 54,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.9558144236575484e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 55,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.876168588504271e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 56,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.5807483654248774e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 57,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.329554780154646e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 58,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.2048737718576765e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 59,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.631303947913876e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 60,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.216851786767689e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 61,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.953505718374891e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 62,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.287023654229569e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 63,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.29385310431722e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 64,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.63779800865785e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 65,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.686049954698585e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 66,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.64670873551665e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 67,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.45887457559923e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 68,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.020515303005447e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 69,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.44643162386486e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 70,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.806169625267353e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 71,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.153937264489558e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 72,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.5278395713852055e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 73,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.952827535769554e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 74,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.443840561550351e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 75,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.00775512491804e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 76,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.644297166347869e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 77,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.3466094732902683e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 78,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.102138751190899e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 79,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.7060043033449042e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 80,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.5197715541181695e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 81,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.32533297830691e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 82,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.1182241410089477e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 83,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.900358965086641e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 84,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.8587853221455074e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 85,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.6772771840445576e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 86,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.4589732598456154e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 87,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.2522215211968404e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 88,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0625914596409594e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 89,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.455299732551874e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 90,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.180956803251502e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 91,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.103386840996527e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 92,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.865004202181099e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 93,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.2038069764709505e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 94,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.47108809334493e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 95,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.8815984172729506e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 96,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.414660836337882e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 97,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.0497361784822732e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 98,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.767369277724561e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 99,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.549859526081816e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 100,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.2502922091705396e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 101,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.1444800278176946e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 102,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0577548834762648e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 103,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.863557311163002e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 104,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.297311343574507e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 105,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.13500099979233e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 106,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.898789330929613e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 107,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.7081856715641e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 108,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.760156714597351e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 109,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.071625616806778e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 110,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0346758175565924e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 111,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.1147008252060107e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 112,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.1900629124732695e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 113,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.249524665712583e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 114,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.2849713562049907e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 115,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.285962513498051e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 116,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.292612606533803e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 117,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.2729171440665442e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 118,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.2297495704507574e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 119,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.1686994128241075e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 120,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0170913046526852e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 121,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.364519518956765e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 122,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.576746558748185e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 123,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.573739450097996e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 124,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.827674557256588e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 125,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.135597831306681e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 126,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.501225368121745e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "NOvA",
+      "parent_step_index": 127,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.921689067814968e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 0,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.6433292028751193e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 1,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.943592611142059e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 2,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.3860829143025645e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 3,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.9083183755582885e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 4,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.295323667710335e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 5,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.423327572278257e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 6,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.836949909559681e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 7,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.093145736834994e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 8,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.2072266289475075e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 9,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.3611603424068375e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 10,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.861388733912048e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 11,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.006423206044367e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 12,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.005347395628187e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 13,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.1934823787563241e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 14,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.572803685543061e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 15,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.0176266494987757e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 16,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.493010307338863e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 17,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.5412659009895963e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 18,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.9550510884188835e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 19,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.3532382158192424e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 20,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.8411436332759334e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 21,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.848606941480887e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 22,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.917221818054359e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 23,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.891950698840189e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 24,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.6054960302609775e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 25,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.592054624297451e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 26,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.3883909722844975e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 27,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.1631815444526853e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 28,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.9609533727442336e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 29,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.8100865320768685e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 30,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.731652660981857e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 31,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.815671938433042e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 32,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.9493897162394516e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 33,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.981490593702372e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 34,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.0973236702421664e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 35,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.2460694061203256e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 36,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.1797198777531836e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 37,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.044237962700116e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 38,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.009103632066468e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 39,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.756178540692239e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 40,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.4528840484368958e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 41,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.1322773459983395e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 42,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.820199464357174e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 43,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.5324405833432985e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 44,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.276026947885471e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 45,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0525179998876425e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 46,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.61161303315869e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 47,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.0055909862532396e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 48,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.688569955113654e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 49,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.634408746451396e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 50,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.8096799987610386e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 51,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.177954699068675e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 52,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.704484296684888e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 53,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.3586267627750013e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 54,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.1138284816942166e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 55,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.9463915845613377e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 56,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.8343440520626606e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 57,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.7571972360352404e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 58,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.6968087679122186e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 59,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.5762359736969762e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 60,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.5548105448051218e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 61,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.5066845897831186e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 62,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.4379904786909883e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 63,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.3829671620359661e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 64,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.3582844698300936e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 65,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.456776329053049e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 66,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.5875791983239325e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 67,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.756277093655829e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 68,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.9023290248614908e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 69,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.9368867020286453e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 70,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.212563971867496e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 71,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.267731828643764e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 72,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.2593754575727875e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 73,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.2571913767680863e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 74,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.1943037305946502e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 75,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.0862353062003872e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 76,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.9499106167364733e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 77,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.7989091427655926e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 78,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.6440791620683527e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 79,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.4933606377890826e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 80,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.3522275181678798e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 81,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.2242312332792288e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 82,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.1113900612069195e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 83,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0143955092030563e-09,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 84,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.327147939808855e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 85,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.64685781674585e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 86,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.076854473243316e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 87,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.135811145331261e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 88,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.696055976150054e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 89,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.242951426689134e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 90,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.763959525025995e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 91,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.258438988989721e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 92,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.852708500347997e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 93,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.733403994667693e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 94,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.2078100208150466e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 95,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.695851213668241e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 96,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.2116549621247713e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 97,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.7653386732565616e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 98,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.0068445020008418e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 99,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.6946768906459116e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 100,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.425570135837725e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 101,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.270146254450614e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 102,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.195843348017402e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 103,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0039152501394003e-10,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 104,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.451001307663997e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 105,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.154392720970997e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 106,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.108813836907014e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 107,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.2745065430974424e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 108,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.613907241155016e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 109,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.092654848254287e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 110,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.351736371598103e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 111,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.083362079133224e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 112,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.8607209339015014e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 113,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.6737687897588228e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 114,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.518327581465743e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 115,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.3956087507053143e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 116,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.3847659288731373e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 117,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.310765285325531e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 118,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.272046843869693e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 119,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.2860011651065225e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 120,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.3558473429913796e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 121,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.641552540701941e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 122,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.828456800282754e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 123,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.015523514250109e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 124,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.179396798589054e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 125,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.300496658579693e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 126,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.3570099380483855e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "MINOS",
+      "parent_step_index": 127,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.3661831990727345e-11,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 0,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.649308097510411e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 1,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.758693225829656e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 2,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.918689859947402e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 3,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.128278540376659e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 4,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.3848199057507026e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 5,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.683910244506647e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 6,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.019328589444727e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 7,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.38311259365087e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 8,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.765780352510848e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 9,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.156695345150515e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 10,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.544556007661523e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 11,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.849573902576597e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 12,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.919396736674224e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 13,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.267450674485422e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 14,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.580631383149542e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 15,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.851236107032187e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 16,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.074029928788914e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 17,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.246756504910879e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 18,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.370562390422399e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 19,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.450346789933181e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 20,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.516092596179742e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 21,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.517973004758156e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 22,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.53688947920783e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 23,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.656526217500594e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 24,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.815081639731908e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 25,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0083319616224036e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 26,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0496024223098275e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 27,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.1087141780672608e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 28,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.188771058177867e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 29,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.2924053454375136e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 30,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.4216473746164098e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 31,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.5778531483852734e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 32,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.7616812191944154e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 33,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.9730997704735156e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 34,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.2114029531595646e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 35,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.475220786011482e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 36,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.7625161546837845e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 37,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.070572405659746e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 38,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.3959832847988564e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 39,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.734661995607449e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 40,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.0818871683157704e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 41,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.4324002778945576e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 42,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.6460190143281666e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 43,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.781909653352786e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 44,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.121868246288309e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 45,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.44792223571575e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 46,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.754706892305934e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 47,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.037471958589584e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 48,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.292292174815131e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 49,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.706573977730782e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 50,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.863909313106114e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 51,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.987257580941784e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 52,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.033162427738399e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 53,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.077445848752747e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 54,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.134814413028989e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 55,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.161150021978667e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 56,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.158033551471444e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 57,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.127192274928185e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 58,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.070493996450379e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 59,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.989984936546598e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 60,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.767468057751165e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 61,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.630488579497263e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 62,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.56512019946761e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 63,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.480061210360896e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 64,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.320866557006036e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 65,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.156048323033075e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 66,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.989430567447662e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 67,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.82486046606448e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 68,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.666117198106779e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 69,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.516829211573435e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 70,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.380400074133035e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 71,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.259939894009056e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 72,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.158197840841807e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 73,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.077491566362084e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 74,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.019630942116682e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 75,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.985836032710502e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 76,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.991761960370864e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 77,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.030249970517969e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 78,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.090191852271287e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 79,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.168781934806023e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 80,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.262347415693779e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 81,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.366425531707015e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 82,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.449091200994058e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 83,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.476326829714903e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 84,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.585585502983562e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 85,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.688792297816984e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 86,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.780148347764129e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 87,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.905811301255403e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 88,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.93144065834687e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 89,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.927796576617249e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 90,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.893039250574883e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 91,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.826555146651747e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 92,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.728930151643191e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 93,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.601847691021804e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 94,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.562874867163711e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 95,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.447275021852301e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 96,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.26976952815888e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 97,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.072618337719631e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 98,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.859918703102703e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 99,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.63580805923076e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 100,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.4042742067533936e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 101,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 4.169003671781568e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 102,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.933272524849927e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 103,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.6998797852403394e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 104,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.471120313805259e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 105,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.2487918732971525e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 106,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 3.0342296970597244e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 107,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.8283612433019486e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 108,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.6317736320107844e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 109,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.444786426956751e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 110,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.2675229290891065e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 111,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 2.0999740463938706e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 112,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.9420501879788298e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 113,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.79361848959419e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 114,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.6545248510875803e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 115,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.5246024198220152e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 116,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.4036698727614815e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 117,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.2915237840503105e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 118,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.1879293697525026e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 119,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0926130941356902e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 120,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 1.0052593145533725e-07,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 121,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 9.255117280748676e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 122,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 8.529791920442592e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 123,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.8724470673978e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 124,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 7.278760161483558e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 125,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.744363207172958e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 126,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 6.264938832652956e-08,
+      "channel_count": 4
+    },
+    {
+      "pack_label": "T2K",
+      "parent_step_index": 127,
+      "auxiliary_hamiltonian_spread": 0.0,
+      "kossakowski_dissipator_nuclear_spread": 0.0,
+      "total_spread": 5.836297130944716e-08,
+      "channel_count": 4
+    }
+  ],
+  "all_pack_step_spreads": [
+    {
+      "parent_step_index": 0,
+      "auxiliary_hamiltonian_spread": 2.013593765571659e-06,
+      "kossakowski_dissipator_nuclear_spread": 1.5506924594800845e-05,
+      "total_spread": 1.7507938974609024e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 1,
+      "auxiliary_hamiltonian_spread": 7.212015732461759e-06,
+      "kossakowski_dissipator_nuclear_spread": 2.9668107360202882e-05,
+      "total_spread": 3.686870050524635e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 2,
+      "auxiliary_hamiltonian_spread": 1.4629920544576044e-05,
+      "kossakowski_dissipator_nuclear_spread": 3.6407191784089334e-05,
+      "total_spread": 5.102735495058017e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 3,
+      "auxiliary_hamiltonian_spread": 2.2387412774469377e-05,
+      "kossakowski_dissipator_nuclear_spread": 3.118755300375811e-05,
+      "total_spread": 5.2884774069057594e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 4,
+      "auxiliary_hamiltonian_spread": 2.820798272780563e-05,
+      "kossakowski_dissipator_nuclear_spread": 2.2944010271527257e-05,
+      "total_spread": 4.294914126326047e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 5,
+      "auxiliary_hamiltonian_spread": 3.0338491979811443e-05,
+      "kossakowski_dissipator_nuclear_spread": 1.0343204465757509e-05,
+      "total_spread": 3.2233220066955925e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 6,
+      "auxiliary_hamiltonian_spread": 2.8447242355392544e-05,
+      "kossakowski_dissipator_nuclear_spread": 2.3270196378176652e-05,
+      "total_spread": 1.3653459952473623e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 7,
+      "auxiliary_hamiltonian_spread": 2.5037286553144004e-05,
+      "kossakowski_dissipator_nuclear_spread": 4.576252726532399e-05,
+      "total_spread": 2.1387979523666134e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 8,
+      "auxiliary_hamiltonian_spread": 2.1327715376850606e-05,
+      "kossakowski_dissipator_nuclear_spread": 4.889576647533473e-05,
+      "total_spread": 2.8073831435156062e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 9,
+      "auxiliary_hamiltonian_spread": 2.442674997293663e-05,
+      "kossakowski_dissipator_nuclear_spread": 6.205263799839537e-05,
+      "total_spread": 6.89209316071678e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 10,
+      "auxiliary_hamiltonian_spread": 4.002301495319586e-05,
+      "kossakowski_dissipator_nuclear_spread": 0.00013560140793045006,
+      "total_spread": 0.00017633399710212627,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 11,
+      "auxiliary_hamiltonian_spread": 7.055596343172815e-05,
+      "kossakowski_dissipator_nuclear_spread": 0.00025636326994487376,
+      "total_spread": 0.00032950163681880705,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 12,
+      "auxiliary_hamiltonian_spread": 0.00011454692393146694,
+      "kossakowski_dissipator_nuclear_spread": 0.00037084345496413347,
+      "total_spread": 0.0004883766311086378,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 13,
+      "auxiliary_hamiltonian_spread": 0.00016623235033519672,
+      "kossakowski_dissipator_nuclear_spread": 0.0004540283795866038,
+      "total_spread": 0.0006228705256129112,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 14,
+      "auxiliary_hamiltonian_spread": 0.00021666801652759713,
+      "kossakowski_dissipator_nuclear_spread": 0.00048501577176059943,
+      "total_spread": 0.0007034644660033675,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 15,
+      "auxiliary_hamiltonian_spread": 0.00025597132271229213,
+      "kossakowski_dissipator_nuclear_spread": 0.0004917173361308043,
+      "total_spread": 0.0007192141068482728,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 16,
+      "auxiliary_hamiltonian_spread": 0.00027670379086086464,
+      "kossakowski_dissipator_nuclear_spread": 0.0004999676229046263,
+      "total_spread": 0.0007250419910158143,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 17,
+      "auxiliary_hamiltonian_spread": 0.0002789621359369702,
+      "kossakowski_dissipator_nuclear_spread": 0.0004984711103374791,
+      "total_spread": 0.0007323137635755929,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 18,
+      "auxiliary_hamiltonian_spread": 0.00027797998901867374,
+      "kossakowski_dissipator_nuclear_spread": 0.00044935971227269675,
+      "total_spread": 0.000713394360076838,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 19,
+      "auxiliary_hamiltonian_spread": 0.0002787991338490517,
+      "kossakowski_dissipator_nuclear_spread": 0.0003608570890454206,
+      "total_spread": 0.0006389026995460905,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 20,
+      "auxiliary_hamiltonian_spread": 0.00027509022626666304,
+      "kossakowski_dissipator_nuclear_spread": 0.00035273955807968774,
+      "total_spread": 0.0006025621928146047,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 21,
+      "auxiliary_hamiltonian_spread": 0.0002581866088214388,
+      "kossakowski_dissipator_nuclear_spread": 0.0003538281364117593,
+      "total_spread": 0.0006026479283167728,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 22,
+      "auxiliary_hamiltonian_spread": 0.00023169259929096768,
+      "kossakowski_dissipator_nuclear_spread": 0.00035369397320936783,
+      "total_spread": 0.0005854461747606646,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 23,
+      "auxiliary_hamiltonian_spread": 0.00021858232223264274,
+      "kossakowski_dissipator_nuclear_spread": 0.00032528832421360146,
+      "total_spread": 0.0005428257554580872,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 24,
+      "auxiliary_hamiltonian_spread": 0.00021688239781622668,
+      "kossakowski_dissipator_nuclear_spread": 0.0002852236156046447,
+      "total_spread": 0.000495183159118212,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 25,
+      "auxiliary_hamiltonian_spread": 0.00020806212411190984,
+      "kossakowski_dissipator_nuclear_spread": 0.0002676653427490248,
+      "total_spread": 0.000472867785142245,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 26,
+      "auxiliary_hamiltonian_spread": 0.0001925070019833098,
+      "kossakowski_dissipator_nuclear_spread": 0.00023825238314868023,
+      "total_spread": 0.00043079851082460167,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 27,
+      "auxiliary_hamiltonian_spread": 0.00017261358151039144,
+      "kossakowski_dissipator_nuclear_spread": 0.00018216654363374362,
+      "total_spread": 0.00035480952001584634,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 28,
+      "auxiliary_hamiltonian_spread": 0.00015120724857799932,
+      "kossakowski_dissipator_nuclear_spread": 0.00011800262075146027,
+      "total_spread": 0.0002511918149531747,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 29,
+      "auxiliary_hamiltonian_spread": 0.00013557597010795586,
+      "kossakowski_dissipator_nuclear_spread": 5.229187829633371e-05,
+      "total_spread": 0.000129642389137845,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 30,
+      "auxiliary_hamiltonian_spread": 0.00013134540454820055,
+      "kossakowski_dissipator_nuclear_spread": 0.00011166171113502409,
+      "total_spread": 3.0387761431882327e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 31,
+      "auxiliary_hamiltonian_spread": 0.00011960735443180154,
+      "kossakowski_dissipator_nuclear_spread": 0.00015601626339420578,
+      "total_spread": 3.900874931997531e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 32,
+      "auxiliary_hamiltonian_spread": 0.00010286873909441752,
+      "kossakowski_dissipator_nuclear_spread": 0.0001830639834114602,
+      "total_spread": 8.485880089007707e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 33,
+      "auxiliary_hamiltonian_spread": 8.862235559231412e-05,
+      "kossakowski_dissipator_nuclear_spread": 0.00022621132308295514,
+      "total_spread": 0.0001432161050811077,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 34,
+      "auxiliary_hamiltonian_spread": 7.214186988317893e-05,
+      "kossakowski_dissipator_nuclear_spread": 0.0002802890645316092,
+      "total_spread": 0.00020938284529501143,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 35,
+      "auxiliary_hamiltonian_spread": 7.572579051121875e-05,
+      "kossakowski_dissipator_nuclear_spread": 0.00026076782022974086,
+      "total_spread": 0.0002182547820947251,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 36,
+      "auxiliary_hamiltonian_spread": 0.00010203302042033121,
+      "kossakowski_dissipator_nuclear_spread": 0.00022105962751221348,
+      "total_spread": 0.00026732559769901247,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 37,
+      "auxiliary_hamiltonian_spread": 0.00013195852073089775,
+      "kossakowski_dissipator_nuclear_spread": 0.0002587488307834727,
+      "total_spread": 0.0003911600715144047,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 38,
+      "auxiliary_hamiltonian_spread": 0.00017967523858297335,
+      "kossakowski_dissipator_nuclear_spread": 0.0003319236215873422,
+      "total_spread": 0.0005121059387739458,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 39,
+      "auxiliary_hamiltonian_spread": 0.00022090311628603267,
+      "kossakowski_dissipator_nuclear_spread": 0.0003941688256458226,
+      "total_spread": 0.0006156351363707841,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 40,
+      "auxiliary_hamiltonian_spread": 0.00025576208854165056,
+      "kossakowski_dissipator_nuclear_spread": 0.00043936420504603747,
+      "total_spread": 0.0006956881598145975,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 41,
+      "auxiliary_hamiltonian_spread": 0.00028480931953683576,
+      "kossakowski_dissipator_nuclear_spread": 0.00047169784277455206,
+      "total_spread": 0.0007518242355209671,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 42,
+      "auxiliary_hamiltonian_spread": 0.00030861729762396553,
+      "kossakowski_dissipator_nuclear_spread": 0.0004906613023446188,
+      "total_spread": 0.0007868670586884301,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 43,
+      "auxiliary_hamiltonian_spread": 0.00032763467256870883,
+      "kossakowski_dissipator_nuclear_spread": 0.0004946947083013919,
+      "total_spread": 0.000810307399108264,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 44,
+      "auxiliary_hamiltonian_spread": 0.0003422013578422179,
+      "kossakowski_dissipator_nuclear_spread": 0.0004856906183987027,
+      "total_spread": 0.0008185189211514771,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 45,
+      "auxiliary_hamiltonian_spread": 0.0003526179474373769,
+      "kossakowski_dissipator_nuclear_spread": 0.0004656670014338519,
+      "total_spread": 0.0008117494294423403,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 46,
+      "auxiliary_hamiltonian_spread": 0.00035920215132061384,
+      "kossakowski_dissipator_nuclear_spread": 0.0004367940915158241,
+      "total_spread": 0.0007923763802705813,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 47,
+      "auxiliary_hamiltonian_spread": 0.00036230243892475554,
+      "kossakowski_dissipator_nuclear_spread": 0.000401296566023566,
+      "total_spread": 0.0007628641129469891,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 48,
+      "auxiliary_hamiltonian_spread": 0.00036333378237534314,
+      "kossakowski_dissipator_nuclear_spread": 0.00036130568676689094,
+      "total_spread": 0.0007255999076962989,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 49,
+      "auxiliary_hamiltonian_spread": 0.0003630088149854023,
+      "kossakowski_dissipator_nuclear_spread": 0.0003373083440969216,
+      "total_spread": 0.0006977987338627554,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 50,
+      "auxiliary_hamiltonian_spread": 0.00035996475351625417,
+      "kossakowski_dissipator_nuclear_spread": 0.00035947288255786544,
+      "total_spread": 0.000714695063146135,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 51,
+      "auxiliary_hamiltonian_spread": 0.00035446884820510704,
+      "kossakowski_dissipator_nuclear_spread": 0.00037531016303417645,
+      "total_spread": 0.0007231042480847629,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 52,
+      "auxiliary_hamiltonian_spread": 0.0003468222377628631,
+      "kossakowski_dissipator_nuclear_spread": 0.0003850261721880837,
+      "total_spread": 0.0007245446977672616,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 53,
+      "auxiliary_hamiltonian_spread": 0.00033729813283331323,
+      "kossakowski_dissipator_nuclear_spread": 0.00038902479674554803,
+      "total_spread": 0.0007236987105736857,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 54,
+      "auxiliary_hamiltonian_spread": 0.0003264446610883716,
+      "kossakowski_dissipator_nuclear_spread": 0.00038922231885053977,
+      "total_spread": 0.0007166723405542364,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 55,
+      "auxiliary_hamiltonian_spread": 0.0003146009235717484,
+      "kossakowski_dissipator_nuclear_spread": 0.00038788591875519636,
+      "total_spread": 0.000703607128435035,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 56,
+      "auxiliary_hamiltonian_spread": 0.00030199353438858137,
+      "kossakowski_dissipator_nuclear_spread": 0.00038226274005973194,
+      "total_spread": 0.000685366516432398,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 57,
+      "auxiliary_hamiltonian_spread": 0.00030355667217036133,
+      "kossakowski_dissipator_nuclear_spread": 0.0003727915368038326,
+      "total_spread": 0.0006760179069765383,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 58,
+      "auxiliary_hamiltonian_spread": 0.00030412397695572525,
+      "kossakowski_dissipator_nuclear_spread": 0.00036001244871601806,
+      "total_spread": 0.0006649873671016666,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 59,
+      "auxiliary_hamiltonian_spread": 0.0003044845225182074,
+      "kossakowski_dissipator_nuclear_spread": 0.0003436650032962575,
+      "total_spread": 0.0006495822142074003,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 60,
+      "auxiliary_hamiltonian_spread": 0.0003037384413524266,
+      "kossakowski_dissipator_nuclear_spread": 0.00033468815570648165,
+      "total_spread": 0.0006372424475781041,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 61,
+      "auxiliary_hamiltonian_spread": 0.0003011643864256021,
+      "kossakowski_dissipator_nuclear_spread": 0.0003424145038776931,
+      "total_spread": 0.0006413810122141012,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 62,
+      "auxiliary_hamiltonian_spread": 0.00029744339032687606,
+      "kossakowski_dissipator_nuclear_spread": 0.00034648657819074714,
+      "total_spread": 0.0006418094902928415,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 63,
+      "auxiliary_hamiltonian_spread": 0.0002929088449298717,
+      "kossakowski_dissipator_nuclear_spread": 0.0003474698778796662,
+      "total_spread": 0.0006411021415635646,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 64,
+      "auxiliary_hamiltonian_spread": 0.0002881576524476357,
+      "kossakowski_dissipator_nuclear_spread": 0.0003470499911011431,
+      "total_spread": 0.0006361869126190071,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 65,
+      "auxiliary_hamiltonian_spread": 0.00028293244828332225,
+      "kossakowski_dissipator_nuclear_spread": 0.00034307193166906023,
+      "total_spread": 0.0006272914676097773,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 66,
+      "auxiliary_hamiltonian_spread": 0.0002772135827875764,
+      "kossakowski_dissipator_nuclear_spread": 0.0003348421034983692,
+      "total_spread": 0.0006130254529484204,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 67,
+      "auxiliary_hamiltonian_spread": 0.00027073822692039217,
+      "kossakowski_dissipator_nuclear_spread": 0.00032310938657732427,
+      "total_spread": 0.000594764069893661,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 68,
+      "auxiliary_hamiltonian_spread": 0.0002645305972281043,
+      "kossakowski_dissipator_nuclear_spread": 0.00030791670818316536,
+      "total_spread": 0.0005731419688395455,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 69,
+      "auxiliary_hamiltonian_spread": 0.0002588130924179535,
+      "kossakowski_dissipator_nuclear_spread": 0.0002897425264924967,
+      "total_spread": 0.0005485631370461086,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 70,
+      "auxiliary_hamiltonian_spread": 0.00025308441637170224,
+      "kossakowski_dissipator_nuclear_spread": 0.0002685800737547275,
+      "total_spread": 0.0005218435066564595,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 71,
+      "auxiliary_hamiltonian_spread": 0.0002476169016863186,
+      "kossakowski_dissipator_nuclear_spread": 0.0002443739020235402,
+      "total_spread": 0.0004930746275116253,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 72,
+      "auxiliary_hamiltonian_spread": 0.00024291224215563018,
+      "kossakowski_dissipator_nuclear_spread": 0.00021911020736541234,
+      "total_spread": 0.00046302008282717277,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 73,
+      "auxiliary_hamiltonian_spread": 0.00023917922494711867,
+      "kossakowski_dissipator_nuclear_spread": 0.0001925798916196121,
+      "total_spread": 0.00043259224690371273,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 74,
+      "auxiliary_hamiltonian_spread": 0.0002364160954970305,
+      "kossakowski_dissipator_nuclear_spread": 0.000165465088164179,
+      "total_spread": 0.0004026595966027115,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 75,
+      "auxiliary_hamiltonian_spread": 0.00023477285316101697,
+      "kossakowski_dissipator_nuclear_spread": 0.00013853513376447849,
+      "total_spread": 0.0003740812755931368,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 76,
+      "auxiliary_hamiltonian_spread": 0.00023449252685113923,
+      "kossakowski_dissipator_nuclear_spread": 0.00014224433940497068,
+      "total_spread": 0.00037751085155144373,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 77,
+      "auxiliary_hamiltonian_spread": 0.00023606422637281502,
+      "kossakowski_dissipator_nuclear_spread": 0.000147915232147992,
+      "total_spread": 0.00038475983523923317,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 78,
+      "auxiliary_hamiltonian_spread": 0.0002384891696415232,
+      "kossakowski_dissipator_nuclear_spread": 0.00015348500120618635,
+      "total_spread": 0.00039276392820598264,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 79,
+      "auxiliary_hamiltonian_spread": 0.0002409713179953654,
+      "kossakowski_dissipator_nuclear_spread": 0.00015824872715196648,
+      "total_spread": 0.00040006312081519317,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 80,
+      "auxiliary_hamiltonian_spread": 0.00024324887839666565,
+      "kossakowski_dissipator_nuclear_spread": 0.00016147292369914778,
+      "total_spread": 0.0004055700005321039,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 81,
+      "auxiliary_hamiltonian_spread": 0.000245715423312206,
+      "kossakowski_dissipator_nuclear_spread": 0.00016246655631088093,
+      "total_spread": 0.00040901087133154805,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 82,
+      "auxiliary_hamiltonian_spread": 0.00024826988665298304,
+      "kossakowski_dissipator_nuclear_spread": 0.00016246098007999016,
+      "total_spread": 0.00040965322233328986,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 83,
+      "auxiliary_hamiltonian_spread": 0.0002508829009584987,
+      "kossakowski_dissipator_nuclear_spread": 0.00016048661870542966,
+      "total_spread": 0.00040937986981915477,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 84,
+      "auxiliary_hamiltonian_spread": 0.00025287311437644866,
+      "kossakowski_dissipator_nuclear_spread": 0.00015504554057685596,
+      "total_spread": 0.0004067772801140987,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 85,
+      "auxiliary_hamiltonian_spread": 0.0002539173895985429,
+      "kossakowski_dissipator_nuclear_spread": 0.00014577217250271904,
+      "total_spread": 0.00039969072375480746,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 86,
+      "auxiliary_hamiltonian_spread": 0.000254419194031523,
+      "kossakowski_dissipator_nuclear_spread": 0.00013253430511763078,
+      "total_spread": 0.00038759393040261486,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 87,
+      "auxiliary_hamiltonian_spread": 0.0002537329180517549,
+      "kossakowski_dissipator_nuclear_spread": 0.00015002388455109475,
+      "total_spread": 0.00040223394702530924,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 88,
+      "auxiliary_hamiltonian_spread": 0.00025092837496742986,
+      "kossakowski_dissipator_nuclear_spread": 0.00018275694494082677,
+      "total_spread": 0.00043053205302934916,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 89,
+      "auxiliary_hamiltonian_spread": 0.000246709513308616,
+      "kossakowski_dissipator_nuclear_spread": 0.00021521625888975038,
+      "total_spread": 0.00045725687525419466,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 90,
+      "auxiliary_hamiltonian_spread": 0.00024094295674555573,
+      "kossakowski_dissipator_nuclear_spread": 0.0002457237428820776,
+      "total_spread": 0.0004803212220307928,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 91,
+      "auxiliary_hamiltonian_spread": 0.00023356523003801753,
+      "kossakowski_dissipator_nuclear_spread": 0.00027276163015042826,
+      "total_spread": 0.0004984115357258961,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 92,
+      "auxiliary_hamiltonian_spread": 0.00022469742262007307,
+      "kossakowski_dissipator_nuclear_spread": 0.00029508947780574355,
+      "total_spread": 0.0005104758763576091,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 93,
+      "auxiliary_hamiltonian_spread": 0.00021447567182101876,
+      "kossakowski_dissipator_nuclear_spread": 0.0003118296841323377,
+      "total_spread": 0.0005158342201711916,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 94,
+      "auxiliary_hamiltonian_spread": 0.0002031853722429378,
+      "kossakowski_dissipator_nuclear_spread": 0.0003225114753623367,
+      "total_spread": 0.0005161839237572676,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 95,
+      "auxiliary_hamiltonian_spread": 0.0001910826023407589,
+      "kossakowski_dissipator_nuclear_spread": 0.00032707030271444015,
+      "total_spread": 0.0005144720517898636,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 96,
+      "auxiliary_hamiltonian_spread": 0.00017844530104985662,
+      "kossakowski_dissipator_nuclear_spread": 0.0003272839388514877,
+      "total_spread": 0.0005063418405656834,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 97,
+      "auxiliary_hamiltonian_spread": 0.0001655513724900094,
+      "kossakowski_dissipator_nuclear_spread": 0.0003257923723530529,
+      "total_spread": 0.0004921315998796347,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 98,
+      "auxiliary_hamiltonian_spread": 0.00015264970239487946,
+      "kossakowski_dissipator_nuclear_spread": 0.00031928158634926545,
+      "total_spread": 0.0004726861136983035,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 99,
+      "auxiliary_hamiltonian_spread": 0.0001399366141231437,
+      "kossakowski_dissipator_nuclear_spread": 0.00030834547002377654,
+      "total_spread": 0.00044900210475253113,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 100,
+      "auxiliary_hamiltonian_spread": 0.0001275016702501452,
+      "kossakowski_dissipator_nuclear_spread": 0.00029389561805671536,
+      "total_spread": 0.0004220816651449371,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 101,
+      "auxiliary_hamiltonian_spread": 0.00011543444321791881,
+      "kossakowski_dissipator_nuclear_spread": 0.00027687040549039107,
+      "total_spread": 0.00039295259521928083,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 102,
+      "auxiliary_hamiltonian_spread": 0.00010402915630672654,
+      "kossakowski_dissipator_nuclear_spread": 0.00025816534458115395,
+      "total_spread": 0.0003628055777685118,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 103,
+      "auxiliary_hamiltonian_spread": 9.341730989792369e-05,
+      "kossakowski_dissipator_nuclear_spread": 0.0002385827182446934,
+      "total_spread": 0.00033257482411708065,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 104,
+      "auxiliary_hamiltonian_spread": 8.367467979395321e-05,
+      "kossakowski_dissipator_nuclear_spread": 0.00021880086969454173,
+      "total_spread": 0.0003030148027865236,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 105,
+      "auxiliary_hamiltonian_spread": 7.481377465684845e-05,
+      "kossakowski_dissipator_nuclear_spread": 0.00019936101907736388,
+      "total_spread": 0.00027467943404598145,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 106,
+      "auxiliary_hamiltonian_spread": 6.677579777354595e-05,
+      "kossakowski_dissipator_nuclear_spread": 0.0001806680716916364,
+      "total_spread": 0.00024791514033440634,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 107,
+      "auxiliary_hamiltonian_spread": 5.9602579034582946e-05,
+      "kossakowski_dissipator_nuclear_spread": 0.00016300143362577347,
+      "total_spread": 0.0002230433071789734,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 108,
+      "auxiliary_hamiltonian_spread": 5.3245505385543455e-05,
+      "kossakowski_dissipator_nuclear_spread": 0.00014653207359833934,
+      "total_spread": 0.00020018633803139244,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 109,
+      "auxiliary_hamiltonian_spread": 4.759088205326539e-05,
+      "kossakowski_dissipator_nuclear_spread": 0.00013134251046765705,
+      "total_spread": 0.0001793131725905302,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 110,
+      "auxiliary_hamiltonian_spread": 4.227556484374303e-05,
+      "kossakowski_dissipator_nuclear_spread": 0.00011744805637167879,
+      "total_spread": 0.00016007579883584695,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 111,
+      "auxiliary_hamiltonian_spread": 3.743580589228726e-05,
+      "kossakowski_dissipator_nuclear_spread": 0.00010481578112539344,
+      "total_spread": 0.00014257691088085466,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 112,
+      "auxiliary_hamiltonian_spread": 3.306633396056846e-05,
+      "kossakowski_dissipator_nuclear_spread": 9.338184200410448e-05,
+      "total_spread": 0.00012674910439794605,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 113,
+      "auxiliary_hamiltonian_spread": 2.9166463115955092e-05,
+      "kossakowski_dissipator_nuclear_spread": 8.306524109767468e-05,
+      "total_spread": 0.00011250976075837671,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 114,
+      "auxiliary_hamiltonian_spread": 2.5725726741160728e-05,
+      "kossakowski_dissipator_nuclear_spread": 7.377856011959611e-05,
+      "total_spread": 9.976096374985372e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 115,
+      "auxiliary_hamiltonian_spread": 2.2726784689762866e-05,
+      "kossakowski_dissipator_nuclear_spread": 6.543492801793043e-05,
+      "total_spread": 8.839840410911412e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 116,
+      "auxiliary_hamiltonian_spread": 2.0113774331895928e-05,
+      "kossakowski_dissipator_nuclear_spread": 5.795196079477576e-05,
+      "total_spread": 7.828370131658472e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 117,
+      "auxiliary_hamiltonian_spread": 1.7840937306624753e-05,
+      "kossakowski_dissipator_nuclear_spread": 5.125365958722723e-05,
+      "total_spread": 6.929516144060625e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 118,
+      "auxiliary_hamiltonian_spread": 1.5934950455709393e-05,
+      "kossakowski_dissipator_nuclear_spread": 4.5270282384446825e-05,
+      "total_spread": 6.138950619837885e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 119,
+      "auxiliary_hamiltonian_spread": 1.4343031602059517e-05,
+      "kossakowski_dissipator_nuclear_spread": 3.993790207894886e-05,
+      "total_spread": 5.445060259741489e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 120,
+      "auxiliary_hamiltonian_spread": 1.3004463824875283e-05,
+      "kossakowski_dissipator_nuclear_spread": 3.519723434004888e-05,
+      "total_spread": 4.8357863234130795e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 121,
+      "auxiliary_hamiltonian_spread": 1.169736251368057e-05,
+      "kossakowski_dissipator_nuclear_spread": 3.099312923665267e-05,
+      "total_spread": 4.283419876392962e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 122,
+      "auxiliary_hamiltonian_spread": 1.0263554590914882e-05,
+      "kossakowski_dissipator_nuclear_spread": 2.727353631653391e-05,
+      "total_spread": 3.7669546170475926e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 123,
+      "auxiliary_hamiltonian_spread": 9.078620112725978e-06,
+      "kossakowski_dissipator_nuclear_spread": 2.3989320372682952e-05,
+      "total_spread": 3.3190138914877884e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 124,
+      "auxiliary_hamiltonian_spread": 8.210920473052666e-06,
+      "kossakowski_dissipator_nuclear_spread": 2.1094289671988922e-05,
+      "total_spread": 2.9418197453929955e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 125,
+      "auxiliary_hamiltonian_spread": 7.549872115313124e-06,
+      "kossakowski_dissipator_nuclear_spread": 1.8545275775436252e-05,
+      "total_spread": 2.6199885149216324e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 126,
+      "auxiliary_hamiltonian_spread": 7.080043302699572e-06,
+      "kossakowski_dissipator_nuclear_spread": 1.6302595497403132e-05,
+      "total_spread": 2.347993115303807e-05,
+      "channel_count": 12
+    },
+    {
+      "parent_step_index": 127,
+      "auxiliary_hamiltonian_spread": 6.772432032122788e-06,
+      "kossakowski_dissipator_nuclear_spread": 1.43299795082888e-05,
+      "total_spread": 2.119304761960387e-05,
+      "channel_count": 12
+    }
+  ]
+}

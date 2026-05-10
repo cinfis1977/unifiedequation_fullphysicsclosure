@@ -1,0 +1,270 @@
+{
+  "NOvA_app_FHC": [
+    {
+      "E": 2.25,
+      "h_geo": {
+        "norm": 3.714162177655922e-08,
+        "hermiticity_error": 0.0,
+        "trace_abs": 6.617444900424222e-24
+      },
+      "connection": {
+        "norm": 0.0,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "raw_memory_matrix_history": {
+        "mode_count": 1,
+        "gamma_inst_norm": 5.933048188283185e-10,
+        "gamma_inst_hermiticity_error": 0.0,
+        "weights_norm": 0.0,
+        "weights_first_norm": 0.0,
+        "op_norm_max": 1.0,
+        "op_norm_min": 1.0
+      }
+    },
+    {
+      "E": 4.75,
+      "h_geo": {
+        "norm": 4.420443080806264e-13,
+        "hermiticity_error": 0.0,
+        "trace_abs": 5.048709793414476e-29
+      },
+      "connection": {
+        "norm": 0.0,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "raw_memory_matrix_history": {
+        "mode_count": 1,
+        "gamma_inst_norm": 0.0,
+        "gamma_inst_hermiticity_error": 0.0,
+        "weights_norm": 0.0,
+        "weights_first_norm": 0.0,
+        "op_norm_max": 1.4142135623730951,
+        "op_norm_min": 1.4142135623730951
+      }
+    },
+    {
+      "E": 5.0,
+      "h_geo": {
+        "norm": 2.6123991699261724e-13,
+        "hermiticity_error": 0.0,
+        "trace_abs": 1.8932661725304283e-29
+      },
+      "connection": {
+        "norm": 0.0,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "raw_memory_matrix_history": {
+        "mode_count": 1,
+        "gamma_inst_norm": 0.0,
+        "gamma_inst_hermiticity_error": 0.0,
+        "weights_norm": 0.0,
+        "weights_first_norm": 0.0,
+        "op_norm_max": 1.4142135623730951,
+        "op_norm_min": 1.4142135623730951
+      }
+    },
+    {
+      "E": 12.928571428571429,
+      "h_geo": {
+        "norm": 7.188416810325054e-12,
+        "hermiticity_error": 0.0,
+        "trace_abs": 1.6155871338926322e-27
+      },
+      "connection": {
+        "norm": 0.0,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "raw_memory_matrix_history": {
+        "mode_count": 1,
+        "gamma_inst_norm": 0.0,
+        "gamma_inst_hermiticity_error": 0.0,
+        "weights_norm": 0.0,
+        "weights_first_norm": 0.0,
+        "op_norm_max": 1.4142135623730951,
+        "op_norm_min": 1.4142135623730951
+      }
+    },
+    {
+      "E": 14.357142857142858,
+      "h_geo": {
+        "norm": 1.9227234722300125e-11,
+        "hermiticity_error": 0.0,
+        "trace_abs": 3.2311742677852644e-27
+      },
+      "connection": {
+        "norm": 0.0,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "raw_memory_matrix_history": {
+        "mode_count": 1,
+        "gamma_inst_norm": 0.0,
+        "gamma_inst_hermiticity_error": 0.0,
+        "weights_norm": 0.0,
+        "weights_first_norm": 0.0,
+        "op_norm_max": 1.4142135623730951,
+        "op_norm_min": 1.4142135623730951
+      }
+    },
+    {
+      "E": 18.357142857142858,
+      "h_geo": {
+        "norm": 3.89140987561642e-11,
+        "hermiticity_error": 0.0,
+        "trace_abs": 6.462348535570529e-27
+      },
+      "connection": {
+        "norm": 0.0,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "raw_memory_matrix_history": {
+        "mode_count": 1,
+        "gamma_inst_norm": 0.0,
+        "gamma_inst_hermiticity_error": 0.0,
+        "weights_norm": 0.0,
+        "weights_first_norm": 0.0,
+        "op_norm_max": 1.4142135623730951,
+        "op_norm_min": 1.4142135623730951
+      }
+    }
+  ],
+  "NOvA_dis_FHC": [
+    {
+      "E": 1.25,
+      "h_geo": {
+        "norm": 2.8640000602663975e-08,
+        "hermiticity_error": 0.0,
+        "trace_abs": 3.308722450212111e-24
+      },
+      "connection": {
+        "norm": 0.0,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "raw_memory_matrix_history": {
+        "mode_count": 1,
+        "gamma_inst_norm": 2.606137579924137e-16,
+        "gamma_inst_hermiticity_error": 0.0,
+        "weights_norm": 0.0,
+        "weights_first_norm": 0.0,
+        "op_norm_max": 1.0,
+        "op_norm_min": 1.0
+      }
+    },
+    {
+      "E": 1.35,
+      "h_geo": {
+        "norm": 4.989583131386509e-08,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "connection": {
+        "norm": 0.0,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "raw_memory_matrix_history": {
+        "mode_count": 1,
+        "gamma_inst_norm": 9.956754454753643e-16,
+        "gamma_inst_hermiticity_error": 0.0,
+        "weights_norm": 0.0,
+        "weights_first_norm": 0.0,
+        "op_norm_max": 0.9999999999999999,
+        "op_norm_min": 0.9999999999999999
+      }
+    },
+    {
+      "E": 1.45,
+      "h_geo": {
+        "norm": 8.413278411464385e-08,
+        "hermiticity_error": 0.0,
+        "trace_abs": 6.617444900424222e-24
+      },
+      "connection": {
+        "norm": 0.0,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "raw_memory_matrix_history": {
+        "mode_count": 1,
+        "gamma_inst_norm": 3.4789995674363918e-15,
+        "gamma_inst_hermiticity_error": 0.0,
+        "weights_norm": 0.0,
+        "weights_first_norm": 0.0,
+        "op_norm_max": 1.0,
+        "op_norm_min": 1.0
+      }
+    },
+    {
+      "E": 1.95,
+      "h_geo": {
+        "norm": 2.9297643223154376e-07,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "connection": {
+        "norm": 0.0,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "raw_memory_matrix_history": {
+        "mode_count": 1,
+        "gamma_inst_norm": 8.94312078336626e-14,
+        "gamma_inst_hermiticity_error": 0.0,
+        "weights_norm": 0.0,
+        "weights_first_norm": 0.0,
+        "op_norm_max": 1.0,
+        "op_norm_min": 1.0
+      }
+    },
+    {
+      "E": 2.125,
+      "h_geo": {
+        "norm": 2.3069192433484282e-07,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "connection": {
+        "norm": 0.0,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "raw_memory_matrix_history": {
+        "mode_count": 1,
+        "gamma_inst_norm": 8.01181366472774e-14,
+        "gamma_inst_hermiticity_error": 0.0,
+        "weights_norm": 0.0,
+        "weights_first_norm": 0.0,
+        "op_norm_max": 0.9999999999999999,
+        "op_norm_min": 0.9999999999999999
+      }
+    },
+    {
+      "E": 2.75,
+      "h_geo": {
+        "norm": 1.9126920528177906e-07,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "connection": {
+        "norm": 0.0,
+        "hermiticity_error": 0.0,
+        "trace_abs": 0.0
+      },
+      "raw_memory_matrix_history": {
+        "mode_count": 1,
+        "gamma_inst_norm": 0.0,
+        "gamma_inst_hermiticity_error": 0.0,
+        "weights_norm": 1.0054186326366135e-13,
+        "weights_first_norm": 1.0047883580995447e-13,
+        "op_norm_max": 1.0,
+        "op_norm_min": 1.0
+      }
+    }
+  ]
+}

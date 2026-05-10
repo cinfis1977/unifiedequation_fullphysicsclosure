@@ -1,0 +1,79 @@
+{
+  "source": {
+    "O_s": 0.88,
+    "C_s": 0.84,
+    "M_s": 0.12,
+    "phi_s": 0.2,
+    "tau_s": 0.6,
+    "overlap_integral": 1.0,
+    "center_coords": [0.0, 0.0],
+    "center_index": [0, 0],
+    "local_weight_mass": 1.0,
+    "metadata": {
+      "provenance": "template_only",
+      "note": "placeholder instance observables, not real data"
+    }
+  },
+  "path_A": {
+    "side": "A",
+    "tau": 1.1,
+    "sigma": 0.12,
+    "omega": 0.3,
+    "b": 0.1,
+    "a": 0.08,
+    "c": 0.88,
+    "ell": 0.11,
+    "kappa": 0.14,
+    "length": 1.0,
+    "num_points": 3,
+    "end_coords": [1.0, 0.0],
+    "end_index": [2, 0],
+    "trace": {
+      "side": "A",
+      "points": [
+        [0.0, 0.0],
+        [0.5, 0.0],
+        [1.0, 0.0]
+      ],
+      "indices": [
+        [0, 0],
+        [1, 0],
+        [2, 0]
+      ],
+      "step_size": 0.5,
+      "total_length": 1.0,
+      "terminated_reason": "template_endpoint"
+    }
+  },
+  "path_B": {
+    "side": "B",
+    "tau": 0.95,
+    "sigma": 0.1,
+    "omega": 0.28,
+    "b": 0.09,
+    "a": 0.07,
+    "c": 0.9,
+    "ell": 0.1,
+    "kappa": 0.13,
+    "length": 1.0,
+    "num_points": 3,
+    "end_coords": [-1.0, 0.0],
+    "end_index": [0, 2],
+    "trace": {
+      "side": "B",
+      "points": [
+        [0.0, 0.0],
+        [-0.5, 0.0],
+        [-1.0, 0.0]
+      ],
+      "indices": [
+        [0, 0],
+        [0, 1],
+        [0, 2]
+      ],
+      "step_size": 0.5,
+      "total_length": 1.0,
+      "terminated_reason": "template_endpoint"
+    }
+  }
+}

@@ -1,0 +1,2938 @@
+{
+  "current_label": "route-free adaptive mesh certificate candidate, diagnostic-only",
+  "full_physics_closure": false,
+  "benchmark_result": null,
+  "benchmark_relevance": "none; numerical theorem diagnostic only",
+  "legacy_free_model_path": true,
+  "uses_legacy_weak_runner": false,
+  "diagnostic_only": true,
+  "active_path_change": "none",
+  "source_json": "out\\weak_batch17_eval_20260401\\route_free_combined_kossakowski_step_bound_129_py314_fastpc.json",
+  "source_limitation": "Uses midpoint-sampled combined K_i from the source artifact. This is an adaptive mesh candidate, not an interval-enclosed certificate.",
+  "theorem_target": "Replace midpoint-sampled K_i by interval-enclosed K_i, then promote the adaptive mesh only after certification.",
+  "targets": [
+    0.25,
+    0.1,
+    0.05
+  ],
+  "summary_by_target_epsilon": {
+    "0.25": {
+      "target_epsilon": 0.25,
+      "max_adaptive_point_count": 148,
+      "max_adaptive_substep_count": 147,
+      "max_subdivision_per_base_step": 2,
+      "max_achieved_global_bound": 0.24766867671657197,
+      "max_uniform_substep_count": 256,
+      "min_adaptive_over_uniform_substep_ratio": 0.55859375,
+      "max_adaptive_over_uniform_substep_ratio": 1.0
+    },
+    "0.1": {
+      "target_epsilon": 0.1,
+      "max_adaptive_point_count": 241,
+      "max_adaptive_substep_count": 240,
+      "max_subdivision_per_base_step": 5,
+      "max_achieved_global_bound": 0.09987376001401765,
+      "max_uniform_substep_count": 512,
+      "min_adaptive_over_uniform_substep_ratio": 0.45703125,
+      "max_adaptive_over_uniform_substep_ratio": 0.62890625
+    },
+    "0.05": {
+      "target_epsilon": 0.05,
+      "max_adaptive_point_count": 415,
+      "max_adaptive_substep_count": 414,
+      "max_subdivision_per_base_step": 11,
+      "max_achieved_global_bound": 0.0499898759001567,
+      "max_uniform_substep_count": 1024,
+      "min_adaptive_over_uniform_substep_ratio": 0.404296875,
+      "max_adaptive_over_uniform_substep_ratio": 0.7838541666666666
+    }
+  },
+  "packs": {
+    "NOvA": {
+      "pack_label": "NOvA",
+      "channel_count": 4,
+      "channels": {
+        "NOvA_app_FHC": {
+          "pack_label": "NOvA",
+          "channel_name": "NOvA_app_FHC",
+          "channel_type": "appearance",
+          "is_antinu": false,
+          "source_runtime_points": 129,
+          "source_base_step_count": 128,
+          "source_total_bound": 0.3709613302901537,
+          "source_auxiliary_hamiltonian_bound": 0.16532105065007277,
+          "source_kossakowski_dissipator_bound": 0.20750852463758682,
+          "dominant_non_total_component": "kossakowski_dissipator_nuclear",
+          "candidate_by_target_epsilon": {
+            "0.25": {
+              "target_epsilon": 0.25,
+              "base_global_bound": 0.3709613302901537,
+              "achieved_global_bound": 0.24720795677562526,
+              "base_step_count": 128,
+              "adaptive_substep_count": 147,
+              "adaptive_point_count": 148,
+              "max_subdivision_per_base_step": 2,
+              "mean_subdivision_per_base_step": 1.1484375,
+              "uniform_subdivision_factor": 2,
+              "uniform_substep_count": 256,
+              "adaptive_over_uniform_substep_ratio": 0.57421875,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.01736278032095454,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.00868139016047727
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.016999829761001516,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.008499914880500758
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.016930969027235055,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.008465484513617528
+                },
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.015297365850576608,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007648682925288304
+                },
+                {
+                  "base_step_index": 13,
+                  "base_local_bound": 0.01507084355614373,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007535421778071865
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.01454999332427504,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.00727499666213752
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.014487470375439734,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007243735187719867
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.013941040509966128,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006970520254983064
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.013255373030206331,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006627686515103166
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.012883811289820536,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006441905644910268
+                }
+              ]
+            },
+            "0.1": {
+              "target_epsilon": 0.1,
+              "base_global_bound": 0.3709613302901537,
+              "achieved_global_bound": 0.09984589345969362,
+              "base_step_count": 128,
+              "adaptive_substep_count": 240,
+              "adaptive_point_count": 241,
+              "max_subdivision_per_base_step": 5,
+              "mean_subdivision_per_base_step": 1.875,
+              "uniform_subdivision_factor": 4,
+              "uniform_substep_count": 512,
+              "adaptive_over_uniform_substep_ratio": 0.46875,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.01736278032095454,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0034725560641909077
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.016999829761001516,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0033999659522003034
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.016930969027235055,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.003386193805447011
+                },
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.015297365850576608,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0030594731701153216
+                },
+                {
+                  "base_step_index": 13,
+                  "base_local_bound": 0.01507084355614373,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0030141687112287463
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.01454999332427504,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.002909998664855008
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.014487470375439734,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0028974940750879467
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.013941040509966128,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.002788208101993226
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.013255373030206331,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0026510746060412664
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.012883811289820536,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0025767622579641073
+                }
+              ]
+            },
+            "0.05": {
+              "target_epsilon": 0.05,
+              "base_global_bound": 0.3709613302901537,
+              "achieved_global_bound": 0.0498972861303248,
+              "base_step_count": 128,
+              "adaptive_substep_count": 414,
+              "adaptive_point_count": 415,
+              "max_subdivision_per_base_step": 11,
+              "mean_subdivision_per_base_step": 3.234375,
+              "uniform_subdivision_factor": 8,
+              "uniform_substep_count": 1024,
+              "adaptive_over_uniform_substep_ratio": 0.404296875,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.01736278032095454,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.0015784345746322308
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.016999829761001516,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.001545439069181956
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.016930969027235055,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.0015391790024759141
+                },
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.015297365850576608,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.0013906696227796915
+                },
+                {
+                  "base_step_index": 13,
+                  "base_local_bound": 0.01507084355614373,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0015070843556143731
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.01454999332427504,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.001454999332427504
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.014487470375439734,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0014487470375439734
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.013941040509966128,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.001394104050996613
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.013255373030206331,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0013255373030206332
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.012883811289820536,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0012883811289820537
+                }
+              ]
+            }
+          }
+        },
+        "NOvA_app_RHC": {
+          "pack_label": "NOvA",
+          "channel_name": "NOvA_app_RHC",
+          "channel_type": "appearance",
+          "is_antinu": true,
+          "source_runtime_points": 129,
+          "source_base_step_count": 128,
+          "source_total_bound": 0.37096017421399824,
+          "source_auxiliary_hamiltonian_bound": 0.16532105065007277,
+          "source_kossakowski_dissipator_bound": 0.20750852463758682,
+          "dominant_non_total_component": "kossakowski_dissipator_nuclear",
+          "candidate_by_target_epsilon": {
+            "0.25": {
+              "target_epsilon": 0.25,
+              "base_global_bound": 0.37096017421399824,
+              "achieved_global_bound": 0.24720714535020227,
+              "base_step_count": 128,
+              "adaptive_substep_count": 147,
+              "adaptive_point_count": 148,
+              "max_subdivision_per_base_step": 2,
+              "mean_subdivision_per_base_step": 1.1484375,
+              "uniform_subdivision_factor": 2,
+              "uniform_substep_count": 256,
+              "adaptive_over_uniform_substep_ratio": 0.57421875,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.017362748521133595,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.008681374260566798
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.016999794963744656,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.008499897481872328
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.016930943478590886,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.008465471739295443
+                },
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.015297325775865933,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007648662887932966
+                },
+                {
+                  "base_step_index": 13,
+                  "base_local_bound": 0.015070823978657593,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0075354119893287965
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.014549947151547504,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007274973575773752
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.014487425108235513,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007243712554117756
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.013940993705401568,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006970496852700784
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.013255326990515195,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006627663495257598
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.012883768404434892,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006441884202217446
+                }
+              ]
+            },
+            "0.1": {
+              "target_epsilon": 0.1,
+              "base_global_bound": 0.37096017421399824,
+              "achieved_global_bound": 0.09984552934459104,
+              "base_step_count": 128,
+              "adaptive_substep_count": 240,
+              "adaptive_point_count": 241,
+              "max_subdivision_per_base_step": 5,
+              "mean_subdivision_per_base_step": 1.875,
+              "uniform_subdivision_factor": 4,
+              "uniform_substep_count": 512,
+              "adaptive_over_uniform_substep_ratio": 0.46875,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.017362748521133595,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.003472549704226719
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.016999794963744656,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.003399958992748931
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.016930943478590886,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.003386188695718177
+                },
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.015297325775865933,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0030594651551731867
+                },
+                {
+                  "base_step_index": 13,
+                  "base_local_bound": 0.015070823978657593,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0030141647957315186
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.014549947151547504,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0029099894303095007
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.014487425108235513,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0028974850216471025
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.013940993705401568,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0027881987410803134
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.013255326990515195,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.002651065398103039
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.012883768404434892,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0025767536808869785
+                }
+              ]
+            },
+            "0.05": {
+              "target_epsilon": 0.05,
+              "base_global_bound": 0.37096017421399824,
+              "achieved_global_bound": 0.049897075579903326,
+              "base_step_count": 128,
+              "adaptive_substep_count": 414,
+              "adaptive_point_count": 415,
+              "max_subdivision_per_base_step": 11,
+              "mean_subdivision_per_base_step": 3.234375,
+              "uniform_subdivision_factor": 8,
+              "uniform_substep_count": 1024,
+              "adaptive_over_uniform_substep_ratio": 0.404296875,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.017362748521133595,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.0015784316837394177
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.016999794963744656,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.0015454359057949687
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.016930943478590886,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.0015391766798718988
+                },
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.015297325775865933,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.0013906659796241757
+                },
+                {
+                  "base_step_index": 13,
+                  "base_local_bound": 0.015070823978657593,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0015070823978657593
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.014549947151547504,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0014549947151547503
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.014487425108235513,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0014487425108235513
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.013940993705401568,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0013940993705401567
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.013255326990515195,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0013255326990515195
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.012883768404434892,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0012883768404434893
+                }
+              ]
+            }
+          }
+        },
+        "NOvA_dis_FHC": {
+          "pack_label": "NOvA",
+          "channel_name": "NOvA_dis_FHC",
+          "channel_type": "disappearance",
+          "is_antinu": false,
+          "source_runtime_points": 129,
+          "source_base_step_count": 128,
+          "source_total_bound": 0.37103440515567976,
+          "source_auxiliary_hamiltonian_bound": 0.16532105065007277,
+          "source_kossakowski_dissipator_bound": 0.20750852463758682,
+          "dominant_non_total_component": "kossakowski_dissipator_nuclear",
+          "candidate_by_target_epsilon": {
+            "0.25": {
+              "target_epsilon": 0.25,
+              "base_global_bound": 0.37103440515567976,
+              "achieved_global_bound": 0.24725924649444347,
+              "base_step_count": 128,
+              "adaptive_substep_count": 147,
+              "adaptive_point_count": 148,
+              "max_subdivision_per_base_step": 2,
+              "mean_subdivision_per_base_step": 1.1484375,
+              "uniform_subdivision_factor": 2,
+              "uniform_substep_count": 256,
+              "adaptive_over_uniform_substep_ratio": 0.57421875,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.017364790365272116,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.008682395182636058
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.01700202927115626,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.00850101463557813
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.0169325839390418,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0084662919695209
+                },
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.01529989894493831,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007649949472469155
+                },
+                {
+                  "base_step_index": 13,
+                  "base_local_bound": 0.015072081035243769,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0075360405176218845
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.014552911870224386,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007276455935112193
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.014490331683826593,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0072451658419132965
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.01394399899405508,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.00697199949702754
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.013258283167373484,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006629141583686742
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.012886522045857513,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006443261022928757
+                }
+              ]
+            },
+            "0.1": {
+              "target_epsilon": 0.1,
+              "base_global_bound": 0.37103440515567976,
+              "achieved_global_bound": 0.09986890896872713,
+              "base_step_count": 128,
+              "adaptive_substep_count": 240,
+              "adaptive_point_count": 241,
+              "max_subdivision_per_base_step": 5,
+              "mean_subdivision_per_base_step": 1.875,
+              "uniform_subdivision_factor": 4,
+              "uniform_substep_count": 512,
+              "adaptive_over_uniform_substep_ratio": 0.46875,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.017364790365272116,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.003472958073054423
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.01700202927115626,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0034004058542312517
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.0169325839390418,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0033865167878083602
+                },
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.01529989894493831,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0030599797889876617
+                },
+                {
+                  "base_step_index": 13,
+                  "base_local_bound": 0.015072081035243769,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.003014416207048754
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.014552911870224386,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.002910582374044877
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.014490331683826593,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0028980663367653187
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.01394399899405508,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0027887997988110163
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.013258283167373484,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.002651656633474697
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.012886522045857513,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0025773044091715025
+                }
+              ]
+            },
+            "0.05": {
+              "target_epsilon": 0.05,
+              "base_global_bound": 0.37103440515567976,
+              "achieved_global_bound": 0.049910594908273785,
+              "base_step_count": 128,
+              "adaptive_substep_count": 414,
+              "adaptive_point_count": 415,
+              "max_subdivision_per_base_step": 11,
+              "mean_subdivision_per_base_step": 3.234375,
+              "uniform_subdivision_factor": 8,
+              "uniform_substep_count": 1024,
+              "adaptive_over_uniform_substep_ratio": 0.404296875,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.017364790365272116,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.0015786173059338287
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.01700202927115626,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.001545639024650569
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.0169325839390418,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.0015393258126401637
+                },
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.01529989894493831,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.001390899904085301
+                },
+                {
+                  "base_step_index": 13,
+                  "base_local_bound": 0.015072081035243769,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.001507208103524377
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.014552911870224386,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0014552911870224386
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.014490331683826593,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0014490331683826593
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.01394399899405508,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0013943998994055081
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.013258283167373484,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0013258283167373484
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.012886522045857513,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0012886522045857513
+                }
+              ]
+            }
+          }
+        },
+        "NOvA_dis_RHC": {
+          "pack_label": "NOvA",
+          "channel_name": "NOvA_dis_RHC",
+          "channel_type": "disappearance",
+          "is_antinu": true,
+          "source_runtime_points": 129,
+          "source_base_step_count": 128,
+          "source_total_bound": 0.37102813034720744,
+          "source_auxiliary_hamiltonian_bound": 0.16532105065007277,
+          "source_kossakowski_dissipator_bound": 0.20750852463758682,
+          "dominant_non_total_component": "kossakowski_dissipator_nuclear",
+          "candidate_by_target_epsilon": {
+            "0.25": {
+              "target_epsilon": 0.25,
+              "base_global_bound": 0.37102813034720744,
+              "achieved_global_bound": 0.24725484233990824,
+              "base_step_count": 128,
+              "adaptive_substep_count": 147,
+              "adaptive_point_count": 148,
+              "max_subdivision_per_base_step": 2,
+              "mean_subdivision_per_base_step": 1.1484375,
+              "uniform_subdivision_factor": 2,
+              "uniform_substep_count": 256,
+              "adaptive_over_uniform_substep_ratio": 0.57421875,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.01736461776592187,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.008682308882960935
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.01700184040267502,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.00850092020133751
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.016932445269096544,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.008466222634548272
+                },
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.015299681432114241,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0076498407160571205
+                },
+                {
+                  "base_step_index": 13,
+                  "base_local_bound": 0.015071974774851516,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007535987387425758
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.014552661259311693,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007276330629655847
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.014490085987803047,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007245042993901524
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.01394374495374153,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006971872476870765
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.013258033278562302,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006629016639281151
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.012886289277635644,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006443144638817822
+                }
+              ]
+            },
+            "0.1": {
+              "target_epsilon": 0.1,
+              "base_global_bound": 0.37102813034720744,
+              "achieved_global_bound": 0.09986693267042329,
+              "base_step_count": 128,
+              "adaptive_substep_count": 240,
+              "adaptive_point_count": 241,
+              "max_subdivision_per_base_step": 5,
+              "mean_subdivision_per_base_step": 1.875,
+              "uniform_subdivision_factor": 4,
+              "uniform_substep_count": 512,
+              "adaptive_over_uniform_substep_ratio": 0.46875,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.01736461776592187,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.003472923553184374
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.01700184040267502,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.003400368080535004
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.016932445269096544,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0033864890538193087
+                },
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.015299681432114241,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.003059936286422848
+                },
+                {
+                  "base_step_index": 13,
+                  "base_local_bound": 0.015071974774851516,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0030143949549703035
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.014552661259311693,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0029105322518623387
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.014490085987803047,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0028980171975606095
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.01394374495374153,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.002788748990748306
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.013258033278562302,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0026516066557124604
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.012886289277635644,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0025772578555271286
+                }
+              ]
+            },
+            "0.05": {
+              "target_epsilon": 0.05,
+              "base_global_bound": 0.37102813034720744,
+              "achieved_global_bound": 0.04990945210942168,
+              "base_step_count": 128,
+              "adaptive_substep_count": 414,
+              "adaptive_point_count": 415,
+              "max_subdivision_per_base_step": 11,
+              "mean_subdivision_per_base_step": 3.234375,
+              "uniform_subdivision_factor": 8,
+              "uniform_substep_count": 1024,
+              "adaptive_over_uniform_substep_ratio": 0.404296875,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.01736461776592187,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.0015786016150838064
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.01700184040267502,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.0015456218547886382
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.016932445269096544,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.001539313206281504
+                },
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.015299681432114241,
+                  "subdivision_count": 11,
+                  "achieved_local_bound": 0.0013908801301922037
+                },
+                {
+                  "base_step_index": 13,
+                  "base_local_bound": 0.015071974774851516,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0015071974774851517
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.014552661259311693,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0014552661259311693
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.014490085987803047,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0014490085987803047
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.01394374495374153,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.001394374495374153
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.013258033278562302,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0013258033278562302
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.012886289277635644,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0012886289277635643
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "MINOS": {
+      "pack_label": "MINOS",
+      "channel_count": 4,
+      "channels": {
+        "MINOS_dis_FHC": {
+          "pack_label": "MINOS",
+          "channel_name": "MINOS_dis_FHC",
+          "channel_type": "disappearance",
+          "is_antinu": false,
+          "source_runtime_points": 129,
+          "source_base_step_count": 128,
+          "source_total_bound": 0.33583865391888146,
+          "source_auxiliary_hamiltonian_bound": 0.1495054124356991,
+          "source_kossakowski_dissipator_bound": 0.18768958570377556,
+          "dominant_non_total_component": "kossakowski_dissipator_nuclear",
+          "candidate_by_target_epsilon": {
+            "0.25": {
+              "target_epsilon": 0.25,
+              "base_global_bound": 0.33583865391888146,
+              "achieved_global_bound": 0.24766867671657197,
+              "base_step_count": 128,
+              "adaptive_substep_count": 143,
+              "adaptive_point_count": 144,
+              "max_subdivision_per_base_step": 2,
+              "mean_subdivision_per_base_step": 1.1171875,
+              "uniform_subdivision_factor": 2,
+              "uniform_substep_count": 256,
+              "adaptive_over_uniform_substep_ratio": 0.55859375,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.014327954729104682,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007163977364552341
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.014269451711979816,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007134725855989908
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.013671925017691565,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0068359625088457825
+                },
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.013377030871516208,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006688515435758104
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.012185403904930352,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006092701952465176
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.011983266679600224,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.005991633339800112
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.011959515056662106,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.005979757528331053
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.011631847577409371,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0058159237887046855
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.01153437812702796,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.00576718906351398
+                },
+                {
+                  "base_step_index": 23,
+                  "base_local_bound": 0.011018223050107101,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.005509111525053551
+                }
+              ]
+            },
+            "0.1": {
+              "target_epsilon": 0.1,
+              "base_global_bound": 0.33583865391888146,
+              "achieved_global_bound": 0.09987376001401765,
+              "base_step_count": 128,
+              "adaptive_substep_count": 234,
+              "adaptive_point_count": 235,
+              "max_subdivision_per_base_step": 5,
+              "mean_subdivision_per_base_step": 1.828125,
+              "uniform_subdivision_factor": 4,
+              "uniform_substep_count": 512,
+              "adaptive_over_uniform_substep_ratio": 0.45703125,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.014327954729104682,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0028655909458209362
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.014269451711979816,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.002853890342395963
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.013671925017691565,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.002734385003538313
+                },
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.013377030871516208,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0026754061743032415
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.012185403904930352,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0024370807809860704
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.011983266679600224,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0023966533359200447
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.011959515056662106,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0029898787641655265
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.011631847577409371,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0029079618943523428
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.01153437812702796,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.00288359453175699
+                },
+                {
+                  "base_step_index": 23,
+                  "base_local_bound": 0.011018223050107101,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0027545557625267753
+                }
+              ]
+            },
+            "0.05": {
+              "target_epsilon": 0.05,
+              "base_global_bound": 0.33583865391888146,
+              "achieved_global_bound": 0.0499898759001567,
+              "base_step_count": 128,
+              "adaptive_substep_count": 403,
+              "adaptive_point_count": 404,
+              "max_subdivision_per_base_step": 10,
+              "mean_subdivision_per_base_step": 3.1484375,
+              "uniform_subdivision_factor": 7,
+              "uniform_substep_count": 896,
+              "adaptive_over_uniform_substep_ratio": 0.4497767857142857,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.014327954729104682,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0014327954729104681
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.014269451711979816,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0014269451711979816
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.013671925017691565,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0013671925017691565
+                },
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.013377030871516208,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0013377030871516208
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.012185403904930352,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0013539337672144837
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.011983266679600224,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.001331474075511136
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.011959515056662106,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0013288350062957896
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.011631847577409371,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0012924275086010411
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.01153437812702796,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0012815975696697734
+                },
+                {
+                  "base_step_index": 23,
+                  "base_local_bound": 0.011018223050107101,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0012242470055674557
+                }
+              ]
+            }
+          }
+        },
+        "MINOS_app_FHC": {
+          "pack_label": "MINOS",
+          "channel_name": "MINOS_app_FHC",
+          "channel_type": "appearance",
+          "is_antinu": false,
+          "source_runtime_points": 129,
+          "source_base_step_count": 128,
+          "source_total_bound": 0.3358384023370979,
+          "source_auxiliary_hamiltonian_bound": 0.1495054124356991,
+          "source_kossakowski_dissipator_bound": 0.18768958570377556,
+          "dominant_non_total_component": "kossakowski_dissipator_nuclear",
+          "candidate_by_target_epsilon": {
+            "0.25": {
+              "target_epsilon": 0.25,
+              "base_global_bound": 0.3358384023370979,
+              "achieved_global_bound": 0.24766847847731513,
+              "base_step_count": 128,
+              "adaptive_substep_count": 143,
+              "adaptive_point_count": 144,
+              "max_subdivision_per_base_step": 2,
+              "mean_subdivision_per_base_step": 1.1171875,
+              "uniform_subdivision_factor": 2,
+              "uniform_substep_count": 256,
+              "adaptive_over_uniform_substep_ratio": 0.55859375,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.014327948548237355,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0071639742741186774
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.014269446093019621,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007134723046509811
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.013671917775645514,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006835958887822757
+                },
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.013377026367790378,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006688513183895189
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.012185395772343089,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006092697886171544
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.011983257523454603,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.005991628761727302
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.011959506055075673,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.005979753027537837
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.011631844093500942,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.005815922046750471
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.011534368853875487,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.005767184426937744
+                },
+                {
+                  "base_step_index": 23,
+                  "base_local_bound": 0.011018213890214987,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.005509106945107494
+                }
+              ]
+            },
+            "0.1": {
+              "target_epsilon": 0.1,
+              "base_global_bound": 0.3358384023370979,
+              "achieved_global_bound": 0.0998736728795739,
+              "base_step_count": 128,
+              "adaptive_substep_count": 234,
+              "adaptive_point_count": 235,
+              "max_subdivision_per_base_step": 5,
+              "mean_subdivision_per_base_step": 1.828125,
+              "uniform_subdivision_factor": 4,
+              "uniform_substep_count": 512,
+              "adaptive_over_uniform_substep_ratio": 0.45703125,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.014327948548237355,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.002865589709647471
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.014269446093019621,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.002853889218603924
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.013671917775645514,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.002734383555129103
+                },
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.013377026367790378,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0026754052735580756
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.012185395772343089,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0024370791544686176
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.011983257523454603,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0023966515046909206
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.011959506055075673,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0029898765137689183
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.011631844093500942,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0029079610233752355
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.011534368853875487,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.002883592213468872
+                },
+                {
+                  "base_step_index": 23,
+                  "base_local_bound": 0.011018213890214987,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.002754553472553747
+                }
+              ]
+            },
+            "0.05": {
+              "target_epsilon": 0.05,
+              "base_global_bound": 0.3358384023370979,
+              "achieved_global_bound": 0.049989826272982915,
+              "base_step_count": 128,
+              "adaptive_substep_count": 403,
+              "adaptive_point_count": 404,
+              "max_subdivision_per_base_step": 10,
+              "mean_subdivision_per_base_step": 3.1484375,
+              "uniform_subdivision_factor": 7,
+              "uniform_substep_count": 896,
+              "adaptive_over_uniform_substep_ratio": 0.4497767857142857,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.014327948548237355,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0014327948548237355
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.014269446093019621,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.001426944609301962
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.013671917775645514,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0013671917775645514
+                },
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.013377026367790378,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0013377026367790378
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.012185395772343089,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0013539328635936766
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.011983257523454603,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0013314730581616226
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.011959506055075673,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0013288340061195193
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.011631844093500942,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0012924271215001048
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.011534368853875487,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0012815965393194986
+                },
+                {
+                  "base_step_index": 23,
+                  "base_local_bound": 0.011018213890214987,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0012242459878016652
+                }
+              ]
+            }
+          }
+        },
+        "MINOS_app_RHC": {
+          "pack_label": "MINOS",
+          "channel_name": "MINOS_app_RHC",
+          "channel_type": "appearance",
+          "is_antinu": true,
+          "source_runtime_points": 129,
+          "source_base_step_count": 128,
+          "source_total_bound": 0.3358377412973237,
+          "source_auxiliary_hamiltonian_bound": 0.1495054124356991,
+          "source_kossakowski_dissipator_bound": 0.18768958570377556,
+          "dominant_non_total_component": "kossakowski_dissipator_nuclear",
+          "candidate_by_target_epsilon": {
+            "0.25": {
+              "target_epsilon": 0.25,
+              "base_global_bound": 0.3358377412973237,
+              "achieved_global_bound": 0.24766795759962926,
+              "base_step_count": 128,
+              "adaptive_substep_count": 143,
+              "adaptive_point_count": 144,
+              "max_subdivision_per_base_step": 2,
+              "mean_subdivision_per_base_step": 1.1171875,
+              "uniform_subdivision_factor": 2,
+              "uniform_substep_count": 256,
+              "adaptive_over_uniform_substep_ratio": 0.55859375,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.014327932307429072,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007163966153714536
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.014269431328673398,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007134715664336699
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.013671898746495886,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006835949373247943
+                },
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.01337701453382529,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006688507266912645
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.012185374403221445,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006092687201610722
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.011983233464865559,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.005991616732432779
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.011959482402596946,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.005979741201298473
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.011631834939201285,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0058159174696006425
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.01153434448785933,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.005767172243929665
+                },
+                {
+                  "base_step_index": 23,
+                  "base_local_bound": 0.01101818982182304,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.00550909491091152
+                }
+              ]
+            },
+            "0.1": {
+              "target_epsilon": 0.1,
+              "base_global_bound": 0.3358377412973237,
+              "achieved_global_bound": 0.09987344393314558,
+              "base_step_count": 128,
+              "adaptive_substep_count": 234,
+              "adaptive_point_count": 235,
+              "max_subdivision_per_base_step": 5,
+              "mean_subdivision_per_base_step": 1.828125,
+              "uniform_subdivision_factor": 4,
+              "uniform_substep_count": 512,
+              "adaptive_over_uniform_substep_ratio": 0.45703125,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.014327932307429072,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0028655864614858142
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.014269431328673398,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.00285388626573468
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.013671898746495886,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0027343797492991773
+                },
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.01337701453382529,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0026754029067650583
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.012185374403221445,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.002437074880644289
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.011983233464865559,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0023966466929731117
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.011959482402596946,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0029898706006492365
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.011631834939201285,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0029079587348003213
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.01153434448785933,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0028835861219648324
+                },
+                {
+                  "base_step_index": 23,
+                  "base_local_bound": 0.01101818982182304,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.00275454745545576
+                }
+              ]
+            },
+            "0.05": {
+              "target_epsilon": 0.05,
+              "base_global_bound": 0.3358377412973237,
+              "achieved_global_bound": 0.049989695878012205,
+              "base_step_count": 128,
+              "adaptive_substep_count": 403,
+              "adaptive_point_count": 404,
+              "max_subdivision_per_base_step": 10,
+              "mean_subdivision_per_base_step": 3.1484375,
+              "uniform_subdivision_factor": 7,
+              "uniform_substep_count": 896,
+              "adaptive_over_uniform_substep_ratio": 0.4497767857142857,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.014327932307429072,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0014327932307429071
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.014269431328673398,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.00142694313286734
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.013671898746495886,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0013671898746495886
+                },
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.01337701453382529,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0013377014533825292
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.012185374403221445,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0013539304892468272
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.011983233464865559,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.001331470384985062
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.011959482402596946,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0013288313780663273
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.011631834939201285,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0012924261043556983
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.01153434448785933,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.00128159383198437
+                },
+                {
+                  "base_step_index": 23,
+                  "base_local_bound": 0.01101818982182304,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0012242433135358933
+                }
+              ]
+            }
+          }
+        },
+        "MINOS_dis_RHC": {
+          "pack_label": "MINOS",
+          "channel_name": "MINOS_dis_RHC",
+          "channel_type": "disappearance",
+          "is_antinu": true,
+          "source_runtime_points": 129,
+          "source_base_step_count": 128,
+          "source_total_bound": 0.33582112612417503,
+          "source_auxiliary_hamiltonian_bound": 0.1495054124356991,
+          "source_kossakowski_dissipator_bound": 0.18768958570377556,
+          "dominant_non_total_component": "kossakowski_dissipator_nuclear",
+          "candidate_by_target_epsilon": {
+            "0.25": {
+              "target_epsilon": 0.25,
+              "base_global_bound": 0.33582112612417503,
+              "achieved_global_bound": 0.24765486535638584,
+              "base_step_count": 128,
+              "adaptive_substep_count": 143,
+              "adaptive_point_count": 144,
+              "max_subdivision_per_base_step": 2,
+              "mean_subdivision_per_base_step": 1.1171875,
+              "uniform_subdivision_factor": 2,
+              "uniform_substep_count": 256,
+              "adaptive_over_uniform_substep_ratio": 0.55859375,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.014327524100355087,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007163762050177543
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.014269060231978393,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.007134530115989197
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.013671420455372178,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006835710227686089
+                },
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.013376717091261262,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006688358545630631
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.012184837297618496,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.006092418648809248
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.011982628760117464,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.005991314380058732
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.01195888790538545,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.005979443952692725
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.0116316048491012,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0058158024245506
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.011533732055819854,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.005766866027909927
+                },
+                {
+                  "base_step_index": 23,
+                  "base_local_bound": 0.011017584870217246,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.005508792435108623
+                }
+              ]
+            },
+            "0.1": {
+              "target_epsilon": 0.1,
+              "base_global_bound": 0.33582112612417503,
+              "achieved_global_bound": 0.09986768935996754,
+              "base_step_count": 128,
+              "adaptive_substep_count": 234,
+              "adaptive_point_count": 235,
+              "max_subdivision_per_base_step": 5,
+              "mean_subdivision_per_base_step": 1.828125,
+              "uniform_subdivision_factor": 4,
+              "uniform_substep_count": 512,
+              "adaptive_over_uniform_substep_ratio": 0.45703125,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.014327524100355087,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0028655048200710172
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.014269060231978393,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.002853812046395679
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.013671420455372178,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0027342840910744353
+                },
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.013376717091261262,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0026753434182522524
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.012184837297618496,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.0024369674595236994
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.011982628760117464,
+                  "subdivision_count": 5,
+                  "achieved_local_bound": 0.002396525752023493
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.01195888790538545,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0029897219763463626
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.0116316048491012,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0029079012122753
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.011533732055819854,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0028834330139549634
+                },
+                {
+                  "base_step_index": 23,
+                  "base_local_bound": 0.011017584870217246,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0027543962175543115
+                }
+              ]
+            },
+            "0.05": {
+              "target_epsilon": 0.05,
+              "base_global_bound": 0.33582112612417503,
+              "achieved_global_bound": 0.04998641838858826,
+              "base_step_count": 128,
+              "adaptive_substep_count": 403,
+              "adaptive_point_count": 404,
+              "max_subdivision_per_base_step": 10,
+              "mean_subdivision_per_base_step": 3.1484375,
+              "uniform_subdivision_factor": 7,
+              "uniform_substep_count": 896,
+              "adaptive_over_uniform_substep_ratio": 0.4497767857142857,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 17,
+                  "base_local_bound": 0.014327524100355087,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0014327524100355086
+                },
+                {
+                  "base_step_index": 16,
+                  "base_local_bound": 0.014269060231978393,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0014269060231978394
+                },
+                {
+                  "base_step_index": 18,
+                  "base_local_bound": 0.013671420455372178,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0013671420455372177
+                },
+                {
+                  "base_step_index": 15,
+                  "base_local_bound": 0.013376717091261262,
+                  "subdivision_count": 10,
+                  "achieved_local_bound": 0.0013376717091261262
+                },
+                {
+                  "base_step_index": 19,
+                  "base_local_bound": 0.012184837297618496,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0013538708108464996
+                },
+                {
+                  "base_step_index": 21,
+                  "base_local_bound": 0.011982628760117464,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0013314031955686072
+                },
+                {
+                  "base_step_index": 20,
+                  "base_local_bound": 0.01195888790538545,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0013287653228206055
+                },
+                {
+                  "base_step_index": 14,
+                  "base_local_bound": 0.0116316048491012,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.001292400538789022
+                },
+                {
+                  "base_step_index": 22,
+                  "base_local_bound": 0.011533732055819854,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.0012815257839799837
+                },
+                {
+                  "base_step_index": 23,
+                  "base_local_bound": 0.011017584870217246,
+                  "subdivision_count": 9,
+                  "achieved_local_bound": 0.001224176096690805
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "T2K": {
+      "pack_label": "T2K",
+      "channel_count": 4,
+      "channels": {
+        "T2K_app_FHC": {
+          "pack_label": "T2K",
+          "channel_name": "T2K_app_FHC",
+          "channel_type": "appearance",
+          "is_antinu": false,
+          "source_runtime_points": 129,
+          "source_base_step_count": 128,
+          "source_total_bound": 0.13125233034008799,
+          "source_auxiliary_hamiltonian_bound": 0.05814912753096453,
+          "source_kossakowski_dissipator_bound": 0.07316617045449172,
+          "dominant_non_total_component": "kossakowski_dissipator_nuclear",
+          "candidate_by_target_epsilon": {
+            "0.25": {
+              "target_epsilon": 0.25,
+              "base_global_bound": 0.13125233034008799,
+              "achieved_global_bound": 0.13125233034008799,
+              "base_step_count": 128,
+              "adaptive_substep_count": 128,
+              "adaptive_point_count": 129,
+              "max_subdivision_per_base_step": 1,
+              "mean_subdivision_per_base_step": 1.0,
+              "uniform_subdivision_factor": 1,
+              "uniform_substep_count": 128,
+              "adaptive_over_uniform_substep_ratio": 1.0,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 42,
+                  "base_local_bound": 0.0023171832788616213,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0023171832788616213
+                },
+                {
+                  "base_step_index": 43,
+                  "base_local_bound": 0.0023118027707922212,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0023118027707922212
+                },
+                {
+                  "base_step_index": 41,
+                  "base_local_bound": 0.0023069410382944937,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0023069410382944937
+                },
+                {
+                  "base_step_index": 44,
+                  "base_local_bound": 0.002280573277913876,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.002280573277913876
+                },
+                {
+                  "base_step_index": 40,
+                  "base_local_bound": 0.0022689132931412335,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0022689132931412335
+                },
+                {
+                  "base_step_index": 45,
+                  "base_local_bound": 0.002223674269614599,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.002223674269614599
+                },
+                {
+                  "base_step_index": 39,
+                  "base_local_bound": 0.0022044125661403735,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0022044125661403735
+                },
+                {
+                  "base_step_index": 46,
+                  "base_local_bound": 0.002144013297390106,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.002144013297390106
+                },
+                {
+                  "base_step_index": 38,
+                  "base_local_bound": 0.002115786058858356,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.002115786058858356
+                },
+                {
+                  "base_step_index": 47,
+                  "base_local_bound": 0.002045346485713228,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.002045346485713228
+                }
+              ]
+            },
+            "0.1": {
+              "target_epsilon": 0.1,
+              "base_global_bound": 0.13125233034008799,
+              "achieved_global_bound": 0.0994192907945228,
+              "base_step_count": 128,
+              "adaptive_substep_count": 161,
+              "adaptive_point_count": 162,
+              "max_subdivision_per_base_step": 2,
+              "mean_subdivision_per_base_step": 1.2578125,
+              "uniform_subdivision_factor": 2,
+              "uniform_substep_count": 256,
+              "adaptive_over_uniform_substep_ratio": 0.62890625,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 42,
+                  "base_local_bound": 0.0023171832788616213,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011585916394308106
+                },
+                {
+                  "base_step_index": 43,
+                  "base_local_bound": 0.0023118027707922212,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011559013853961106
+                },
+                {
+                  "base_step_index": 41,
+                  "base_local_bound": 0.0023069410382944937,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011534705191472469
+                },
+                {
+                  "base_step_index": 44,
+                  "base_local_bound": 0.002280573277913876,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.001140286638956938
+                },
+                {
+                  "base_step_index": 40,
+                  "base_local_bound": 0.0022689132931412335,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011344566465706168
+                },
+                {
+                  "base_step_index": 45,
+                  "base_local_bound": 0.002223674269614599,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011118371348072995
+                },
+                {
+                  "base_step_index": 39,
+                  "base_local_bound": 0.0022044125661403735,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011022062830701868
+                },
+                {
+                  "base_step_index": 46,
+                  "base_local_bound": 0.002144013297390106,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.001072006648695053
+                },
+                {
+                  "base_step_index": 38,
+                  "base_local_bound": 0.002115786058858356,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.001057893029429178
+                },
+                {
+                  "base_step_index": 47,
+                  "base_local_bound": 0.002045346485713228,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.001022673242856614
+                }
+              ]
+            },
+            "0.05": {
+              "target_epsilon": 0.05,
+              "base_global_bound": 0.13125233034008799,
+              "achieved_global_bound": 0.04998472970406485,
+              "base_step_count": 128,
+              "adaptive_substep_count": 301,
+              "adaptive_point_count": 302,
+              "max_subdivision_per_base_step": 4,
+              "mean_subdivision_per_base_step": 2.3515625,
+              "uniform_subdivision_factor": 3,
+              "uniform_substep_count": 384,
+              "adaptive_over_uniform_substep_ratio": 0.7838541666666666,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 42,
+                  "base_local_bound": 0.0023171832788616213,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005792958197154053
+                },
+                {
+                  "base_step_index": 43,
+                  "base_local_bound": 0.0023118027707922212,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005779506926980553
+                },
+                {
+                  "base_step_index": 41,
+                  "base_local_bound": 0.0023069410382944937,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005767352595736234
+                },
+                {
+                  "base_step_index": 44,
+                  "base_local_bound": 0.002280573277913876,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.000570143319478469
+                },
+                {
+                  "base_step_index": 40,
+                  "base_local_bound": 0.0022689132931412335,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005672283232853084
+                },
+                {
+                  "base_step_index": 45,
+                  "base_local_bound": 0.002223674269614599,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005559185674036498
+                },
+                {
+                  "base_step_index": 39,
+                  "base_local_bound": 0.0022044125661403735,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005511031415350934
+                },
+                {
+                  "base_step_index": 46,
+                  "base_local_bound": 0.002144013297390106,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005360033243475265
+                },
+                {
+                  "base_step_index": 38,
+                  "base_local_bound": 0.002115786058858356,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.000528946514714589
+                },
+                {
+                  "base_step_index": 47,
+                  "base_local_bound": 0.002045346485713228,
+                  "subdivision_count": 3,
+                  "achieved_local_bound": 0.0006817821619044093
+                }
+              ]
+            }
+          }
+        },
+        "T2K_app_RHC": {
+          "pack_label": "T2K",
+          "channel_name": "T2K_app_RHC",
+          "channel_type": "appearance",
+          "is_antinu": true,
+          "source_runtime_points": 129,
+          "source_base_step_count": 128,
+          "source_total_bound": 0.13122040640259636,
+          "source_auxiliary_hamiltonian_bound": 0.05814912753096453,
+          "source_kossakowski_dissipator_bound": 0.07316617045449172,
+          "dominant_non_total_component": "kossakowski_dissipator_nuclear",
+          "candidate_by_target_epsilon": {
+            "0.25": {
+              "target_epsilon": 0.25,
+              "base_global_bound": 0.13122040640259636,
+              "achieved_global_bound": 0.13122040640259636,
+              "base_step_count": 128,
+              "adaptive_substep_count": 128,
+              "adaptive_point_count": 129,
+              "max_subdivision_per_base_step": 1,
+              "mean_subdivision_per_base_step": 1.0,
+              "uniform_subdivision_factor": 1,
+              "uniform_substep_count": 128,
+              "adaptive_over_uniform_substep_ratio": 1.0,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 42,
+                  "base_local_bound": 0.002316850718496714,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.002316850718496714
+                },
+                {
+                  "base_step_index": 43,
+                  "base_local_bound": 0.0023114579939190727,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0023114579939190727
+                },
+                {
+                  "base_step_index": 41,
+                  "base_local_bound": 0.002306633216211449,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.002306633216211449
+                },
+                {
+                  "base_step_index": 44,
+                  "base_local_bound": 0.0022802046304287874,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0022802046304287874
+                },
+                {
+                  "base_step_index": 40,
+                  "base_local_bound": 0.0022686302752334005,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0022686302752334005
+                },
+                {
+                  "base_step_index": 45,
+                  "base_local_bound": 0.002223282833540394,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.002223282833540394
+                },
+                {
+                  "base_step_index": 39,
+                  "base_local_bound": 0.002204154024395614,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.002204154024395614
+                },
+                {
+                  "base_step_index": 46,
+                  "base_local_bound": 0.002143600525401665,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.002143600525401665
+                },
+                {
+                  "base_step_index": 38,
+                  "base_local_bound": 0.002115551301436908,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.002115551301436908
+                },
+                {
+                  "base_step_index": 47,
+                  "base_local_bound": 0.0020449141535592514,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0020449141535592514
+                }
+              ]
+            },
+            "0.1": {
+              "target_epsilon": 0.1,
+              "base_global_bound": 0.13122040640259636,
+              "achieved_global_bound": 0.099393958640762,
+              "base_step_count": 128,
+              "adaptive_substep_count": 161,
+              "adaptive_point_count": 162,
+              "max_subdivision_per_base_step": 2,
+              "mean_subdivision_per_base_step": 1.2578125,
+              "uniform_subdivision_factor": 2,
+              "uniform_substep_count": 256,
+              "adaptive_over_uniform_substep_ratio": 0.62890625,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 42,
+                  "base_local_bound": 0.002316850718496714,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.001158425359248357
+                },
+                {
+                  "base_step_index": 43,
+                  "base_local_bound": 0.0023114579939190727,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011557289969595364
+                },
+                {
+                  "base_step_index": 41,
+                  "base_local_bound": 0.002306633216211449,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011533166081057246
+                },
+                {
+                  "base_step_index": 44,
+                  "base_local_bound": 0.0022802046304287874,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011401023152143937
+                },
+                {
+                  "base_step_index": 40,
+                  "base_local_bound": 0.0022686302752334005,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011343151376167003
+                },
+                {
+                  "base_step_index": 45,
+                  "base_local_bound": 0.002223282833540394,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.001111641416770197
+                },
+                {
+                  "base_step_index": 39,
+                  "base_local_bound": 0.002204154024395614,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.001102077012197807
+                },
+                {
+                  "base_step_index": 46,
+                  "base_local_bound": 0.002143600525401665,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0010718002627008326
+                },
+                {
+                  "base_step_index": 38,
+                  "base_local_bound": 0.002115551301436908,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.001057775650718454
+                },
+                {
+                  "base_step_index": 47,
+                  "base_local_bound": 0.0020449141535592514,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0010224570767796257
+                }
+              ]
+            },
+            "0.05": {
+              "target_epsilon": 0.05,
+              "base_global_bound": 0.13122040640259636,
+              "achieved_global_bound": 0.049972112119646646,
+              "base_step_count": 128,
+              "adaptive_substep_count": 301,
+              "adaptive_point_count": 302,
+              "max_subdivision_per_base_step": 4,
+              "mean_subdivision_per_base_step": 2.3515625,
+              "uniform_subdivision_factor": 3,
+              "uniform_substep_count": 384,
+              "adaptive_over_uniform_substep_ratio": 0.7838541666666666,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 42,
+                  "base_local_bound": 0.002316850718496714,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005792126796241785
+                },
+                {
+                  "base_step_index": 43,
+                  "base_local_bound": 0.0023114579939190727,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005778644984797682
+                },
+                {
+                  "base_step_index": 41,
+                  "base_local_bound": 0.002306633216211449,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005766583040528623
+                },
+                {
+                  "base_step_index": 44,
+                  "base_local_bound": 0.0022802046304287874,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005700511576071968
+                },
+                {
+                  "base_step_index": 40,
+                  "base_local_bound": 0.0022686302752334005,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005671575688083501
+                },
+                {
+                  "base_step_index": 45,
+                  "base_local_bound": 0.002223282833540394,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005558207083850985
+                },
+                {
+                  "base_step_index": 39,
+                  "base_local_bound": 0.002204154024395614,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005510385060989035
+                },
+                {
+                  "base_step_index": 46,
+                  "base_local_bound": 0.002143600525401665,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005359001313504163
+                },
+                {
+                  "base_step_index": 38,
+                  "base_local_bound": 0.002115551301436908,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.000528887825359227
+                },
+                {
+                  "base_step_index": 47,
+                  "base_local_bound": 0.0020449141535592514,
+                  "subdivision_count": 3,
+                  "achieved_local_bound": 0.0006816380511864171
+                }
+              ]
+            }
+          }
+        },
+        "T2K_dis_FHC": {
+          "pack_label": "T2K",
+          "channel_name": "T2K_dis_FHC",
+          "channel_type": "disappearance",
+          "is_antinu": false,
+          "source_runtime_points": 129,
+          "source_base_step_count": 128,
+          "source_total_bound": 0.13114707769543169,
+          "source_auxiliary_hamiltonian_bound": 0.05814912753096453,
+          "source_kossakowski_dissipator_bound": 0.07316617045449172,
+          "dominant_non_total_component": "kossakowski_dissipator_nuclear",
+          "candidate_by_target_epsilon": {
+            "0.25": {
+              "target_epsilon": 0.25,
+              "base_global_bound": 0.13114707769543169,
+              "achieved_global_bound": 0.13114707769543169,
+              "base_step_count": 128,
+              "adaptive_substep_count": 128,
+              "adaptive_point_count": 129,
+              "max_subdivision_per_base_step": 1,
+              "mean_subdivision_per_base_step": 1.0,
+              "uniform_subdivision_factor": 1,
+              "uniform_substep_count": 128,
+              "adaptive_over_uniform_substep_ratio": 1.0,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 42,
+                  "base_local_bound": 0.0023160868294966187,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0023160868294966187
+                },
+                {
+                  "base_step_index": 43,
+                  "base_local_bound": 0.002310666043688614,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.002310666043688614
+                },
+                {
+                  "base_step_index": 41,
+                  "base_local_bound": 0.0023059261508683497,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0023059261508683497
+                },
+                {
+                  "base_step_index": 44,
+                  "base_local_bound": 0.0022793578495812596,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0022793578495812596
+                },
+                {
+                  "base_step_index": 40,
+                  "base_local_bound": 0.0022679801849082113,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0022679801849082113
+                },
+                {
+                  "base_step_index": 45,
+                  "base_local_bound": 0.0022223837074811467,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0022223837074811467
+                },
+                {
+                  "base_step_index": 39,
+                  "base_local_bound": 0.0022035601556502377,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0022035601556502377
+                },
+                {
+                  "base_step_index": 46,
+                  "base_local_bound": 0.0021426523909219733,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0021426523909219733
+                },
+                {
+                  "base_step_index": 38,
+                  "base_local_bound": 0.0021150120651228983,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0021150120651228983
+                },
+                {
+                  "base_step_index": 47,
+                  "base_local_bound": 0.0020439210895493148,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0020439210895493148
+                }
+              ]
+            },
+            "0.1": {
+              "target_epsilon": 0.1,
+              "base_global_bound": 0.13114707769543169,
+              "achieved_global_bound": 0.09933577120821659,
+              "base_step_count": 128,
+              "adaptive_substep_count": 161,
+              "adaptive_point_count": 162,
+              "max_subdivision_per_base_step": 2,
+              "mean_subdivision_per_base_step": 1.2578125,
+              "uniform_subdivision_factor": 2,
+              "uniform_substep_count": 256,
+              "adaptive_over_uniform_substep_ratio": 0.62890625,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 42,
+                  "base_local_bound": 0.0023160868294966187,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011580434147483094
+                },
+                {
+                  "base_step_index": 43,
+                  "base_local_bound": 0.002310666043688614,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.001155333021844307
+                },
+                {
+                  "base_step_index": 41,
+                  "base_local_bound": 0.0023059261508683497,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011529630754341749
+                },
+                {
+                  "base_step_index": 44,
+                  "base_local_bound": 0.0022793578495812596,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011396789247906298
+                },
+                {
+                  "base_step_index": 40,
+                  "base_local_bound": 0.0022679801849082113,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011339900924541057
+                },
+                {
+                  "base_step_index": 45,
+                  "base_local_bound": 0.0022223837074811467,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011111918537405733
+                },
+                {
+                  "base_step_index": 39,
+                  "base_local_bound": 0.0022035601556502377,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011017800778251189
+                },
+                {
+                  "base_step_index": 46,
+                  "base_local_bound": 0.0021426523909219733,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0010713261954609866
+                },
+                {
+                  "base_step_index": 38,
+                  "base_local_bound": 0.0021150120651228983,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0010575060325614491
+                },
+                {
+                  "base_step_index": 47,
+                  "base_local_bound": 0.0020439210895493148,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0010219605447746574
+                }
+              ]
+            },
+            "0.05": {
+              "target_epsilon": 0.05,
+              "base_global_bound": 0.13114707769543169,
+              "achieved_global_bound": 0.04994312978614267,
+              "base_step_count": 128,
+              "adaptive_substep_count": 301,
+              "adaptive_point_count": 302,
+              "max_subdivision_per_base_step": 4,
+              "mean_subdivision_per_base_step": 2.3515625,
+              "uniform_subdivision_factor": 3,
+              "uniform_substep_count": 384,
+              "adaptive_over_uniform_substep_ratio": 0.7838541666666666,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 42,
+                  "base_local_bound": 0.0023160868294966187,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005790217073741547
+                },
+                {
+                  "base_step_index": 43,
+                  "base_local_bound": 0.002310666043688614,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005776665109221536
+                },
+                {
+                  "base_step_index": 41,
+                  "base_local_bound": 0.0023059261508683497,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005764815377170874
+                },
+                {
+                  "base_step_index": 44,
+                  "base_local_bound": 0.0022793578495812596,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005698394623953149
+                },
+                {
+                  "base_step_index": 40,
+                  "base_local_bound": 0.0022679801849082113,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005669950462270528
+                },
+                {
+                  "base_step_index": 45,
+                  "base_local_bound": 0.0022223837074811467,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005555959268702867
+                },
+                {
+                  "base_step_index": 39,
+                  "base_local_bound": 0.0022035601556502377,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005508900389125594
+                },
+                {
+                  "base_step_index": 46,
+                  "base_local_bound": 0.0021426523909219733,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005356630977304933
+                },
+                {
+                  "base_step_index": 38,
+                  "base_local_bound": 0.0021150120651228983,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005287530162807246
+                },
+                {
+                  "base_step_index": 47,
+                  "base_local_bound": 0.0020439210895493148,
+                  "subdivision_count": 3,
+                  "achieved_local_bound": 0.0006813070298497716
+                }
+              ]
+            }
+          }
+        },
+        "T2K_dis_RHC": {
+          "pack_label": "T2K",
+          "channel_name": "T2K_dis_RHC",
+          "channel_type": "disappearance",
+          "is_antinu": true,
+          "source_runtime_points": 129,
+          "source_base_step_count": 128,
+          "source_total_bound": 0.13113264448201423,
+          "source_auxiliary_hamiltonian_bound": 0.05814912753096453,
+          "source_kossakowski_dissipator_bound": 0.07316617045449172,
+          "dominant_non_total_component": "kossakowski_dissipator_nuclear",
+          "candidate_by_target_epsilon": {
+            "0.25": {
+              "target_epsilon": 0.25,
+              "base_global_bound": 0.13113264448201423,
+              "achieved_global_bound": 0.13113264448201423,
+              "base_step_count": 128,
+              "adaptive_substep_count": 128,
+              "adaptive_point_count": 129,
+              "max_subdivision_per_base_step": 1,
+              "mean_subdivision_per_base_step": 1.0,
+              "uniform_subdivision_factor": 1,
+              "uniform_substep_count": 128,
+              "adaptive_over_uniform_substep_ratio": 1.0,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 42,
+                  "base_local_bound": 0.0023159364731147156,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0023159364731147156
+                },
+                {
+                  "base_step_index": 43,
+                  "base_local_bound": 0.002310510164012987,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.002310510164012987
+                },
+                {
+                  "base_step_index": 41,
+                  "base_local_bound": 0.0023057869790913143,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0023057869790913143
+                },
+                {
+                  "base_step_index": 44,
+                  "base_local_bound": 0.0022791911775929116,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0022791911775929116
+                },
+                {
+                  "base_step_index": 40,
+                  "base_local_bound": 0.002267852227529447,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.002267852227529447
+                },
+                {
+                  "base_step_index": 45,
+                  "base_local_bound": 0.0022222067323841616,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0022222067323841616
+                },
+                {
+                  "base_step_index": 39,
+                  "base_local_bound": 0.0022034432643712686,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0022034432643712686
+                },
+                {
+                  "base_step_index": 46,
+                  "base_local_bound": 0.0021424657694989776,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0021424657694989776
+                },
+                {
+                  "base_step_index": 38,
+                  "base_local_bound": 0.0021149059271521093,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.0021149059271521093
+                },
+                {
+                  "base_step_index": 47,
+                  "base_local_bound": 0.002043725624650482,
+                  "subdivision_count": 1,
+                  "achieved_local_bound": 0.002043725624650482
+                }
+              ]
+            },
+            "0.1": {
+              "target_epsilon": 0.1,
+              "base_global_bound": 0.13113264448201423,
+              "achieved_global_bound": 0.09932431825176259,
+              "base_step_count": 128,
+              "adaptive_substep_count": 161,
+              "adaptive_point_count": 162,
+              "max_subdivision_per_base_step": 2,
+              "mean_subdivision_per_base_step": 1.2578125,
+              "uniform_subdivision_factor": 2,
+              "uniform_substep_count": 256,
+              "adaptive_over_uniform_substep_ratio": 0.62890625,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 42,
+                  "base_local_bound": 0.0023159364731147156,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011579682365573578
+                },
+                {
+                  "base_step_index": 43,
+                  "base_local_bound": 0.002310510164012987,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011552550820064936
+                },
+                {
+                  "base_step_index": 41,
+                  "base_local_bound": 0.0023057869790913143,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011528934895456572
+                },
+                {
+                  "base_step_index": 44,
+                  "base_local_bound": 0.0022791911775929116,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011395955887964558
+                },
+                {
+                  "base_step_index": 40,
+                  "base_local_bound": 0.002267852227529447,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011339261137647235
+                },
+                {
+                  "base_step_index": 45,
+                  "base_local_bound": 0.0022222067323841616,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011111033661920808
+                },
+                {
+                  "base_step_index": 39,
+                  "base_local_bound": 0.0022034432643712686,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0011017216321856343
+                },
+                {
+                  "base_step_index": 46,
+                  "base_local_bound": 0.0021424657694989776,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0010712328847494888
+                },
+                {
+                  "base_step_index": 38,
+                  "base_local_bound": 0.0021149059271521093,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.0010574529635760546
+                },
+                {
+                  "base_step_index": 47,
+                  "base_local_bound": 0.002043725624650482,
+                  "subdivision_count": 2,
+                  "achieved_local_bound": 0.001021862812325241
+                }
+              ]
+            },
+            "0.05": {
+              "target_epsilon": 0.05,
+              "base_global_bound": 0.13113264448201423,
+              "achieved_global_bound": 0.049937425230442485,
+              "base_step_count": 128,
+              "adaptive_substep_count": 301,
+              "adaptive_point_count": 302,
+              "max_subdivision_per_base_step": 4,
+              "mean_subdivision_per_base_step": 2.3515625,
+              "uniform_subdivision_factor": 3,
+              "uniform_substep_count": 384,
+              "adaptive_over_uniform_substep_ratio": 0.7838541666666666,
+              "top_refined_intervals": [
+                {
+                  "base_step_index": 42,
+                  "base_local_bound": 0.0023159364731147156,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005789841182786789
+                },
+                {
+                  "base_step_index": 43,
+                  "base_local_bound": 0.002310510164012987,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005776275410032468
+                },
+                {
+                  "base_step_index": 41,
+                  "base_local_bound": 0.0023057869790913143,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005764467447728286
+                },
+                {
+                  "base_step_index": 44,
+                  "base_local_bound": 0.0022791911775929116,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005697977943982279
+                },
+                {
+                  "base_step_index": 40,
+                  "base_local_bound": 0.002267852227529447,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005669630568823617
+                },
+                {
+                  "base_step_index": 45,
+                  "base_local_bound": 0.0022222067323841616,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005555516830960404
+                },
+                {
+                  "base_step_index": 39,
+                  "base_local_bound": 0.0022034432643712686,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005508608160928172
+                },
+                {
+                  "base_step_index": 46,
+                  "base_local_bound": 0.0021424657694989776,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005356164423747444
+                },
+                {
+                  "base_step_index": 38,
+                  "base_local_bound": 0.0021149059271521093,
+                  "subdivision_count": 4,
+                  "achieved_local_bound": 0.0005287264817880273
+                },
+                {
+                  "base_step_index": 47,
+                  "base_local_bound": 0.002043725624650482,
+                  "subdivision_count": 3,
+                  "achieved_local_bound": 0.0006812418748834941
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1939 @@
+{
+  "per_setting": {
+    "00": {
+      "active_rates_at_readout": {
+        "common": 0.0,
+        "loss_a_down": 0.0,
+        "loss_a_up": 0.0,
+        "loss_b_down": 0.0,
+        "loss_b_up": 0.0,
+        "pair": 0.0
+      },
+      "base_probabilities": {
+        "P_00": 1e-10,
+        "P_0m": 1e-10,
+        "P_0p": 1e-10,
+        "P_coinc_all": 0.9999999994999998,
+        "P_m0": 1.000000082740371e-10,
+        "P_mm": 0.07322330473746211,
+        "P_mp": 0.4267766950125378,
+        "P_p0": 1e-10,
+        "P_pm": 0.4267766950125379,
+        "P_pp": 0.07322330473746214,
+        "P_sum_all": 0.9999999999999999
+      },
+      "engine_output": {
+        "config": {
+          "n_steps": 256,
+          "positivity_floor": 1e-10,
+          "project_positive_every": 8,
+          "renormalize_trace_every": 1,
+          "store_trajectory": false
+        },
+        "dimension": 9,
+        "engine": "UnifiedGKSLv2",
+        "evolution_variable": "t_s",
+        "final_audit": {
+          "hermiticity_error": 0.0,
+          "max_eigenvalue": 0.9999999991999999,
+          "min_eigenvalue": 1e-10,
+          "purity": 0.9999999983999999,
+          "trace_error": 0.0,
+          "trace_imag": 0.0,
+          "trace_real": 1.0
+        },
+        "final_observables": {
+          "observed_probabilities": {
+            "E_cond_obs": -0.7071067809037049,
+            "P_00": 1e-10,
+            "P_0m": 1e-10,
+            "P_0p": 1e-10,
+            "P_coinc_acc": 0.9999999994999998,
+            "P_m0": 1.000000082740371e-10,
+            "P_mm": 0.07322330473746211,
+            "P_mp": 0.4267766950125378,
+            "P_p0": 1e-10,
+            "P_pm": 0.4267766950125379,
+            "P_pp": 0.07322330473746214,
+            "P_sum_all": 0.9999999999999999,
+            "gate_acceptance": 1.0,
+            "gate_reject": 0.0
+          }
+        },
+        "metadata": {
+          "computed_locked_param_hash": "b19a87c96a1b0a28c96294874cf0d84edb5e8fb99a343d36035cc4a4d3b7831d",
+          "declared_locked_param_hash": null,
+          "dynamic_time_model": true,
+          "hash_verified": true,
+          "integration_span_s": 5e-09,
+          "locked_param_hash": "b19a87c96a1b0a28c96294874cf0d84edb5e8fb99a343d36035cc4a4d3b7831d",
+          "provider_label": "ENTANGLEMENT_SECTOR_ADAPTER_V1",
+          "raw_span_s": 5e-09,
+          "sector": "entanglement",
+          "setting_pair": "00",
+          "state_dimension": 9,
+          "t_emit_s": 0.0,
+          "t_read_s": 5e-09
+        },
+        "rho_final": [
+          [
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.4999999996500001
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 1.6826817716350482e-24,
+              "real": -0.4999999995499999
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1.000000082740371e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": -1.6826817716350482e-24,
+              "real": -0.4999999995499999
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.4999999996499999
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            }
+          ]
+        ],
+        "u0": 0.0,
+        "u1": 5e-09
+      },
+      "hamiltonian_readout_norm_fro": 2.8284271247461903,
+      "measurement": {
+        "alice": {
+          "eta": 1.0,
+          "phi_eff": 0.0,
+          "phi_nom": 0.0,
+          "setting": "a",
+          "theta_eff": 0.0,
+          "theta_nom": 0.0
+        },
+        "bob": {
+          "eta": 1.0,
+          "phi_eff": 0.0,
+          "phi_nom": 0.0,
+          "setting": "b",
+          "theta_eff": 0.7853981633974483,
+          "theta_nom": 0.7853981633974483
+        }
+      },
+      "observed_probabilities": {
+        "P_00": 1e-10,
+        "P_0m": 1e-10,
+        "P_0p": 1e-10,
+        "P_coinc_acc": 0.9999999994999998,
+        "P_m0": 1.000000082740371e-10,
+        "P_mm": 0.07322330473746211,
+        "P_mp": 0.4267766950125378,
+        "P_p0": 1e-10,
+        "P_pm": 0.4267766950125379,
+        "P_pp": 0.07322330473746214,
+        "P_sum_all": 0.9999999999999999,
+        "gate_acceptance": 1.0,
+        "gate_reject": 0.0
+      },
+      "setting_pair": "00",
+      "state_audit": {
+        "hermiticity_error": 0.0,
+        "max_eigenvalue": 0.9999999991999999,
+        "min_eigenvalue": 1e-10,
+        "purity": 0.9999999983999999,
+        "trace_error": 0.0,
+        "trace_imag": 0.0,
+        "trace_real": 1.0
+      },
+      "timing": {
+        "delta_t_s": 0.0,
+        "gate_half_width_s": 5e-10,
+        "gate_shape": "hard",
+        "jitter_sigma_s": 0.0,
+        "split_a": 0.5,
+        "split_b": 0.5,
+        "t_arrive_a_s": 5e-09,
+        "t_arrive_b_s": 5e-09,
+        "t_early_s": 5e-09,
+        "t_emit_s": 0.0,
+        "t_late_s": 5e-09,
+        "t_read_s": 5e-09,
+        "tau_detach_s": 1e-12,
+        "w_shared_duration_s": 0.0
+      }
+    },
+    "01": {
+      "active_rates_at_readout": {
+        "common": 0.0,
+        "loss_a_down": 0.0,
+        "loss_a_up": 0.0,
+        "loss_b_down": 0.0,
+        "loss_b_up": 0.0,
+        "pair": 0.0
+      },
+      "base_probabilities": {
+        "P_00": 1e-10,
+        "P_0m": 1e-10,
+        "P_0p": 1e-10,
+        "P_coinc_all": 0.9999999994999998,
+        "P_m0": 1.000000082740371e-10,
+        "P_mm": 0.07322330473746211,
+        "P_mp": 0.4267766950125378,
+        "P_p0": 1e-10,
+        "P_pm": 0.4267766950125379,
+        "P_pp": 0.07322330473746214,
+        "P_sum_all": 0.9999999999999999
+      },
+      "engine_output": {
+        "config": {
+          "n_steps": 256,
+          "positivity_floor": 1e-10,
+          "project_positive_every": 8,
+          "renormalize_trace_every": 1,
+          "store_trajectory": false
+        },
+        "dimension": 9,
+        "engine": "UnifiedGKSLv2",
+        "evolution_variable": "t_s",
+        "final_audit": {
+          "hermiticity_error": 0.0,
+          "max_eigenvalue": 0.9999999991999999,
+          "min_eigenvalue": 1e-10,
+          "purity": 0.9999999983999999,
+          "trace_error": 0.0,
+          "trace_imag": 0.0,
+          "trace_real": 1.0
+        },
+        "final_observables": {
+          "observed_probabilities": {
+            "E_cond_obs": -0.7071067809037049,
+            "P_00": 1e-10,
+            "P_0m": 1e-10,
+            "P_0p": 1e-10,
+            "P_coinc_acc": 0.9999999994999998,
+            "P_m0": 1.000000082740371e-10,
+            "P_mm": 0.07322330473746211,
+            "P_mp": 0.4267766950125378,
+            "P_p0": 1e-10,
+            "P_pm": 0.4267766950125379,
+            "P_pp": 0.07322330473746214,
+            "P_sum_all": 0.9999999999999999,
+            "gate_acceptance": 1.0,
+            "gate_reject": 0.0
+          }
+        },
+        "metadata": {
+          "computed_locked_param_hash": "b19a87c96a1b0a28c96294874cf0d84edb5e8fb99a343d36035cc4a4d3b7831d",
+          "declared_locked_param_hash": null,
+          "dynamic_time_model": true,
+          "hash_verified": true,
+          "integration_span_s": 5e-09,
+          "locked_param_hash": "b19a87c96a1b0a28c96294874cf0d84edb5e8fb99a343d36035cc4a4d3b7831d",
+          "provider_label": "ENTANGLEMENT_SECTOR_ADAPTER_V1",
+          "raw_span_s": 5e-09,
+          "sector": "entanglement",
+          "setting_pair": "01",
+          "state_dimension": 9,
+          "t_emit_s": 0.0,
+          "t_read_s": 5e-09
+        },
+        "rho_final": [
+          [
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.4999999996500001
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 1.6826817716350482e-24,
+              "real": -0.4999999995499999
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1.000000082740371e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": -1.6826817716350482e-24,
+              "real": -0.4999999995499999
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.4999999996499999
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            }
+          ]
+        ],
+        "u0": 0.0,
+        "u1": 5e-09
+      },
+      "hamiltonian_readout_norm_fro": 2.8284271247461903,
+      "measurement": {
+        "alice": {
+          "eta": 1.0,
+          "phi_eff": 0.0,
+          "phi_nom": 0.0,
+          "setting": "a",
+          "theta_eff": 0.0,
+          "theta_nom": 0.0
+        },
+        "bob": {
+          "eta": 1.0,
+          "phi_eff": 0.0,
+          "phi_nom": 0.0,
+          "setting": "bp",
+          "theta_eff": -0.7853981633974483,
+          "theta_nom": -0.7853981633974483
+        }
+      },
+      "observed_probabilities": {
+        "P_00": 1e-10,
+        "P_0m": 1e-10,
+        "P_0p": 1e-10,
+        "P_coinc_acc": 0.9999999994999998,
+        "P_m0": 1.000000082740371e-10,
+        "P_mm": 0.07322330473746211,
+        "P_mp": 0.4267766950125378,
+        "P_p0": 1e-10,
+        "P_pm": 0.4267766950125379,
+        "P_pp": 0.07322330473746214,
+        "P_sum_all": 0.9999999999999999,
+        "gate_acceptance": 1.0,
+        "gate_reject": 0.0
+      },
+      "setting_pair": "01",
+      "state_audit": {
+        "hermiticity_error": 0.0,
+        "max_eigenvalue": 0.9999999991999999,
+        "min_eigenvalue": 1e-10,
+        "purity": 0.9999999983999999,
+        "trace_error": 0.0,
+        "trace_imag": 0.0,
+        "trace_real": 1.0
+      },
+      "timing": {
+        "delta_t_s": 0.0,
+        "gate_half_width_s": 5e-10,
+        "gate_shape": "hard",
+        "jitter_sigma_s": 0.0,
+        "split_a": 0.5,
+        "split_b": 0.5,
+        "t_arrive_a_s": 5e-09,
+        "t_arrive_b_s": 5e-09,
+        "t_early_s": 5e-09,
+        "t_emit_s": 0.0,
+        "t_late_s": 5e-09,
+        "t_read_s": 5e-09,
+        "tau_detach_s": 1e-12,
+        "w_shared_duration_s": 0.0
+      }
+    },
+    "10": {
+      "active_rates_at_readout": {
+        "common": 0.0,
+        "loss_a_down": 0.0,
+        "loss_a_up": 0.0,
+        "loss_b_down": 0.0,
+        "loss_b_up": 0.0,
+        "pair": 0.0
+      },
+      "base_probabilities": {
+        "P_00": 1e-10,
+        "P_0m": 1e-10,
+        "P_0p": 1e-10,
+        "P_coinc_all": 0.9999999995,
+        "P_m0": 1.0000000413701855e-10,
+        "P_mm": 0.07322330473746218,
+        "P_mp": 0.42677669501253773,
+        "P_p0": 1.0000000413701855e-10,
+        "P_pm": 0.42677669501253784,
+        "P_pp": 0.07322330473746214,
+        "P_sum_all": 0.9999999999999999
+      },
+      "engine_output": {
+        "config": {
+          "n_steps": 256,
+          "positivity_floor": 1e-10,
+          "project_positive_every": 8,
+          "renormalize_trace_every": 1,
+          "store_trajectory": false
+        },
+        "dimension": 9,
+        "engine": "UnifiedGKSLv2",
+        "evolution_variable": "t_s",
+        "final_audit": {
+          "hermiticity_error": 0.0,
+          "max_eigenvalue": 0.9999999991999999,
+          "min_eigenvalue": 1e-10,
+          "purity": 0.9999999983999999,
+          "trace_error": 0.0,
+          "trace_imag": 0.0,
+          "trace_real": 1.0
+        },
+        "final_observables": {
+          "observed_probabilities": {
+            "E_cond_obs": -0.7071067809037046,
+            "P_00": 1e-10,
+            "P_0m": 1e-10,
+            "P_0p": 1e-10,
+            "P_coinc_acc": 0.9999999995,
+            "P_m0": 1.0000000413701855e-10,
+            "P_mm": 0.07322330473746218,
+            "P_mp": 0.42677669501253773,
+            "P_p0": 1.0000000413701855e-10,
+            "P_pm": 0.42677669501253784,
+            "P_pp": 0.07322330473746214,
+            "P_sum_all": 1.0,
+            "gate_acceptance": 1.0,
+            "gate_reject": 0.0
+          }
+        },
+        "metadata": {
+          "computed_locked_param_hash": "b19a87c96a1b0a28c96294874cf0d84edb5e8fb99a343d36035cc4a4d3b7831d",
+          "declared_locked_param_hash": null,
+          "dynamic_time_model": true,
+          "hash_verified": true,
+          "integration_span_s": 5e-09,
+          "locked_param_hash": "b19a87c96a1b0a28c96294874cf0d84edb5e8fb99a343d36035cc4a4d3b7831d",
+          "provider_label": "ENTANGLEMENT_SECTOR_ADAPTER_V1",
+          "raw_span_s": 5e-09,
+          "sector": "entanglement",
+          "setting_pair": "10",
+          "state_dimension": 9,
+          "t_emit_s": 0.0,
+          "t_read_s": 5e-09
+        },
+        "rho_final": [
+          [
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.4999999996500001
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 1.6826817716350482e-24,
+              "real": -0.4999999995499999
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1.000000082740371e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": -1.6826817716350482e-24,
+              "real": -0.4999999995499999
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.4999999996499999
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            }
+          ]
+        ],
+        "u0": 0.0,
+        "u1": 5e-09
+      },
+      "hamiltonian_readout_norm_fro": 2.8284271247461903,
+      "measurement": {
+        "alice": {
+          "eta": 1.0,
+          "phi_eff": 0.0,
+          "phi_nom": 0.0,
+          "setting": "ap",
+          "theta_eff": 1.5707963267948966,
+          "theta_nom": 1.5707963267948966
+        },
+        "bob": {
+          "eta": 1.0,
+          "phi_eff": 0.0,
+          "phi_nom": 0.0,
+          "setting": "b",
+          "theta_eff": 0.7853981633974483,
+          "theta_nom": 0.7853981633974483
+        }
+      },
+      "observed_probabilities": {
+        "P_00": 1e-10,
+        "P_0m": 1e-10,
+        "P_0p": 1e-10,
+        "P_coinc_acc": 0.9999999995,
+        "P_m0": 1.0000000413701855e-10,
+        "P_mm": 0.07322330473746218,
+        "P_mp": 0.42677669501253773,
+        "P_p0": 1.0000000413701855e-10,
+        "P_pm": 0.42677669501253784,
+        "P_pp": 0.07322330473746214,
+        "P_sum_all": 1.0,
+        "gate_acceptance": 1.0,
+        "gate_reject": 0.0
+      },
+      "setting_pair": "10",
+      "state_audit": {
+        "hermiticity_error": 0.0,
+        "max_eigenvalue": 0.9999999991999999,
+        "min_eigenvalue": 1e-10,
+        "purity": 0.9999999983999999,
+        "trace_error": 0.0,
+        "trace_imag": 0.0,
+        "trace_real": 1.0
+      },
+      "timing": {
+        "delta_t_s": 0.0,
+        "gate_half_width_s": 5e-10,
+        "gate_shape": "hard",
+        "jitter_sigma_s": 0.0,
+        "split_a": 0.5,
+        "split_b": 0.5,
+        "t_arrive_a_s": 5e-09,
+        "t_arrive_b_s": 5e-09,
+        "t_early_s": 5e-09,
+        "t_emit_s": 0.0,
+        "t_late_s": 5e-09,
+        "t_read_s": 5e-09,
+        "tau_detach_s": 1e-12,
+        "w_shared_duration_s": 0.0
+      }
+    },
+    "11": {
+      "active_rates_at_readout": {
+        "common": 0.0,
+        "loss_a_down": 0.0,
+        "loss_a_up": 0.0,
+        "loss_b_down": 0.0,
+        "loss_b_up": 0.0,
+        "pair": 0.0
+      },
+      "base_probabilities": {
+        "P_00": 1e-10,
+        "P_0m": 1e-10,
+        "P_0p": 1e-10,
+        "P_coinc_all": 0.9999999994999998,
+        "P_m0": 1.0000000413701855e-10,
+        "P_mm": 0.4267766950125378,
+        "P_mp": 0.07322330473746215,
+        "P_p0": 1.0000000413701855e-10,
+        "P_pm": 0.07322330473746219,
+        "P_pp": 0.42677669501253773,
+        "P_sum_all": 0.9999999999999999
+      },
+      "engine_output": {
+        "config": {
+          "n_steps": 256,
+          "positivity_floor": 1e-10,
+          "project_positive_every": 8,
+          "renormalize_trace_every": 1,
+          "store_trajectory": false
+        },
+        "dimension": 9,
+        "engine": "UnifiedGKSLv2",
+        "evolution_variable": "t_s",
+        "final_audit": {
+          "hermiticity_error": 0.0,
+          "max_eigenvalue": 0.9999999991999999,
+          "min_eigenvalue": 1e-10,
+          "purity": 0.9999999983999999,
+          "trace_error": 0.0,
+          "trace_imag": 0.0,
+          "trace_real": 1.0
+        },
+        "final_observables": {
+          "observed_probabilities": {
+            "E_cond_obs": 0.7071067809037047,
+            "P_00": 1e-10,
+            "P_0m": 1e-10,
+            "P_0p": 1e-10,
+            "P_coinc_acc": 0.9999999994999998,
+            "P_m0": 1.0000000413701855e-10,
+            "P_mm": 0.4267766950125378,
+            "P_mp": 0.07322330473746215,
+            "P_p0": 1.0000000413701855e-10,
+            "P_pm": 0.07322330473746219,
+            "P_pp": 0.42677669501253773,
+            "P_sum_all": 0.9999999999999999,
+            "gate_acceptance": 1.0,
+            "gate_reject": 0.0
+          }
+        },
+        "metadata": {
+          "computed_locked_param_hash": "b19a87c96a1b0a28c96294874cf0d84edb5e8fb99a343d36035cc4a4d3b7831d",
+          "declared_locked_param_hash": null,
+          "dynamic_time_model": true,
+          "hash_verified": true,
+          "integration_span_s": 5e-09,
+          "locked_param_hash": "b19a87c96a1b0a28c96294874cf0d84edb5e8fb99a343d36035cc4a4d3b7831d",
+          "provider_label": "ENTANGLEMENT_SECTOR_ADAPTER_V1",
+          "raw_span_s": 5e-09,
+          "sector": "entanglement",
+          "setting_pair": "11",
+          "state_dimension": 9,
+          "t_emit_s": 0.0,
+          "t_read_s": 5e-09
+        },
+        "rho_final": [
+          [
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.4999999996500001
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 1.6826817716350482e-24,
+              "real": -0.4999999995499999
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1.000000082740371e-10
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": -1.6826817716350482e-24,
+              "real": -0.4999999995499999
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.4999999996499999
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            }
+          ],
+          [
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 0.0
+            },
+            {
+              "imag": 0.0,
+              "real": 1e-10
+            }
+          ]
+        ],
+        "u0": 0.0,
+        "u1": 5e-09
+      },
+      "hamiltonian_readout_norm_fro": 2.8284271247461903,
+      "measurement": {
+        "alice": {
+          "eta": 1.0,
+          "phi_eff": 0.0,
+          "phi_nom": 0.0,
+          "setting": "ap",
+          "theta_eff": 1.5707963267948966,
+          "theta_nom": 1.5707963267948966
+        },
+        "bob": {
+          "eta": 1.0,
+          "phi_eff": 0.0,
+          "phi_nom": 0.0,
+          "setting": "bp",
+          "theta_eff": -0.7853981633974483,
+          "theta_nom": -0.7853981633974483
+        }
+      },
+      "observed_probabilities": {
+        "P_00": 1e-10,
+        "P_0m": 1e-10,
+        "P_0p": 1e-10,
+        "P_coinc_acc": 0.9999999994999998,
+        "P_m0": 1.0000000413701855e-10,
+        "P_mm": 0.4267766950125378,
+        "P_mp": 0.07322330473746215,
+        "P_p0": 1.0000000413701855e-10,
+        "P_pm": 0.07322330473746219,
+        "P_pp": 0.42677669501253773,
+        "P_sum_all": 0.9999999999999999,
+        "gate_acceptance": 1.0,
+        "gate_reject": 0.0
+      },
+      "setting_pair": "11",
+      "state_audit": {
+        "hermiticity_error": 0.0,
+        "max_eigenvalue": 0.9999999991999999,
+        "min_eigenvalue": 1e-10,
+        "purity": 0.9999999983999999,
+        "trace_error": 0.0,
+        "trace_imag": 0.0,
+        "trace_real": 1.0
+      },
+      "timing": {
+        "delta_t_s": 0.0,
+        "gate_half_width_s": 5e-10,
+        "gate_shape": "hard",
+        "jitter_sigma_s": 0.0,
+        "split_a": 0.5,
+        "split_b": 0.5,
+        "t_arrive_a_s": 5e-09,
+        "t_arrive_b_s": 5e-09,
+        "t_early_s": 5e-09,
+        "t_emit_s": 0.0,
+        "t_late_s": 5e-09,
+        "t_read_s": 5e-09,
+        "tau_detach_s": 1e-12,
+        "w_shared_duration_s": 0.0
+      }
+    }
+  },
+  "provider_label": "ENTANGLEMENT_SECTOR_ADAPTER_V1",
+  "run_id": "nist_raw_fixture_events_v1",
+  "window": "slots4-8"
+}

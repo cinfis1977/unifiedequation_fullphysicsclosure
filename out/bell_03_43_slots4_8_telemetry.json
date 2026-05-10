@@ -1,0 +1,20 @@
+{
+  "provider_label": "ENTANGLEMENT_SECTOR_ADAPTER_V1",
+  "locked_param_hash": "78db17b5a9d23cfd00d4d85672024ba87ff53aba2b49debf64dfe05228d49a2c",
+  "declared_locked_param_hash": "78db17b5a9d23cfd00d4d85672024ba87ff53aba2b49debf64dfe05228d49a2c",
+  "computed_locked_param_hash": "78db17b5a9d23cfd00d4d85672024ba87ff53aba2b49debf64dfe05228d49a2c",
+  "hash_verified": true,
+  "state_dimension": 9,
+  "dynamic_time_model": true,
+  "engine": "UnifiedGKSLv2",
+  "run_id": "03_43_run4_afterfixingModeLocking.build",
+  "window": "slots4-8",
+  "gate_acceptance_by_setting": {
+    "00": 1.0,
+    "01": 1.0,
+    "10": 1.0,
+    "11": 1.0
+  },
+  "no_target_run_fit": true,
+  "no_observed_probability_injection": true
+}

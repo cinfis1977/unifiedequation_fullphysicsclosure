@@ -1,0 +1,38 @@
+{
+  "run_id": "03_43_run4_afterfixingModeLocking.build",
+  "window": "slots4-8",
+  "provider": "ENTANGLEMENT_SECTOR_ADAPTER_V1",
+  "engine": "UnifiedGKSLv2",
+  "is_real_data_eval": true,
+  "observed_source_label": "raw_event_table_builder_v3",
+  "observed_source_path": "data\\nist\\03_43_run4_afterfixingModeLocking.build.hdf5",
+  "observed_payload_hash": "534ef9a6cbeccd8d448b71405f591a032c1bf904b525228bd6159b6e8341ecf7",
+  "observed_builder_mode": "nist_processed_compressed_hdf5_v3",
+  "locked_param_hash": "78db17b5a9d23cfd00d4d85672024ba87ff53aba2b49debf64dfe05228d49a2c",
+  "hash_verified": true,
+  "J_observed": 151.0,
+  "J_model": -9465898.363794528,
+  "J_model_prob": -0.35355339047507567,
+  "delta_J": -9466049.363794528,
+  "abs_delta_J": 9466049.363794528,
+  "sign_match": false,
+  "S_model_cond": null,
+  "settings_counts": {
+    "00": 26789179,
+    "01": 26775145,
+    "10": 26768994,
+    "11": 26776276
+  },
+  "observed_terms": {
+    "N_pp_ab": 3953,
+    "N_p0_abp": 1801,
+    "N_0p_apb": 1947,
+    "N_pp_apbp": 54
+  },
+  "policy_flags": {
+    "no_target_run_fit": true,
+    "no_observed_probability_injection": true,
+    "dynamic_time_model": true,
+    "state_dimension": 9
+  }
+}

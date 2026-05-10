@@ -1,0 +1,82 @@
+{
+  "creation_note": "Reference no-fit first-principles Bell forward model scaffold.",
+  "dissipators": {
+    "amplitude_damping": {
+      "gamma_a": 0.018,
+      "gamma_b": 0.018
+    },
+    "common_memory": {
+      "gamma": 0.008
+    },
+    "dephasing": {
+      "gamma_a": 0.035,
+      "gamma_b": 0.035
+    },
+    "external_map": {
+      "amplitude_boost": 0.08,
+      "dephasing_boost": 0.15,
+      "gap_norm": 1.0,
+      "memory_boost": 0.12,
+      "spread_norm": 1.0
+    }
+  },
+  "hamiltonian": {
+    "bias": {
+      "a": 0.015,
+      "ap": -0.015,
+      "b": 0.012,
+      "bp": -0.012
+    },
+    "couplings": {
+      "xx": 0.85,
+      "yy": 0.75,
+      "zz": 0.1
+    },
+    "external_map": {
+      "common_phase_slope": 0.0,
+      "gap_coupling_shift": 0.08,
+      "gap_norm": 1.0,
+      "spread_coupling_shift": -0.05,
+      "spread_norm": 1.0
+    },
+    "omega_a": 0.25,
+    "omega_b": 0.27
+  },
+  "measurement": {
+    "a": {
+      "eta": 0.86,
+      "phi": 0.0,
+      "theta": 0.0
+    },
+    "ap": {
+      "eta": 0.86,
+      "phi": 0.0,
+      "theta": 1.5707963267948966
+    },
+    "b": {
+      "eta": 0.86,
+      "phi": 0.0,
+      "theta": 0.7853981633974483
+    },
+    "bp": {
+      "eta": 0.86,
+      "phi": 0.0,
+      "theta": -0.7853981633974483
+    }
+  },
+  "no_target_run_fit": true,
+  "solver": {
+    "integrator": "rk4",
+    "lambda_max": 1.0,
+    "n_steps": 256,
+    "positivity_tol": 1e-10,
+    "project_every": 8
+  },
+  "source_state": {
+    "alpha": 0.7853981633974483,
+    "family": "psi_minus",
+    "mixing_visibility": 0.94,
+    "phase": 0.0
+  },
+  "version": "bell_dynamic_forward_model_v1"
+}

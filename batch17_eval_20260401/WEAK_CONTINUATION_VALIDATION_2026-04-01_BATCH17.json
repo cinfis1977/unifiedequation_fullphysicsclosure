@@ -1,0 +1,24 @@
+{
+  "py_compile": true,
+  "module_import_with_handoff_pythonpath": true,
+  "source_checks": {
+    "appearance_theorem_object_accepts_shadow_selector": true,
+    "disappearance_theorem_object_accepts_shadow_selector": true,
+    "appearance_basis_uses_shadow_companion": true,
+    "disappearance_basis_uses_shadow_companion": true,
+    "appearance_connection_uses_shadow_bundle": true,
+    "disappearance_connection_uses_shadow_bundle": true,
+    "shadow_derivative_present": true
+  },
+  "not_done": [
+    "no full weak benchmark rerun",
+    "no benchmark-preserving closure claim",
+    "no exact-history-plus-benchmark survival proof"
+  ],
+  "honest_status": {
+    "full_physics_closure": false,
+    "shadow_mode_code_math_rederive_done": true,
+    "benchmark_preserving_appearance_object": "unproven",
+    "benchmark_preserving_disappearance_connection_object": "unproven"
+  }
+}

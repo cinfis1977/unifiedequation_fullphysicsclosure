@@ -1,0 +1,22 @@
+{
+  "pack": "C:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\nova_channels_official_merged_explicit_v1.json",
+  "channel_filter": "NOvA_dis_RHC",
+  "steps": 6,
+  "true_energy_substeps": 1,
+  "density_mode_geo": "non_markovian_raw_operator_exact_history",
+  "density_mode_sm": "gksl",
+  "channel_summaries": [
+    {
+      "channel": "NOvA_dis_RHC",
+      "type": "disappearance",
+      "chi_sm": 193.664744972334,
+      "chi_geo": 99.06876601053439,
+      "dchi2": 94.59597896179962,
+      "elapsed_sec": 747.1865406000288
+    }
+  ],
+  "total_sm": 193.664744972334,
+  "total_geo": 99.06876601053439,
+  "total_dchi2": 94.59597896179962,
+  "elapsed_sec": 747.1913114000345
+}

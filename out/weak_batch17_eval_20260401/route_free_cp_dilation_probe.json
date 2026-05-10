@@ -1,0 +1,186 @@
+{
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "metric": {
+      "shape": [
+        10,
+        10
+      ],
+      "hermiticity_error": 0.0,
+      "min_eig": 100.49998749999932,
+      "condition_number": 234.0803715314503,
+      "lyapunov_residual_norm": 5.2106035811287646e-14
+    },
+    "contractive_generator": {
+      "shape": [
+        10,
+        10
+      ],
+      "spectral_abscissa": -0.0023104416931948313,
+      "hermitian_part_max_eig": -4.2507835785090365e-05,
+      "damping_min_eig": 4.2507835785090365e-05,
+      "damping_hermiticity_error": 0.0,
+      "contractive_residual_norm": 0.0
+    },
+    "auxiliary_gksl": {
+      "h_aux_hermiticity_error": 0.0,
+      "auxiliary_hamiltonian_shape": [
+        11,
+        11
+      ],
+      "auxiliary_hamiltonian_hermiticity_error": 0.0,
+      "collapse_count": 10,
+      "collapse_shapes": [
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "collapse_reconstructed_damping_error": 2.2527273200718358e-17
+    },
+    "kernel_invariance": {
+      "max_edge_bin_diff_lag0_8": 8.286184794977738e-19,
+      "edge_bin_diffs": [
+        3.1536257826107005e-19,
+        7.093015467021835e-19,
+        7.417628473456155e-19,
+        6.070566895934453e-19,
+        4.389051429091156e-19,
+        5.577123193575232e-19,
+        8.286184794977738e-19,
+        6.841295245226776e-19,
+        4.555003522968431e-19
+      ]
+    }
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "metric": {
+      "shape": [
+        10,
+        10
+      ],
+      "hermiticity_error": 0.0,
+      "min_eig": 100.49998749999932,
+      "condition_number": 234.0803715314503,
+      "lyapunov_residual_norm": 5.2106035811287646e-14
+    },
+    "contractive_generator": {
+      "shape": [
+        10,
+        10
+      ],
+      "spectral_abscissa": -0.0023104416931948313,
+      "hermitian_part_max_eig": -4.2507835785090365e-05,
+      "damping_min_eig": 4.2507835785090365e-05,
+      "damping_hermiticity_error": 0.0,
+      "contractive_residual_norm": 0.0
+    },
+    "auxiliary_gksl": {
+      "h_aux_hermiticity_error": 0.0,
+      "auxiliary_hamiltonian_shape": [
+        11,
+        11
+      ],
+      "auxiliary_hamiltonian_hermiticity_error": 0.0,
+      "collapse_count": 10,
+      "collapse_shapes": [
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "collapse_reconstructed_damping_error": 2.2527273200718358e-17
+    },
+    "kernel_invariance": {
+      "max_edge_bin_diff_lag0_8": 8.286184794977738e-19,
+      "edge_bin_diffs": [
+        3.1536257826107005e-19,
+        7.093015467021835e-19,
+        7.417628473456155e-19,
+        6.070566895934453e-19,
+        4.389051429091156e-19,
+        5.577123193575232e-19,
+        8.286184794977738e-19,
+        6.841295245226776e-19,
+        4.555003522968431e-19
+      ]
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "file": "C:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\data\\nist\\03_43_run4_afterfixingModeLocking.build.hdf5",
+  "groups": [
+    "alice",
+    "bob",
+    "config",
+    "config/alice",
+    "config/bob"
+  ],
+  "datasets": [
+    {
+      "path": "alice/badSyncInfo",
+      "shape": [
+        4,
+        10
+      ],
+      "dtype": "int64",
+      "ndim": 2
+    },
+    {
+      "path": "alice/clicks",
+      "shape": [
+        107109596
+      ],
+      "dtype": "uint16",
+      "ndim": 1
+    },
+    {
+      "path": "alice/laserPulseNumber",
+      "shape": [
+        5084060
+      ],
+      "dtype": "uint16",
+      "ndim": 1
+    },
+    {
+      "path": "alice/phase",
+      "shape": [
+        5084060
+      ],
+      "dtype": "float64",
+      "ndim": 1
+    },
+    {
+      "path": "alice/settings",
+      "shape": [
+        107109596
+      ],
+      "dtype": "uint8",
+      "ndim": 1
+    },
+    {
+      "path": "bob/badSyncInfo",
+      "shape": [
+        4,
+        8
+      ],
+      "dtype": "int64",
+      "ndim": 2
+    },
+    {
+      "path": "bob/clicks",
+      "shape": [
+        107109596
+      ],
+      "dtype": "uint16",
+      "ndim": 1
+    },
+    {
+      "path": "bob/laserPulseNumber",
+      "shape": [
+        4339158
+      ],
+      "dtype": "uint16",
+      "ndim": 1
+    },
+    {
+      "path": "bob/phase",
+      "shape": [
+        4339158
+      ],
+      "dtype": "float64",
+      "ndim": 1
+    },
+    {
+      "path": "bob/settings",
+      "shape": [
+        107109596
+      ],
+      "dtype": "uint8",
+      "ndim": 1
+    },
+    {
+      "path": "config/alice/bitoffset",
+      "shape": [],
+      "dtype": "int64",
+      "ndim": 0
+    },
+    {
+      "path": "config/alice/pk",
+      "shape": [],
+      "dtype": "int64",
+      "ndim": 0
+    },
+    {
+      "path": "config/alice/radius",
+      "shape": [],
+      "dtype": "int64",
+      "ndim": 0
+    },
+    {
+      "path": "config/bob/bitoffset",
+      "shape": [],
+      "dtype": "int64",
+      "ndim": 0
+    },
+    {
+      "path": "config/bob/pk",
+      "shape": [],
+      "dtype": "int64",
+      "ndim": 0
+    },
+    {
+      "path": "config/bob/radius",
+      "shape": [],
+      "dtype": "int64",
+      "ndim": 0
+    }
+  ]
+}

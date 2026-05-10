@@ -1,0 +1,86 @@
+{
+  "appearance": [
+    {
+      "point_count": 17,
+      "dL": 0.125,
+      "max_trace_error": 2.220446049250313e-16,
+      "max_hermiticity_error": 0.0,
+      "min_density_eig": 0.0,
+      "min_response_block_eig": -3.12359865778604e-06,
+      "min_force_noise_block_eig": 1.6475746622835746e-09,
+      "min_force_noise_lag0_eig": 8.18649158001719e-05
+    },
+    {
+      "point_count": 33,
+      "dL": 0.0625,
+      "max_trace_error": 2.220446049250313e-16,
+      "max_hermiticity_error": 0.0,
+      "min_density_eig": 0.0,
+      "min_response_block_eig": -7.825209956361959e-07,
+      "min_force_noise_block_eig": 2.0593581938596595e-10,
+      "min_force_noise_lag0_eig": 4.092971441112519e-05
+    },
+    {
+      "point_count": 65,
+      "dL": 0.03125,
+      "max_trace_error": 4.440892098500626e-16,
+      "max_hermiticity_error": 0.0,
+      "min_density_eig": 0.0,
+      "min_response_block_eig": -1.9580146109313455e-07,
+      "min_force_noise_block_eig": 2.574150225333006e-11,
+      "min_force_noise_lag0_eig": 2.0464275127474716e-05
+    },
+    {
+      "point_count": 129,
+      "dL": 0.015625,
+      "max_trace_error": 4.440892098500626e-16,
+      "max_hermiticity_error": 0.0,
+      "min_density_eig": 0.0,
+      "min_response_block_eig": -4.896979766454768e-08,
+      "min_force_noise_block_eig": 3.217664342071714e-12,
+      "min_force_noise_lag0_eig": 1.0232003064613157e-05
+    }
+  ],
+  "disappearance": [
+    {
+      "point_count": 17,
+      "dL": 0.125,
+      "max_trace_error": 2.220446049250313e-16,
+      "max_hermiticity_error": 0.0,
+      "min_density_eig": 0.0,
+      "min_response_block_eig": -3.1921314919005247e-06,
+      "min_force_noise_block_eig": 2.2405030373211498e-12,
+      "min_force_noise_lag0_eig": 1.1742041553268445e-07
+    },
+    {
+      "point_count": 33,
+      "dL": 0.0625,
+      "max_trace_error": 4.440892098500626e-16,
+      "max_hermiticity_error": 0.0,
+      "min_density_eig": 0.0,
+      "min_response_block_eig": -7.997265956111258e-07,
+      "min_force_noise_block_eig": 2.8007301564181605e-13,
+      "min_force_noise_lag0_eig": 5.871075145466602e-08
+    },
+    {
+      "point_count": 65,
+      "dL": 0.03125,
+      "max_trace_error": 2.220446049250313e-16,
+      "max_hermiticity_error": 0.0,
+      "min_density_eig": 0.0,
+      "min_response_block_eig": -2.00110627464121e-07,
+      "min_force_noise_block_eig": 3.500979316767935e-14,
+      "min_force_noise_lag0_eig": 2.9355443694478534e-08
+    },
+    {
+      "point_count": 129,
+      "dL": 0.015625,
+      "max_trace_error": 4.440892098500626e-16,
+      "max_hermiticity_error": 0.0,
+      "min_density_eig": 0.0,
+      "min_response_block_eig": -5.004797911067853e-08,
+      "min_force_noise_block_eig": 4.3762605799926105e-15,
+      "min_force_noise_lag0_eig": 1.4677730343509097e-08
+    }
+  ]
+}

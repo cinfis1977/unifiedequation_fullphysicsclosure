@@ -1,0 +1,34 @@
+{
+  "method": "strict_cycle_internal_projection",
+  "transport_mode": "strict_cycle",
+  "status": "geometry_flat_limit",
+  "geometry_flat_max_abs_deltaP": 1.1779589679204727e-06,
+  "geometry_flat_channel_deltaP": {
+    "T2K_app_FHC": -1.1779589679204727e-06,
+    "T2K_app_RHC": 9.518529863125624e-07,
+    "T2K_dis_FHC": -3.557551152555405e-07,
+    "T2K_dis_RHC": -2.952754192264706e-07
+  },
+  "projected": {
+    "hierarchy": "NH",
+    "rc": "wRC",
+    "theta23_deg": 47.8695852386334,
+    "s2th23": 0.55,
+    "dm2": 0.0025,
+    "dcp_rad": -1.5,
+    "dcp_deg": -85.94366926962348
+  },
+  "misfit": {
+    "disappearance": 0.0,
+    "appearance": 0.0
+  },
+  "projection_grid": {
+    "used_projection": false,
+    "reason": "strict_cycle_t2k_geometry_is_sm_flat_at_current_point"
+  },
+  "t2k_profile_minima": {
+    "s2th23": 0.5592592592592592,
+    "dm2": 0.0024854938271604934,
+    "dcp": -1.8849555921538759
+  }
+}

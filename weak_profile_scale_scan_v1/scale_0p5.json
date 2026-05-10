@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "description": "Data-informed observable-native weak profile built from explicit-rate or explicit-noosc pack sources. This is a spectral-moment heuristic, not a validated first-principles closure proof.",
+    "source_packs": [
+      "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\nova_channels_bootstrap_rate_kernel_v1.json",
+      "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\minos_channels_explicit_noosc_v1.json"
+    ],
+    "dm31_ref_eV2": 0.0025,
+    "notes": [
+      "Uses explicit rate_kernel true-spectrum moments when available.",
+      "Falls back to explicit N_sig_noosc/N_noosc or channel.rate_model when rate_kernel is absent.",
+      "Does not use historical weak knob translation."
+    ]
+  },
+  "default": {
+    "chi0": 0.021239289698018252,
+    "delta_mean": -0.00015778045483828498,
+    "delta_var": 8.511080584769068e-05,
+    "drive_center_km": -1.0,
+    "drive_frequency": 0.004076392584023037,
+    "drive_phase": 1.5707963267948966,
+    "drive_width_km": 151.2162809884914,
+    "lambda_mean": 5.0447963017065574e-05,
+    "lambda_var": 6.248091666855521e-05,
+    "omega_even": 0.0001727113071488764,
+    "omega_odd": 0.00011510352726065016,
+    "p0": 0.0,
+    "phi0": 0.06773001525093662,
+    "phi_gate": 0.00012206413274237241,
+    "q0": 0.0,
+    "xi0": 0.8935107606115429,
+    "xi_target": 1.0
+  },
+  "types": {
+    "appearance": {
+      "chi0": 0.0026821746218416965,
+      "delta_mean": -0.00012982980621213772,
+      "delta_var": 2.6796161513701663e-05,
+      "drive_center_km": -1.0,
+      "drive_frequency": 0.0038785094488762877,
+      "drive_phase": 1.5707963267948966,
+      "drive_width_km": 135.62639856730556,
+      "lambda_mean": 7.044715316790654e-05,
+      "lambda_var": 3.5435695250023265e-05,
+      "omega_even": 0.0001523832646741285,
+      "omega_odd": 3.3297241747327624e-05,
+      "p0": 0.0,
+      "phi0": 0.0580507674949061,
+      "phi_gate": 5.912826548474482e-05,
+      "q0": 0.0,
+      "xi0": 0.9370215212230857,
+      "xi_target": 1.0
+    },
+    "disappearance": {
+      "chi0": 0.039796404774194806,
+      "delta_mean": -0.00018573110346443227,
+      "delta_var": 0.0001434254501816797,
+      "drive_center_km": -1.0,
+      "drive_frequency": 0.004274275719169786,
+      "drive_phase": 1.5707963267948966,
+      "drive_width_km": 166.80616340967728,
+      "lambda_mean": 3.0448772866224616e-05,
+      "lambda_var": 8.952613808708717e-05,
+      "omega_even": 0.00019303934962362434,
+      "omega_odd": 0.0001969098127739727,
+      "p0": 0.0,
+      "phi0": 0.07740926300696716,
+      "phi_gate": 0.000185,
+      "q0": 0.0,
+      "xi0": 0.85,
+      "xi_target": 1.0
+    }
+  },
+  "channels": {
+    "NOvA_app_FHC": {
+      "delta_mean": -0.00012982980621213772,
+      "delta_var": 2.6796161513701663e-05,
+      "lambda_mean": 7.044715316790654e-05,
+      "lambda_var": 3.5435695250023265e-05,
+      "omega_even": 0.0001523832646741285,
+      "omega_odd": 3.3297241747327624e-05,
+      "phi_gate": 5.912826548474482e-05,
+      "drive_frequency": 0.0038785094488762877,
+      "drive_phase": 1.5707963267948966,
+      "drive_width_km": 135.62639856730556,
+      "drive_center_km": -1.0,
+      "xi_target": 1.0,
+      "q0": 0.0,
+      "p0": 0.0,
+      "phi0": 0.0580507674949061,
+      "chi0": 0.0026821746218416965,
+      "xi0": 0.9370215212230857
+    },
+    "MINOS_dis_FHC": {
+      "delta_mean": -0.00018573110346443227,
+      "delta_var": 0.0001434254501816797,
+      "lambda_mean": 3.0448772866224616e-05,
+      "lambda_var": 8.952613808708717e-05,
+      "omega_even": 0.00019303934962362434,
+      "omega_odd": 0.0001969098127739727,
+      "phi_gate": 0.000185,
+      "drive_frequency": 0.004274275719169786,
+      "drive_phase": 1.5707963267948966,
+      "drive_width_km": 166.80616340967728,
+      "drive_center_km": -1.0,
+      "xi_target": 1.0,
+      "q0": 0.0,
+      "p0": 0.0,
+      "phi0": 0.07740926300696716,
+      "chi0": 0.039796404774194806,
+      "xi0": 0.85
+    }
+  }
+}

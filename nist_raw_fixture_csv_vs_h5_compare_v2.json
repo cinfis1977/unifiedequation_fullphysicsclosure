@@ -1,0 +1,8 @@
+{
+  "csv_run_id": "03_43",
+  "h5_run_id": "nist_raw_fixture_events_v1",
+  "note": "run_id may differ if the HDF5 file lacks an explicit run_id dataset.",
+  "same_J_observed": true,
+  "same_observed_terms": true,
+  "same_settings_counts": true
+}

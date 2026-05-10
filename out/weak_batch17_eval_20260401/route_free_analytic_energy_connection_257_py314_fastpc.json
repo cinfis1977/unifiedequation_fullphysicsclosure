@@ -1,0 +1,391 @@
+{
+  "current_label": "route-free analytic energy-frame connection probe, diagnostic-only",
+  "full_physics_closure": false,
+  "benchmark_result": null,
+  "benchmark_relevance": "none; numerical theorem diagnostic only",
+  "closure_gate_pass": true,
+  "legacy_free_model_path": true,
+  "uses_legacy_weak_runner": false,
+  "diagnostic_only": true,
+  "active_path_change": "none",
+  "theorem_note": "The Q energy metric is diagonal in the active model, so d(E_Q^{1/2})/dL can be computed analytically from phi_lock and chi_eb instead of finite-differenced on the runtime grid.",
+  "settings": {
+    "points": 257,
+    "mu_w": 0.0025,
+    "x0": [
+      0.08,
+      -0.03,
+      0.4,
+      -0.2,
+      0.92
+    ]
+  },
+  "summary": {
+    "channel_count": 12,
+    "max_energy_gauge_op_delta_finite_vs_analytic": 7.450238246986367e-06,
+    "max_damping_nuclear_delta_finite_vs_analytic": 1.7901048017341693e-05,
+    "min_analytic_damping_eig": -0.0,
+    "max_analytic_over_finite_total_bound_ratio": 1.001361823755266,
+    "max_analytic_total_bound": 0.18032448291277206,
+    "max_finite_total_bound": 0.1800792964921839
+  },
+  "packs": {
+    "NOvA": {
+      "pack_label": "NOvA",
+      "pack_path": "nova_channels_official_merged_v1.json",
+      "channel_count": 4,
+      "channels": {
+        "NOvA_app_FHC": {
+          "pack_label": "NOvA",
+          "channel_name": "NOvA_app_FHC",
+          "channel_type": "appearance",
+          "is_antinu": false,
+          "baseline_km": 810.0,
+          "energy_gev": 10.598650326142815,
+          "points": 257,
+          "max_energy_gauge_op_delta_finite_vs_analytic": 7.450238246986367e-06,
+          "max_damping_nuclear_delta_finite_vs_analytic": 1.7901048017341693e-05,
+          "finite_min_damping_eig": -0.0,
+          "analytic_min_damping_eig": -0.0,
+          "finite_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.08082104491194335,
+            "interaction_hamiltonian": 1.1071451265257764e-05,
+            "kossakowski_dissipator_nuclear": 0.09921114980889387,
+            "total": 0.18004326617210237
+          },
+          "analytic_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.08082104491194335,
+            "interaction_hamiltonian": 1.1071451265257764e-05,
+            "kossakowski_dissipator_nuclear": 0.09945633622948233,
+            "total": 0.18028845259269097
+          },
+          "analytic_over_finite_total_bound_ratio": 1.0013618194437455
+        },
+        "NOvA_app_RHC": {
+          "pack_label": "NOvA",
+          "channel_name": "NOvA_app_RHC",
+          "channel_type": "appearance",
+          "is_antinu": true,
+          "baseline_km": 810.0,
+          "energy_gev": 11.173943064873486,
+          "points": 257,
+          "max_energy_gauge_op_delta_finite_vs_analytic": 7.450238246986367e-06,
+          "max_damping_nuclear_delta_finite_vs_analytic": 1.7901048017341693e-05,
+          "finite_min_damping_eig": -0.0,
+          "analytic_min_damping_eig": -0.0,
+          "finite_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.08082104491194335,
+            "interaction_hamiltonian": 1.0501435930912258e-05,
+            "kossakowski_dissipator_nuclear": 0.09921114980889387,
+            "total": 0.18004269615676802
+          },
+          "analytic_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.08082104491194335,
+            "interaction_hamiltonian": 1.0501435930912258e-05,
+            "kossakowski_dissipator_nuclear": 0.09945633622948233,
+            "total": 0.18028788257735642
+          },
+          "analytic_over_finite_total_bound_ratio": 1.001361823755266
+        },
+        "NOvA_dis_FHC": {
+          "pack_label": "NOvA",
+          "channel_name": "NOvA_dis_FHC",
+          "channel_type": "disappearance",
+          "is_antinu": false,
+          "baseline_km": 810.0,
+          "energy_gev": 2.4912542337303796,
+          "points": 257,
+          "max_energy_gauge_op_delta_finite_vs_analytic": 7.450238246986367e-06,
+          "max_damping_nuclear_delta_finite_vs_analytic": 1.7901048017341693e-05,
+          "finite_min_damping_eig": -0.0,
+          "analytic_min_damping_eig": -0.0,
+          "finite_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.08082104491194335,
+            "interaction_hamiltonian": 4.710177134654943e-05,
+            "kossakowski_dissipator_nuclear": 0.09921114980889387,
+            "total": 0.1800792964921839
+          },
+          "analytic_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.08082104491194335,
+            "interaction_hamiltonian": 4.710177134654943e-05,
+            "kossakowski_dissipator_nuclear": 0.09945633622948233,
+            "total": 0.18032448291277206
+          },
+          "analytic_over_finite_total_bound_ratio": 1.001361546970497
+        },
+        "NOvA_dis_RHC": {
+          "pack_label": "NOvA",
+          "channel_name": "NOvA_dis_RHC",
+          "channel_type": "disappearance",
+          "is_antinu": true,
+          "baseline_km": 810.0,
+          "energy_gev": 2.6663957280242814,
+          "points": 257,
+          "max_energy_gauge_op_delta_finite_vs_analytic": 7.450238246986367e-06,
+          "max_damping_nuclear_delta_finite_vs_analytic": 1.7901048017341693e-05,
+          "finite_min_damping_eig": -0.0,
+          "analytic_min_damping_eig": -0.0,
+          "finite_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.08082104491194335,
+            "interaction_hamiltonian": 4.4007911974556643e-05,
+            "kossakowski_dissipator_nuclear": 0.09921114980889387,
+            "total": 0.18007620263281177
+          },
+          "analytic_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.08082104491194335,
+            "interaction_hamiltonian": 4.4007911974556643e-05,
+            "kossakowski_dissipator_nuclear": 0.09945633622948233,
+            "total": 0.18032138905340014
+          },
+          "analytic_over_finite_total_bound_ratio": 1.001361570363011
+        }
+      }
+    },
+    "MINOS": {
+      "pack_label": "MINOS",
+      "pack_path": "minos_channels_hybrid_v1.json",
+      "channel_count": 4,
+      "channels": {
+        "MINOS_dis_FHC": {
+          "pack_label": "MINOS",
+          "channel_name": "MINOS_dis_FHC",
+          "channel_type": "disappearance",
+          "is_antinu": false,
+          "baseline_km": 735.0,
+          "energy_gev": 4.281287396863387,
+          "points": 257,
+          "max_energy_gauge_op_delta_finite_vs_analytic": 6.131435448965446e-06,
+          "max_damping_nuclear_delta_finite_vs_analytic": 1.4671693645846445e-05,
+          "finite_min_damping_eig": -0.0,
+          "analytic_min_damping_eig": -0.0,
+          "finite_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.07323013182542962,
+            "interaction_hamiltonian": 2.4862904859639908e-05,
+            "kossakowski_dissipator_nuclear": 0.09004513563509457,
+            "total": 0.16330013036538377
+          },
+          "analytic_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.07323013182542962,
+            "interaction_hamiltonian": 2.4862904859639908e-05,
+            "kossakowski_dissipator_nuclear": 0.09023342434642755,
+            "total": 0.16348841907671663
+          },
+          "analytic_over_finite_total_bound_ratio": 1.0011530224189753
+        },
+        "MINOS_app_FHC": {
+          "pack_label": "MINOS",
+          "channel_name": "MINOS_app_FHC",
+          "channel_type": "appearance",
+          "is_antinu": false,
+          "baseline_km": 735.0,
+          "energy_gev": 4.302816901408452,
+          "points": 257,
+          "max_energy_gauge_op_delta_finite_vs_analytic": 6.131435448965446e-06,
+          "max_damping_nuclear_delta_finite_vs_analytic": 1.4671693645846445e-05,
+          "finite_min_damping_eig": -0.0,
+          "analytic_min_damping_eig": -0.0,
+          "finite_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.07323013182542962,
+            "interaction_hamiltonian": 2.4738499529161195e-05,
+            "kossakowski_dissipator_nuclear": 0.09004513563509457,
+            "total": 0.16330000596005315
+          },
+          "analytic_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.07323013182542962,
+            "interaction_hamiltonian": 2.4738499529161195e-05,
+            "kossakowski_dissipator_nuclear": 0.09023342434642755,
+            "total": 0.16348829467138615
+          },
+          "analytic_over_finite_total_bound_ratio": 1.0011530232973724
+        },
+        "MINOS_app_RHC": {
+          "pack_label": "MINOS",
+          "channel_name": "MINOS_app_RHC",
+          "channel_type": "appearance",
+          "is_antinu": true,
+          "baseline_km": 735.0,
+          "energy_gev": 4.360433604336044,
+          "points": 257,
+          "max_energy_gauge_op_delta_finite_vs_analytic": 6.131435448965446e-06,
+          "max_damping_nuclear_delta_finite_vs_analytic": 1.4671693645846445e-05,
+          "finite_min_damping_eig": -0.0,
+          "analytic_min_damping_eig": -0.0,
+          "finite_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.07323013182542962,
+            "interaction_hamiltonian": 2.4411620221638412e-05,
+            "kossakowski_dissipator_nuclear": 0.09004513563509457,
+            "total": 0.16329967908074566
+          },
+          "analytic_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.07323013182542962,
+            "interaction_hamiltonian": 2.4411620221638412e-05,
+            "kossakowski_dissipator_nuclear": 0.09023342434642755,
+            "total": 0.1634879677920786
+          },
+          "analytic_over_finite_total_bound_ratio": 1.0011530256053953
+        },
+        "MINOS_dis_RHC": {
+          "pack_label": "MINOS",
+          "channel_name": "MINOS_dis_RHC",
+          "channel_type": "disappearance",
+          "is_antinu": true,
+          "baseline_km": 735.0,
+          "energy_gev": 6.572503671071953,
+          "points": 257,
+          "max_energy_gauge_op_delta_finite_vs_analytic": 6.131435448965446e-06,
+          "max_damping_nuclear_delta_finite_vs_analytic": 1.4671693645846445e-05,
+          "finite_min_damping_eig": -0.0,
+          "analytic_min_damping_eig": -0.0,
+          "finite_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.07323013182542962,
+            "interaction_hamiltonian": 1.6195539617094643e-05,
+            "kossakowski_dissipator_nuclear": 0.09004513563509457,
+            "total": 0.16329146300014133
+          },
+          "analytic_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.07323013182542962,
+            "interaction_hamiltonian": 1.6195539617094643e-05,
+            "kossakowski_dissipator_nuclear": 0.09023342434642755,
+            "total": 0.1634797517114743
+          },
+          "analytic_over_finite_total_bound_ratio": 1.0011530836203777
+        }
+      }
+    },
+    "T2K": {
+      "pack_label": "T2K",
+      "pack_path": "t2k_channels_real_approx.json",
+      "channel_count": 4,
+      "channels": {
+        "T2K_app_FHC": {
+          "pack_label": "T2K",
+          "channel_name": "T2K_app_FHC",
+          "channel_type": "appearance",
+          "is_antinu": false,
+          "baseline_km": 295.0,
+          "energy_gev": 0.4326550387596899,
+          "points": 257,
+          "max_energy_gauge_op_delta_finite_vs_analytic": 1.3204749613252552e-06,
+          "max_damping_nuclear_delta_finite_vs_analytic": 3.263719843904183e-06,
+          "finite_min_damping_eig": -0.0,
+          "analytic_min_damping_eig": -0.0,
+          "finite_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.02883253802740907,
+            "interaction_hamiltonian": 9.248102918289984e-05,
+            "kossakowski_dissipator_nuclear": 0.0359643313836401,
+            "total": 0.06488935044023209
+          },
+          "analytic_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.02883253802740907,
+            "interaction_hamiltonian": 9.248102918289984e-05,
+            "kossakowski_dissipator_nuclear": 0.03598110547320671,
+            "total": 0.06490612452979867
+          },
+          "analytic_over_finite_total_bound_ratio": 1.000258502966246
+        },
+        "T2K_app_RHC": {
+          "pack_label": "T2K",
+          "channel_name": "T2K_app_RHC",
+          "channel_type": "appearance",
+          "is_antinu": true,
+          "baseline_km": 295.0,
+          "energy_gev": 0.522353714661407,
+          "points": 257,
+          "max_energy_gauge_op_delta_finite_vs_analytic": 1.3204749613252552e-06,
+          "max_damping_nuclear_delta_finite_vs_analytic": 3.263719843904183e-06,
+          "finite_min_damping_eig": -0.0,
+          "analytic_min_damping_eig": -0.0,
+          "finite_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.02883253802740907,
+            "interaction_hamiltonian": 7.660003763595161e-05,
+            "kossakowski_dissipator_nuclear": 0.0359643313836401,
+            "total": 0.06487346944868512
+          },
+          "analytic_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.02883253802740907,
+            "interaction_hamiltonian": 7.660003763595161e-05,
+            "kossakowski_dissipator_nuclear": 0.03598110547320671,
+            "total": 0.06489024353825171
+          },
+          "analytic_over_finite_total_bound_ratio": 1.0002585662476378
+        },
+        "T2K_dis_FHC": {
+          "pack_label": "T2K",
+          "channel_name": "T2K_dis_FHC",
+          "channel_type": "disappearance",
+          "is_antinu": false,
+          "baseline_km": 295.0,
+          "energy_gev": 0.9972698907956318,
+          "points": 257,
+          "max_energy_gauge_op_delta_finite_vs_analytic": 1.3204749613252552e-06,
+          "max_damping_nuclear_delta_finite_vs_analytic": 3.263719843904183e-06,
+          "finite_min_damping_eig": -0.0,
+          "analytic_min_damping_eig": -0.0,
+          "finite_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.02883253802740907,
+            "interaction_hamiltonian": 4.012168691952875e-05,
+            "kossakowski_dissipator_nuclear": 0.0359643313836401,
+            "total": 0.0648369910979687
+          },
+          "analytic_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.02883253802740907,
+            "interaction_hamiltonian": 4.012168691952875e-05,
+            "kossakowski_dissipator_nuclear": 0.03598110547320671,
+            "total": 0.06485376518753531
+          },
+          "analytic_over_finite_total_bound_ratio": 1.0002587117212345
+        },
+        "T2K_dis_RHC": {
+          "pack_label": "T2K",
+          "channel_name": "T2K_dis_RHC",
+          "channel_type": "disappearance",
+          "is_antinu": true,
+          "baseline_km": 295.0,
+          "energy_gev": 1.2146350639578634,
+          "points": 257,
+          "max_energy_gauge_op_delta_finite_vs_analytic": 1.3204749613252552e-06,
+          "max_damping_nuclear_delta_finite_vs_analytic": 3.263719843904183e-06,
+          "finite_min_damping_eig": -0.0,
+          "analytic_min_damping_eig": -0.0,
+          "finite_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.02883253802740907,
+            "interaction_hamiltonian": 3.294169089292627e-05,
+            "kossakowski_dissipator_nuclear": 0.0359643313836401,
+            "total": 0.06482981110194214
+          },
+          "analytic_global_bound_by_component": {
+            "system_hamiltonian": 0.0,
+            "auxiliary_hamiltonian": 0.02883253802740907,
+            "interaction_hamiltonian": 3.294169089292627e-05,
+            "kossakowski_dissipator_nuclear": 0.03598110547320671,
+            "total": 0.06484658519150865
+          },
+          "analytic_over_finite_total_bound_ratio": 1.000258740373933
+        }
+      }
+    }
+  }
+}

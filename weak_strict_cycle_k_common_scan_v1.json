@@ -1,0 +1,55 @@
+{
+  "steps": 6,
+  "true_energy_substeps": 1,
+  "rows": [
+    {
+      "k_common_scale": 0.5,
+      "dchi2_NOvA": 0.003,
+      "dchi2_MINOS": 0.015,
+      "T2K_penalty": 0.392623,
+      "TOTAL": -0.374623
+    },
+    {
+      "k_common_scale": 0.75,
+      "dchi2_NOvA": 0.005,
+      "dchi2_MINOS": 0.023,
+      "T2K_penalty": 0.392623,
+      "TOTAL": -0.364623
+    },
+    {
+      "k_common_scale": 1.0,
+      "dchi2_NOvA": 0.007,
+      "dchi2_MINOS": 0.03,
+      "T2K_penalty": 0.392623,
+      "TOTAL": -0.355623
+    },
+    {
+      "k_common_scale": 1.25,
+      "dchi2_NOvA": -0.001,
+      "dchi2_MINOS": 0.035,
+      "T2K_penalty": 0.392623,
+      "TOTAL": -0.358623
+    },
+    {
+      "k_common_scale": 1.5,
+      "dchi2_NOvA": 0.016,
+      "dchi2_MINOS": 0.034,
+      "T2K_penalty": 0.392623,
+      "TOTAL": -0.342623
+    },
+    {
+      "k_common_scale": 2.0,
+      "dchi2_NOvA": 0.016,
+      "dchi2_MINOS": 0.015,
+      "T2K_penalty": 0.392623,
+      "TOTAL": -0.361623
+    }
+  ],
+  "best": {
+    "k_common_scale": 1.5,
+    "dchi2_NOvA": 0.016,
+    "dchi2_MINOS": 0.034,
+    "T2K_penalty": 0.392623,
+    "TOTAL": -0.342623
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "theorem": "||Phi - Phi_h|| <= 0.5 * T * K * h * exp(2*M*T)",
+  "canonical_entrypoint": "weak_route_free_active_theorem_path_v1.propagate_intrinsic_route_free_energy_frame_runtime",
+  "canonical_substrate_law": "theta_prime = mu_w * (1 + q^2 + p^2 + (xi_ord - 1)^2) * sin(2 theta)",
+  "norm_note": "M and K are finite-grid estimates in Frobenius matrix norm; they are diagnostics for the active sample path, not benchmark tuning constants.",
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "norm": "Frobenius norm of the vectorized Liouvillian matrix",
+    "point_count": 17,
+    "step_count": 16,
+    "L_start": 0.0,
+    "L_end": 2.0,
+    "T": 2.0,
+    "h": 0.125,
+    "M_estimate": 7.958271428279546,
+    "K_estimate": 0.2907410965671597,
+    "liouvillian_dim": 1089,
+    "liouvillian_norm_min": 7.6888243807601775,
+    "liouvillian_norm_max": 7.958271428279546,
+    "lipschitz_sample_min": 0.06196149457112852,
+    "lipschitz_sample_max": 0.2907410965671597,
+    "global_error_bound": {
+      "bound": 2428565964679.7124,
+      "log_bound": 28.518322061089155,
+      "status": "finite"
+    },
+    "runtime_summary": {
+      "point_count": 17,
+      "L_start": 0.0,
+      "L_end": 2.0,
+      "max_reduced_trace_error": 1.9984014443252818e-15,
+      "max_joint_trace_error": 1.9984014443252818e-15,
+      "max_hermiticity_error": 0.0,
+      "min_reduced_density_eig": -2.7890959542587573e-16,
+      "min_joint_density_eig": -7.6154132602156e-16,
+      "target_probability_initial": 0.0,
+      "target_probability_final": 0.004896798295190519,
+      "target_probability_min": 0.0,
+      "target_probability_max": 0.004896798295190519,
+      "final_reduced_diag": [
+        0.004896798295190519,
+        0.9919248614624403,
+        0.0031783402423704245
+      ]
+    }
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "norm": "Frobenius norm of the vectorized Liouvillian matrix",
+    "point_count": 17,
+    "step_count": 16,
+    "L_start": 0.0,
+    "L_end": 2.0,
+    "T": 2.0,
+    "h": 0.125,
+    "M_estimate": 7.958455412289114,
+    "K_estimate": 0.29077734194001637,
+    "liouvillian_dim": 1089,
+    "liouvillian_norm_min": 7.6889904390941854,
+    "liouvillian_norm_max": 7.958455412289114,
+    "lipschitz_sample_min": 0.06196921436145996,
+    "lipschitz_sample_max": 0.29077734194001637,
+    "global_error_bound": {
+      "bound": 2430656872902.199,
+      "log_bound": 28.519182654818408,
+      "status": "finite"
+    },
+    "runtime_summary": {
+      "point_count": 17,
+      "L_start": 0.0,
+      "L_end": 2.0,
+      "max_reduced_trace_error": 8.881784197001252e-15,
+      "max_joint_trace_error": 8.659739592076221e-15,
+      "max_hermiticity_error": 0.0,
+      "min_reduced_density_eig": 0.0,
+      "min_joint_density_eig": -3.2492888730296556e-15,
+      "target_probability_initial": 0.9999999999999999,
+      "target_probability_final": 0.9919206254660354,
+      "target_probability_min": 0.9919206254660354,
+      "target_probability_max": 0.9999999999999999,
+      "final_reduced_diag": [
+        0.004896900642603412,
+        0.9919206254660354,
+        0.003182473891361471
+      ]
+    }
+  }
+}

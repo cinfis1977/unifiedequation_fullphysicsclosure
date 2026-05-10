@@ -1,0 +1,96 @@
+{
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "state": {
+      "h_geo_norm": 1.5011912851652947e-08,
+      "lindblad_count": 2
+    },
+    "memory": {
+      "aux_shape": [
+        2,
+        2,
+        10,
+        3,
+        3
+      ],
+      "input_modes_shape": [
+        10,
+        2
+      ],
+      "output_modes_shape": [
+        2,
+        10
+      ],
+      "constant_input_steps": 8,
+      "constant_input_dL": 0.25,
+      "tail_aug_norm": 4.194477888619312e-05,
+      "tail_bins_norm": 4.19447788861974e-05,
+      "tail_diff_norm": 4.423348578633393e-18,
+      "tail_relative_error": 1.0545647625499741e-13,
+      "tail_aug_hermiticity_error": 4.5652462449558935e-11,
+      "tail_bins_hermiticity_error": 4.565246471259452e-11,
+      "tail_aug_trace_abs": 1.4609290358038187e-21
+    },
+    "rk4_smoke": {
+      "rho_next_shape": [
+        3,
+        3
+      ],
+      "rho_next_hermiticity_error": 5.613762162135252e-15,
+      "rho_next_trace": [
+        1.0,
+        7.574579303059738e-25
+      ],
+      "memory_next_aux_norm": 0.001903805636809442
+    }
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "state": {
+      "h_geo_norm": 4.102252220435196e-07,
+      "lindblad_count": 4
+    },
+    "memory": {
+      "aux_shape": [
+        4,
+        4,
+        10,
+        3,
+        3
+      ],
+      "input_modes_shape": [
+        10,
+        4
+      ],
+      "output_modes_shape": [
+        4,
+        10
+      ],
+      "constant_input_steps": 8,
+      "constant_input_dL": 0.25,
+      "tail_aug_norm": 4.9822802339920345e-05,
+      "tail_bins_norm": 4.9822802339925386e-05,
+      "tail_diff_norm": 5.311588688692967e-18,
+      "tail_relative_error": 1.0660959318292977e-13,
+      "tail_aug_hermiticity_error": 6.445411336471941e-11,
+      "tail_bins_hermiticity_error": 6.445411651857578e-11,
+      "tail_aug_trace_abs": 5.892659947460523e-21
+    },
+    "rk4_smoke": {
+      "rho_next_shape": [
+        3,
+        3
+      ],
+      "rho_next_hermiticity_error": 7.924802072507787e-15,
+      "rho_next_trace": [
+        0.9999999999999999,
+        2.369527681333645e-24
+      ],
+      "memory_next_aux_norm": 0.002612734912421715
+    }
+  }
+}

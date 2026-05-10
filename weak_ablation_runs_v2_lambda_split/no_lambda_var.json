@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "description": "Substrate-derived observable-native weak profile built from explicit-rate or explicit-noosc pack sources. This uses a route-family edge/mixed/bulk engine instead of direct spectral-moment-to-observable formulas.",
+    "source_packs": [
+      "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\nova_channels_bootstrap_rate_kernel_v1.json",
+      "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\minos_channels_explicit_noosc_v1.json"
+    ],
+    "dm31_ref_eV2": 0.0025,
+    "notes": [
+      "Metrics are extracted from explicit rate_kernel or explicit no-oscillation signal sources.",
+      "Observables are derived through a 3-route substrate engine: edge_coherent, mixed_bridge, bulk_return.",
+      "Delta and Lambda come from delay/lock mean-variance structure; Omega comes from oriented holonomy sum; phi_gate comes from route gate phases.",
+      "Does not use historical weak knob translation."
+    ]
+  },
+  "default": {
+    "chi0": 0.0318469905051316,
+    "delta_mean": -0.00029068568571799687,
+    "delta_var": 3.8356388146768114e-05,
+    "drive_center_km": -1.0,
+    "drive_frequency": 0.004076392584023037,
+    "drive_phase": 0.11157729964598562,
+    "drive_width_km": 157.73278986306065,
+    "lambda_mean": 2.7032816440632157e-05,
+    "lambda_var": 0.0,
+    "omega_even": 0.0001608348186323132,
+    "omega_odd": 1.0566463746045307e-05,
+    "p0": 0.0,
+    "phi0": 0.007847544612673474,
+    "phi_gate": 0.00012082159730311876,
+    "q0": 0.0,
+    "xi0": 0.9210018579725068,
+    "xi_target": 1.0
+  },
+  "types": {
+    "appearance": {
+      "chi0": 0.0018890937075436336,
+      "delta_mean": -0.0002379638926088337,
+      "delta_var": 2.8553157338189287e-05,
+      "drive_center_km": -1.0,
+      "drive_frequency": 0.0038785094488762877,
+      "drive_phase": 0.07934398716495579,
+      "drive_width_km": 122.37174192267192,
+      "lambda_mean": 5.4065632881264314e-05,
+      "lambda_var": 0.0,
+      "omega_even": 0.0001874453653159321,
+      "omega_odd": 9.17166251010964e-06,
+      "p0": 0.0,
+      "phi0": 0.004601148072541906,
+      "phi_gate": 0.00010013215336066276,
+      "q0": 0.0,
+      "xi0": 1.0420037159450135,
+      "xi_target": 1.0
+    },
+    "disappearance": {
+      "chi0": 0.061804887302719574,
+      "delta_mean": -0.00034340747882716,
+      "delta_var": 4.815961895534695e-05,
+      "drive_center_km": -1.0,
+      "drive_frequency": 0.004274275719169786,
+      "drive_phase": 0.14381061212701543,
+      "drive_width_km": 193.09383780344936,
+      "lambda_mean": 0.0,
+      "lambda_var": 0.0,
+      "omega_even": 0.0001342242719486943,
+      "omega_odd": 1.1961264981980974e-05,
+      "p0": 0.0,
+      "phi0": 0.011093941152805042,
+      "phi_gate": 0.00014151104124557475,
+      "q0": 0.0,
+      "xi0": 0.8,
+      "xi_target": 1.0
+    }
+  },
+  "channels": {
+    "NOvA_app_FHC": {
+      "delta_mean": -0.0002379638926088337,
+      "delta_var": 2.8553157338189287e-05,
+      "lambda_mean": 5.4065632881264314e-05,
+      "lambda_var": 0.0,
+      "omega_even": 0.0001874453653159321,
+      "omega_odd": 9.17166251010964e-06,
+      "phi_gate": 0.00010013215336066276,
+      "drive_frequency": 0.0038785094488762877,
+      "drive_phase": 0.07934398716495579,
+      "drive_width_km": 122.37174192267192,
+      "drive_center_km": -1.0,
+      "xi_target": 1.0,
+      "q0": 0.0,
+      "p0": 0.0,
+      "phi0": 0.004601148072541906,
+      "chi0": 0.0018890937075436336,
+      "xi0": 1.0420037159450135
+    },
+    "MINOS_dis_FHC": {
+      "delta_mean": -0.00034340747882716,
+      "delta_var": 4.815961895534695e-05,
+      "lambda_mean": 0.0,
+      "lambda_var": 0.0,
+      "omega_even": 0.0001342242719486943,
+      "omega_odd": 1.1961264981980974e-05,
+      "phi_gate": 0.00014151104124557475,
+      "drive_frequency": 0.004274275719169786,
+      "drive_phase": 0.14381061212701543,
+      "drive_width_km": 193.09383780344936,
+      "drive_center_km": -1.0,
+      "xi_target": 1.0,
+      "q0": 0.0,
+      "p0": 0.0,
+      "phi0": 0.011093941152805042,
+      "chi0": 0.061804887302719574,
+      "xi0": 0.8
+    }
+  }
+}

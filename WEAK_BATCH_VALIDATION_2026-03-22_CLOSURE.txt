@@ -1,0 +1,27 @@
+[validation] py_compile
+- weak_uploaded_hsub_complete_full_graph_symbolic_hessian_v1.py : OK
+- weak_uploaded_hsub_complete_full_graph_literal_term_hessian_v1.py : OK
+- weak_clean_exact_bridge_v1.py : OK
+- weak_full_closure_core_v1_DROPIN.py : OK
+
+[synthetic symbolic hessian sanity]
+- symbolic_diff_norm = 1.0309992193610781e-14
+- interpretation: mixed-Wirtinger symbolic Hessian reproduces the assembled graph-Laplacian matrix on a synthetic complete-coordinate test.
+
+[synthetic exact raw-history sanity]
+- exact_hist_herm_t0 = 0.0
+- exact_hist_herm_bin = 0.0
+- exact_hist_bin_norm = 0.07438144560391032
+- interpretation: exact lag-time raw-operator history kernel and exact lag-bin integrated kernel are Hermitian and nonzero on a synthetic test.
+
+[core exact-history helper sanity]
+- exact_helper_shapes = (2,2), (5,2,2), 2 operators
+- lag_budget = 34
+- component_from_exact_shapes = (2,), (2,5), 2 operators
+- interpretation: the core can ingest exact raw-operator history, compute lag budget from it, and compress it into rotated component history when needed.
+
+[workspace runtime honesty]
+- No end-to-end NOvA rerun performed in this batch.
+- No end-to-end MINOS rerun performed in this batch.
+- This ChatGPT workspace still lacks some repo dependencies for a full runtime closure proof.
+- The validation here is code/math-level plus synthetic structural sanity, not a new experimental rerun.

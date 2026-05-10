@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "pack": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\nova_channels_official_merged_explicit_v1.json",
+    "profile": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\weak_observable_profile_from_pack_v3_official.json",
+    "runner": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\weak_closure_native_pack_runner_v2.py",
+    "steps": 120,
+    "true_energy_substeps": 3,
+    "channels": [
+      "NOvA_dis_FHC",
+      "NOvA_app_FHC",
+      "NOvA_dis_RHC",
+      "NOvA_app_RHC"
+    ]
+  },
+  "results": [
+    {
+      "variant": "baseline",
+      "total_dchi2": -1.43,
+      "channels": {
+        "NOvA_app_FHC": -0.408,
+        "NOvA_app_RHC": -0.152,
+        "NOvA_dis_FHC": -0.532,
+        "NOvA_dis_RHC": -0.338
+      },
+      "target_channels": {
+        "NOvA_dis_FHC": -0.532,
+        "NOvA_app_FHC": -0.408,
+        "NOvA_dis_RHC": -0.338,
+        "NOvA_app_RHC": -0.152
+      },
+      "delta_vs_baseline": {
+        "NOvA_app_FHC": 0.0,
+        "NOvA_app_RHC": 0.0,
+        "NOvA_dis_FHC": 0.0,
+        "NOvA_dis_RHC": 0.0
+      },
+      "target_delta_vs_baseline": {
+        "NOvA_dis_FHC": 0.0,
+        "NOvA_app_FHC": 0.0,
+        "NOvA_dis_RHC": 0.0,
+        "NOvA_app_RHC": 0.0
+      }
+    }
+  ]
+}

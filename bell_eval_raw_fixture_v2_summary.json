@@ -1,0 +1,38 @@
+{
+  "J_model": -0.4874368667377648,
+  "J_model_prob": -0.3535533904750756,
+  "J_observed": 2.0,
+  "S_model_cond": null,
+  "abs_delta_J": 2.487436866737765,
+  "delta_J": -2.487436866737765,
+  "engine": "UnifiedGKSLv2",
+  "hash_verified": true,
+  "is_real_data_eval": true,
+  "locked_param_hash": "b19a87c96a1b0a28c96294874cf0d84edb5e8fb99a343d36035cc4a4d3b7831d",
+  "observed_builder_mode": null,
+  "observed_payload_hash": "a2124b1cdd9b91587574359c3d83eda4863ddf79d423593d4f13944d0ec925ee",
+  "observed_source_label": "raw_event_table_builder_v2",
+  "observed_source_path": "/mnt/data/nist_raw_fixture_events_v1.h5",
+  "observed_terms": {
+    "N_0p_apb": 1,
+    "N_p0_abp": 1,
+    "N_pp_ab": 5,
+    "N_pp_apbp": 1
+  },
+  "policy_flags": {
+    "dynamic_time_model": true,
+    "no_observed_probability_injection": true,
+    "no_target_run_fit": true,
+    "state_dimension": 9
+  },
+  "provider": "ENTANGLEMENT_SECTOR_ADAPTER_V1",
+  "run_id": "nist_raw_fixture_events_v1",
+  "settings_counts": {
+    "00": 5,
+    "01": 2,
+    "10": 2,
+    "11": 2
+  },
+  "sign_match": false,
+  "window": "slots4-8"
+}

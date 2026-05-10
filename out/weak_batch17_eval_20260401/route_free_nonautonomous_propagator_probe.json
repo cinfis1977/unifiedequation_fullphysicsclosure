@@ -1,0 +1,90 @@
+{
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "grid": {
+      "point_count": 17,
+      "L_start": 0.0,
+      "L_end": 2.0
+    },
+    "density": {
+      "final_trace_real": 1.0,
+      "final_trace_imag": 0.0,
+      "max_trace_error": 0.0,
+      "max_hermiticity_error": 0.0,
+      "min_density_eig": -2.519765134763412e-08,
+      "final_diag": [
+        0.004904538008858991,
+        0.9919171203122288,
+        0.0031783416789122588
+      ]
+    },
+    "substrate": {
+      "x_start": [
+        0.08,
+        -0.03,
+        0.4,
+        -0.2,
+        0.92
+      ],
+      "x_end": [
+        0.0901947458203927,
+        -0.03758564638921545,
+        0.4019801326693246,
+        -0.20158095268280599,
+        0.922460265391431
+      ]
+    },
+    "route_free_terms": {
+      "max_h_geo_norm": 1.8792383598694203e-08,
+      "max_dissipative_tail_norm": 4.273523238180024e-05,
+      "max_lamb_tail_norm": 3.2656695449911944e-08,
+      "max_total_tail_norm": 4.2735162918262536e-05
+    }
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "grid": {
+      "point_count": 17,
+      "L_start": 0.0,
+      "L_end": 2.0
+    },
+    "density": {
+      "final_trace_real": 0.9999999999999997,
+      "final_trace_imag": 0.0,
+      "max_trace_error": 3.3306690738754696e-16,
+      "max_hermiticity_error": 0.0,
+      "min_density_eig": 0.0,
+      "final_diag": [
+        0.0049045955310834,
+        0.9919118344321538,
+        0.0031835700367625172
+      ]
+    },
+    "substrate": {
+      "x_start": [
+        0.08,
+        -0.03,
+        0.4,
+        -0.2,
+        0.92
+      ],
+      "x_end": [
+        0.0901947458203927,
+        -0.03758564638921545,
+        0.4019801326693246,
+        -0.20158095268280599,
+        0.922460265391431
+      ]
+    },
+    "route_free_terms": {
+      "max_h_geo_norm": 5.440390028560774e-07,
+      "max_dissipative_tail_norm": 5.058411478819354e-05,
+      "max_lamb_tail_norm": 3.19389815007591e-08,
+      "max_total_tail_norm": 5.058414837835108e-05
+    }
+  }
+}

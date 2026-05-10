@@ -13,6 +13,10 @@ This repository is a reproducibility workspace for a locked, cross-sector draft 
 - **Entanglement / Bell audit**
 - **Photon / birefringence bridge**
 
+## Active Bell Rulebook
+
+For current Bell/entanglement forward-model work, use `paper/guiderules.md` as the active repo-local rulebook and task reference.
+
 ## Status semantics (important)
 
 This repository now uses the following status labels:

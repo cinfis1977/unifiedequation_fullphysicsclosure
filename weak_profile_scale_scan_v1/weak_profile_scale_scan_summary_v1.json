@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "profile": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\weak_observable_profile_from_pack_v1.json",
+    "scales": [
+      0.5,
+      0.8,
+      1.0,
+      1.2,
+      1.5
+    ]
+  },
+  "results": [
+    {
+      "scale": 0.5,
+      "dchi2_nova": 2.194,
+      "dchi2_minos": 65.202,
+      "t2k_penalty": 0.392623,
+      "total_score": 67.003377
+    },
+    {
+      "scale": 0.8,
+      "dchi2_nova": 3.3,
+      "dchi2_minos": 245.72,
+      "t2k_penalty": 0.392623,
+      "total_score": 248.627377
+    },
+    {
+      "scale": 1.0,
+      "dchi2_nova": 3.825,
+      "dchi2_minos": 390.676,
+      "t2k_penalty": 0.392623,
+      "total_score": 394.108377
+    },
+    {
+      "scale": 1.2,
+      "dchi2_nova": 4.095,
+      "dchi2_minos": 539.386,
+      "t2k_penalty": 0.392623,
+      "total_score": 543.088377
+    },
+    {
+      "scale": 1.5,
+      "dchi2_nova": 3.828,
+      "dchi2_minos": 747.408,
+      "t2k_penalty": 0.392623,
+      "total_score": 750.843377
+    }
+  ]
+}

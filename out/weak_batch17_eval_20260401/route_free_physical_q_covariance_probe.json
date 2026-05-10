@@ -1,0 +1,118 @@
+{
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "operator_count": 2,
+    "physical_q_covariance": {
+      "energy_matrix": {
+        "min_eig": 0.0046208833866839575,
+        "max_eig": 1.0,
+        "norm": 2.2360948941317784,
+        "hermiticity_error": 0.0
+      },
+      "covariance": {
+        "min_eig": 1.0,
+        "max_eig": 216.4088370811757,
+        "norm": 456.5791946121891,
+        "hermiticity_error": 0.0
+      },
+      "contractive_covariance": {
+        "min_eig": 18734.896886634528,
+        "max_eig": 25171.398470846892,
+        "norm": 66697.574724566,
+        "hermiticity_error": 0.0
+      },
+      "langevin_noise": {
+        "min_eig": -0.0,
+        "max_eig": 0.01,
+        "norm": 0.021943159499833775,
+        "hermiticity_error": 0.0
+      },
+      "expected_langevin_noise": {
+        "min_eig": 0.0,
+        "max_eig": 0.01,
+        "norm": 0.021943159499833775,
+        "hermiticity_error": 0.0
+      },
+      "langevin_noise_expected_residual": 0.0
+    },
+    "force_noise_comparison": {
+      "identity_contract_covariance": {
+        "lag0_norm": 2.9105038293292335e-08,
+        "lag_last_norm": 2.8510826725766622e-08,
+        "lag0_hermitian_min_eig": 8.440715462014268e-09,
+        "block_toeplitz_min_eig": 6.092662542869399e-12
+      },
+      "physical_energy_covariance": {
+        "lag0_norm": 0.0006252012234603684,
+        "lag_last_norm": 0.0006184357088935845,
+        "lag0_hermitian_min_eig": 0.0001697739815435132,
+        "block_toeplitz_min_eig": 1.3674353732616608e-08,
+        "block_toeplitz_shape": [
+          18,
+          18
+        ]
+      },
+      "lag0_physical_over_identity_norm": 21480.858989436714
+    }
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "operator_count": 4,
+    "physical_q_covariance": {
+      "energy_matrix": {
+        "min_eig": 0.0046208833866839575,
+        "max_eig": 1.0,
+        "norm": 2.2360948941317784,
+        "hermiticity_error": 0.0
+      },
+      "covariance": {
+        "min_eig": 1.0,
+        "max_eig": 216.4088370811757,
+        "norm": 456.5791946121891,
+        "hermiticity_error": 0.0
+      },
+      "contractive_covariance": {
+        "min_eig": 18734.896886634528,
+        "max_eig": 25171.398470846892,
+        "norm": 66697.574724566,
+        "hermiticity_error": 0.0
+      },
+      "langevin_noise": {
+        "min_eig": -0.0,
+        "max_eig": 0.01,
+        "norm": 0.021943159499833775,
+        "hermiticity_error": 0.0
+      },
+      "expected_langevin_noise": {
+        "min_eig": 0.0,
+        "max_eig": 0.01,
+        "norm": 0.021943159499833775,
+        "hermiticity_error": 0.0
+      },
+      "langevin_noise_expected_residual": 0.0
+    },
+    "force_noise_comparison": {
+      "identity_contract_covariance": {
+        "lag0_norm": 3.171995055377829e-08,
+        "lag_last_norm": 3.1068982233246364e-08,
+        "lag0_hermitian_min_eig": 1.0477195657409153e-11,
+        "block_toeplitz_min_eig": 7.155139528470925e-15
+      },
+      "physical_energy_covariance": {
+        "lag0_norm": 0.0006744156024159143,
+        "lag_last_norm": 0.0006670810640438307,
+        "lag0_hermitian_min_eig": 2.3483213367828183e-07,
+        "block_toeplitz_min_eig": 1.7922705050522963e-11,
+        "block_toeplitz_shape": [
+          36,
+          36
+        ]
+      },
+      "lag0_physical_over_identity_norm": 21261.559070607756
+    }
+  }
+}

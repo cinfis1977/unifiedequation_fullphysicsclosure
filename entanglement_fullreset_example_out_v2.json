@@ -1,0 +1,568 @@
+{
+  "E_model_cond": {
+    "00": -0.7071067811865475,
+    "01": NaN,
+    "10": NaN,
+    "11": 0.7071067811865476
+  },
+  "J_model_count": -1353.553390593274,
+  "J_model_prob": -1.3535533905932737,
+  "P_00": {
+    "00": 0.0,
+    "01": 0.0,
+    "10": 0.0,
+    "11": 0.0
+  },
+  "P_0m": {
+    "00": 0.0,
+    "01": 0.0,
+    "10": 0.5,
+    "11": 0.0
+  },
+  "P_0p": {
+    "00": 0.0,
+    "01": 0.0,
+    "10": 0.4999999999999999,
+    "11": 0.0
+  },
+  "P_coinc_acc": {
+    "00": 1.0,
+    "01": 0.0,
+    "10": 0.0,
+    "11": 0.9999999999999999
+  },
+  "P_m0": {
+    "00": 0.0,
+    "01": 0.49999999999999983,
+    "10": 0.0,
+    "11": 0.0
+  },
+  "P_mm": {
+    "00": 0.07322330470336309,
+    "01": 0.0,
+    "10": 0.0,
+    "11": 0.42677669529663687
+  },
+  "P_mp": {
+    "00": 0.42677669529663675,
+    "01": 0.0,
+    "10": 0.0,
+    "11": 0.07322330470336308
+  },
+  "P_p0": {
+    "00": 0.0,
+    "01": 0.5000000000000001,
+    "10": 0.0,
+    "11": 0.0
+  },
+  "P_pm": {
+    "00": 0.426776695296637,
+    "01": 0.0,
+    "10": 0.0,
+    "11": 0.07322330470336316
+  },
+  "P_pp": {
+    "00": 0.07322330470336312,
+    "01": 0.0,
+    "10": 0.0,
+    "11": 0.4267766952966368
+  },
+  "S_model_cond": NaN,
+  "__provider_label__": "ENTANGLEMENT_FULLRESET_DYNAMIC_TIME_V2",
+  "__state_audit__": {
+    "per_setting": {
+      "00": {
+        "base_probabilities": {
+          "P_00": 0.0,
+          "P_0m": 0.0,
+          "P_0p": 0.0,
+          "P_coinc_all": 1.0,
+          "P_m0": 0.0,
+          "P_mm": 0.07322330470336309,
+          "P_mp": 0.42677669529663675,
+          "P_p0": 0.0,
+          "P_pm": 0.426776695296637,
+          "P_pp": 0.07322330470336312,
+          "P_sum_all": 1.0
+        },
+        "dissipators": {
+          "max_active_rates": {
+            "common": 0.0,
+            "loss_a_down": 0.0,
+            "loss_a_up": 0.0,
+            "loss_b_down": 0.0,
+            "loss_b_up": 0.0,
+            "pair": 0.0
+          },
+          "time_weighted_channels": []
+        },
+        "eigenvalues": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hamiltonian": {
+          "H_kiss_fro_norm": 2.8284271247461903,
+          "H_locA_fro_norm": 0.0,
+          "H_locB_fro_norm": 0.0,
+          "H_plane_fro_norm": 0.0,
+          "H_shearA_fro_norm": 0.0,
+          "H_shearB_fro_norm": 0.0
+        },
+        "hermiticity_error": 0.0,
+        "max_eigenvalue": 1.0,
+        "measurement": {
+          "alice": {
+            "eta": 1.0,
+            "phi_eff": 0.0,
+            "phi_nom": 0.0,
+            "setting": "a",
+            "theta_eff": 0.0,
+            "theta_nom": 0.0
+          },
+          "bob": {
+            "eta": 1.0,
+            "phi_eff": 0.0,
+            "phi_nom": 0.0,
+            "setting": "b",
+            "theta_eff": 0.7853981633974483,
+            "theta_nom": 0.7853981633974483
+          }
+        },
+        "min_eigenvalue": 0.0,
+        "observed_probabilities": {
+          "P_00": 0.0,
+          "P_0m": 0.0,
+          "P_0p": 0.0,
+          "P_coinc_acc": 1.0,
+          "P_m0": 0.0,
+          "P_mm": 0.07322330470336309,
+          "P_mp": 0.42677669529663675,
+          "P_p0": 0.0,
+          "P_pm": 0.426776695296637,
+          "P_pp": 0.07322330470336312,
+          "P_sum_all": 1.0,
+          "gate_acceptance": 1.0,
+          "gate_reject": 0.0
+        },
+        "purity": 1.0,
+        "q_cross": 0.0,
+        "q_plus": 0.0,
+        "setting_pair": "00",
+        "timing": {
+          "delta_t_s": 0.0,
+          "gate_half_width_s": 2e-10,
+          "gate_shape": "hard",
+          "integration_dt_s": 1.953125e-11,
+          "integration_time_span_s": 5e-09,
+          "jitter_sigma_s": 0.0,
+          "shared_duration_s": 0.0,
+          "split_a": 0.5,
+          "split_b": 0.5,
+          "t_arrive_a_s": 5e-09,
+          "t_arrive_b_s": 5e-09,
+          "t_early_s": 5e-09,
+          "t_emit_s": 0.0,
+          "t_late_s": 5e-09,
+          "t_read_s": 5e-09,
+          "tau_detach_s": 1e-12
+        },
+        "trace_error": 0.0,
+        "trace_imag": 0.0,
+        "trace_real": 1.0
+      },
+      "01": {
+        "base_probabilities": {
+          "P_00": 0.0,
+          "P_0m": 0.0,
+          "P_0p": 0.0,
+          "P_coinc_all": 1.0,
+          "P_m0": 0.0,
+          "P_mm": 0.07322330470336309,
+          "P_mp": 0.42677669529663675,
+          "P_p0": 0.0,
+          "P_pm": 0.426776695296637,
+          "P_pp": 0.07322330470336312,
+          "P_sum_all": 1.0
+        },
+        "dissipators": {
+          "max_active_rates": {
+            "common": 0.0,
+            "loss_a_down": 0.0,
+            "loss_a_up": 0.0,
+            "loss_b_down": 0.0,
+            "loss_b_up": 0.0,
+            "pair": 0.0
+          },
+          "time_weighted_channels": []
+        },
+        "eigenvalues": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hamiltonian": {
+          "H_kiss_fro_norm": 2.8284271247461903,
+          "H_locA_fro_norm": 0.0,
+          "H_locB_fro_norm": 0.0,
+          "H_plane_fro_norm": 0.0,
+          "H_shearA_fro_norm": 0.0,
+          "H_shearB_fro_norm": 0.0
+        },
+        "hermiticity_error": 0.0,
+        "max_eigenvalue": 1.0,
+        "measurement": {
+          "alice": {
+            "eta": 1.0,
+            "phi_eff": 0.0,
+            "phi_nom": 0.0,
+            "setting": "a",
+            "theta_eff": 0.0,
+            "theta_nom": 0.0
+          },
+          "bob": {
+            "eta": 1.0,
+            "phi_eff": 0.0,
+            "phi_nom": 0.0,
+            "setting": "bp",
+            "theta_eff": -0.7853981633974483,
+            "theta_nom": -0.7853981633974483
+          }
+        },
+        "min_eigenvalue": 0.0,
+        "observed_probabilities": {
+          "P_00": 0.0,
+          "P_0m": 0.0,
+          "P_0p": 0.0,
+          "P_coinc_acc": 0.0,
+          "P_m0": 0.49999999999999983,
+          "P_mm": 0.0,
+          "P_mp": 0.0,
+          "P_p0": 0.5000000000000001,
+          "P_pm": 0.0,
+          "P_pp": 0.0,
+          "P_sum_all": 1.0,
+          "gate_acceptance": 0.0,
+          "gate_reject": 1.0
+        },
+        "purity": 1.0,
+        "q_cross": 0.0,
+        "q_plus": 0.0,
+        "setting_pair": "01",
+        "timing": {
+          "delta_t_s": -4.999999999999995e-10,
+          "gate_half_width_s": 2e-10,
+          "gate_shape": "hard",
+          "integration_dt_s": 2.1484375e-11,
+          "integration_time_span_s": 5.5e-09,
+          "jitter_sigma_s": 0.0,
+          "shared_duration_s": 4.999999999999995e-10,
+          "split_a": 1.0,
+          "split_b": 0.0,
+          "t_arrive_a_s": 5e-09,
+          "t_arrive_b_s": 5.5e-09,
+          "t_early_s": 5e-09,
+          "t_emit_s": 0.0,
+          "t_late_s": 5.5e-09,
+          "t_read_s": 5.5e-09,
+          "tau_detach_s": 1e-12
+        },
+        "trace_error": 0.0,
+        "trace_imag": 0.0,
+        "trace_real": 1.0
+      },
+      "10": {
+        "base_probabilities": {
+          "P_00": 0.0,
+          "P_0m": 0.0,
+          "P_0p": 0.0,
+          "P_coinc_all": 0.9999999999999999,
+          "P_m0": 0.0,
+          "P_mm": 0.07322330470336313,
+          "P_mp": 0.4267766952966368,
+          "P_p0": 0.0,
+          "P_pm": 0.42677669529663687,
+          "P_pp": 0.07322330470336305,
+          "P_sum_all": 0.9999999999999999
+        },
+        "dissipators": {
+          "max_active_rates": {
+            "common": 0.0,
+            "loss_a_down": 0.0,
+            "loss_a_up": 0.0,
+            "loss_b_down": 0.0,
+            "loss_b_up": 0.0,
+            "pair": 0.0
+          },
+          "time_weighted_channels": []
+        },
+        "eigenvalues": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hamiltonian": {
+          "H_kiss_fro_norm": 2.8284271247461903,
+          "H_locA_fro_norm": 0.0,
+          "H_locB_fro_norm": 0.0,
+          "H_plane_fro_norm": 0.0,
+          "H_shearA_fro_norm": 0.0,
+          "H_shearB_fro_norm": 0.0
+        },
+        "hermiticity_error": 0.0,
+        "max_eigenvalue": 1.0,
+        "measurement": {
+          "alice": {
+            "eta": 1.0,
+            "phi_eff": 0.0,
+            "phi_nom": 0.0,
+            "setting": "ap",
+            "theta_eff": 1.5707963267948966,
+            "theta_nom": 1.5707963267948966
+          },
+          "bob": {
+            "eta": 1.0,
+            "phi_eff": 0.0,
+            "phi_nom": 0.0,
+            "setting": "b",
+            "theta_eff": 0.7853981633974483,
+            "theta_nom": 0.7853981633974483
+          }
+        },
+        "min_eigenvalue": 0.0,
+        "observed_probabilities": {
+          "P_00": 0.0,
+          "P_0m": 0.5,
+          "P_0p": 0.4999999999999999,
+          "P_coinc_acc": 0.0,
+          "P_m0": 0.0,
+          "P_mm": 0.0,
+          "P_mp": 0.0,
+          "P_p0": 0.0,
+          "P_pm": 0.0,
+          "P_pp": 0.0,
+          "P_sum_all": 0.9999999999999999,
+          "gate_acceptance": 0.0,
+          "gate_reject": 1.0
+        },
+        "purity": 1.0,
+        "q_cross": 0.0,
+        "q_plus": 0.0,
+        "setting_pair": "10",
+        "timing": {
+          "delta_t_s": 5.999999999999996e-10,
+          "gate_half_width_s": 2e-10,
+          "gate_shape": "hard",
+          "integration_dt_s": 2.1875e-11,
+          "integration_time_span_s": 5.6e-09,
+          "jitter_sigma_s": 0.0,
+          "shared_duration_s": 5.999999999999996e-10,
+          "split_a": 0.0,
+          "split_b": 1.0,
+          "t_arrive_a_s": 5.6e-09,
+          "t_arrive_b_s": 5e-09,
+          "t_early_s": 5e-09,
+          "t_emit_s": 0.0,
+          "t_late_s": 5.6e-09,
+          "t_read_s": 5.6e-09,
+          "tau_detach_s": 1e-12
+        },
+        "trace_error": 0.0,
+        "trace_imag": 0.0,
+        "trace_real": 1.0
+      },
+      "11": {
+        "base_probabilities": {
+          "P_00": 0.0,
+          "P_0m": 0.0,
+          "P_0p": 0.0,
+          "P_coinc_all": 0.9999999999999999,
+          "P_m0": 0.0,
+          "P_mm": 0.42677669529663687,
+          "P_mp": 0.07322330470336308,
+          "P_p0": 0.0,
+          "P_pm": 0.07322330470336316,
+          "P_pp": 0.4267766952966368,
+          "P_sum_all": 0.9999999999999999
+        },
+        "dissipators": {
+          "max_active_rates": {
+            "common": 0.0,
+            "loss_a_down": 0.0,
+            "loss_a_up": 0.0,
+            "loss_b_down": 0.0,
+            "loss_b_up": 0.0,
+            "pair": 0.0
+          },
+          "time_weighted_channels": []
+        },
+        "eigenvalues": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hamiltonian": {
+          "H_kiss_fro_norm": 2.8284271247461903,
+          "H_locA_fro_norm": 0.0,
+          "H_locB_fro_norm": 0.0,
+          "H_plane_fro_norm": 0.0,
+          "H_shearA_fro_norm": 0.0,
+          "H_shearB_fro_norm": 0.0
+        },
+        "hermiticity_error": 0.0,
+        "max_eigenvalue": 1.0,
+        "measurement": {
+          "alice": {
+            "eta": 1.0,
+            "phi_eff": 0.0,
+            "phi_nom": 0.0,
+            "setting": "ap",
+            "theta_eff": 1.5707963267948966,
+            "theta_nom": 1.5707963267948966
+          },
+          "bob": {
+            "eta": 1.0,
+            "phi_eff": 0.0,
+            "phi_nom": 0.0,
+            "setting": "bp",
+            "theta_eff": -0.7853981633974483,
+            "theta_nom": -0.7853981633974483
+          }
+        },
+        "min_eigenvalue": 0.0,
+        "observed_probabilities": {
+          "P_00": 0.0,
+          "P_0m": 0.0,
+          "P_0p": 0.0,
+          "P_coinc_acc": 0.9999999999999999,
+          "P_m0": 0.0,
+          "P_mm": 0.42677669529663687,
+          "P_mp": 0.07322330470336308,
+          "P_p0": 0.0,
+          "P_pm": 0.07322330470336316,
+          "P_pp": 0.4267766952966368,
+          "P_sum_all": 0.9999999999999999,
+          "gate_acceptance": 1.0,
+          "gate_reject": 0.0
+        },
+        "purity": 1.0,
+        "q_cross": 0.0,
+        "q_plus": 0.0,
+        "setting_pair": "11",
+        "timing": {
+          "delta_t_s": 0.0,
+          "gate_half_width_s": 2e-10,
+          "gate_shape": "hard",
+          "integration_dt_s": 1.953125e-11,
+          "integration_time_span_s": 5e-09,
+          "jitter_sigma_s": 0.0,
+          "shared_duration_s": 0.0,
+          "split_a": 0.5,
+          "split_b": 0.5,
+          "t_arrive_a_s": 5e-09,
+          "t_arrive_b_s": 5e-09,
+          "t_early_s": 5e-09,
+          "t_emit_s": 0.0,
+          "t_late_s": 5e-09,
+          "t_read_s": 5e-09,
+          "tau_detach_s": 1e-12
+        },
+        "trace_error": 0.0,
+        "trace_imag": 0.0,
+        "trace_real": 1.0
+      }
+    },
+    "provider_label": "ENTANGLEMENT_FULLRESET_DYNAMIC_TIME_V2",
+    "run_id": "SMOKE_EXAMPLE",
+    "window": "slots4-8"
+  },
+  "__telemetry__": {
+    "computed_locked_param_hash": "b19a87c96a1b0a28c96294874cf0d84edb5e8fb99a343d36035cc4a4d3b7831d",
+    "declared_locked_param_hash": null,
+    "dynamic_time_model": true,
+    "final_hermiticity_error": 0.0,
+    "final_min_eigenvalue": 0.0,
+    "final_trace_error": 0.0,
+    "gate_acceptance_by_setting": {
+      "00": 1.0,
+      "01": 0.0,
+      "10": 0.0,
+      "11": 1.0
+    },
+    "hash_verified": true,
+    "locked_param_hash": "b19a87c96a1b0a28c96294874cf0d84edb5e8fb99a343d36035cc4a4d3b7831d",
+    "max_active_dissipator_rates": {
+      "00": {
+        "common": 0.0,
+        "loss_a_down": 0.0,
+        "loss_a_up": 0.0,
+        "loss_b_down": 0.0,
+        "loss_b_up": 0.0,
+        "pair": 0.0
+      },
+      "01": {
+        "common": 0.0,
+        "loss_a_down": 0.0,
+        "loss_a_up": 0.0,
+        "loss_b_down": 0.0,
+        "loss_b_up": 0.0,
+        "pair": 0.0
+      },
+      "10": {
+        "common": 0.0,
+        "loss_a_down": 0.0,
+        "loss_a_up": 0.0,
+        "loss_b_down": 0.0,
+        "loss_b_up": 0.0,
+        "pair": 0.0
+      },
+      "11": {
+        "common": 0.0,
+        "loss_a_down": 0.0,
+        "loss_a_up": 0.0,
+        "loss_b_down": 0.0,
+        "loss_b_up": 0.0,
+        "pair": 0.0
+      }
+    },
+    "no_observed_probability_injection": true,
+    "no_target_run_fit": true,
+    "positivity_repair_count": 128,
+    "positivity_repair_needed": true,
+    "provider_label": "ENTANGLEMENT_FULLRESET_DYNAMIC_TIME_V2",
+    "run_id": "SMOKE_EXAMPLE",
+    "solver_step_count": 1024,
+    "state_dimension": 9,
+    "window": "slots4-8"
+  },
+  "gate_acceptance": {
+    "00": 1.0,
+    "01": 0.0,
+    "10": 0.0,
+    "11": 1.0
+  }
+}

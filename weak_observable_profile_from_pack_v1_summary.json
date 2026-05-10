@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "description": "Data-informed observable-native weak profile built from explicit-rate or explicit-noosc pack sources. This is a spectral-moment heuristic, not a validated first-principles closure proof.",
+    "source_packs": [
+      "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\nova_channels_bootstrap_rate_kernel_v1.json",
+      "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\minos_channels_explicit_noosc_v1.json"
+    ],
+    "dm31_ref_eV2": 0.0025,
+    "notes": [
+      "Uses explicit rate_kernel true-spectrum moments when available.",
+      "Falls back to explicit N_sig_noosc/N_noosc or channel.rate_model when rate_kernel is absent.",
+      "Does not use historical weak knob translation."
+    ]
+  },
+  "channels": {
+    "NOvA_app_FHC": {
+      "channel": "NOvA_app_FHC",
+      "channel_type": "appearance",
+      "baseline_km": 810.0,
+      "is_antinu": false,
+      "mean_E": 2.7904615744806955,
+      "std_E": 0.8069732114124814,
+      "frac_width": 0.2891898669354223,
+      "skewness": 0.06715513612052104,
+      "resolution_frac": 0.051405053898298754,
+      "support_lo": 1.0277777777777777,
+      "support_hi": 4.472222222222222,
+      "total_weight": 12714.615153180179,
+      "source_mode": "rate_kernel_true"
+    },
+    "MINOS_dis_FHC": {
+      "channel": "MINOS_dis_FHC",
+      "channel_type": "disappearance",
+      "baseline_km": 735.0,
+      "is_antinu": false,
+      "mean_E": 1.1337547286747482,
+      "std_E": 1.4082393577683725,
+      "frac_width": 1.242102301451453,
+      "skewness": 2.9855499469802584,
+      "resolution_frac": 0.0,
+      "support_lo": 0.5,
+      "support_hi": 9.0,
+      "total_weight": 16668.121767862576,
+      "source_mode": "bins.N_sig_noosc"
+    }
+  }
+}

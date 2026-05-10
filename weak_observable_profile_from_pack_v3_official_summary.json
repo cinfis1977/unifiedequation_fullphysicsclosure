@@ -1,0 +1,387 @@
+{
+  "meta": {
+    "description": "Substrate-derived observable-native weak profile built from explicit-rate or explicit-noosc pack sources. This uses a route-family edge/mixed/bulk engine instead of direct spectral-moment-to-observable formulas.",
+    "source_packs": [
+      "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\nova_channels_official_merged_explicit_v1.json",
+      "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\minos_channels_explicit_noosc_v1.json"
+    ],
+    "dm31_ref_eV2": 0.0025,
+    "notes": [
+      "Metrics are extracted from explicit rate_kernel or explicit no-oscillation signal sources.",
+      "Observables are derived through a 3-route substrate engine: edge_coherent, mixed_bridge, bulk_return.",
+      "Delta and Lambda come from delay/lock mean-variance structure; Omega comes from oriented holonomy sum; phi_gate comes from route gate phases.",
+      "Does not use historical weak knob translation.",
+      "v3 summary corresponds to a lambda-free minimal-core export."
+    ],
+    "minimal_core": [
+      "Delta",
+      "Omega",
+      "phi_gate"
+    ],
+    "extension_only": [
+      "Lambda"
+    ]
+  },
+  "channels": {
+    "MINOS_dis_FHC": {
+      "metrics": {
+        "channel": "MINOS_dis_FHC",
+        "channel_type": "disappearance",
+        "baseline_km": 735.0,
+        "is_antinu": 0.0,
+        "mean_E": 1.1337547286747482,
+        "std_E": 1.4082393577683725,
+        "frac_width": 1.242102301451453,
+        "skewness": 2.9855499469802584,
+        "resolution_frac": 0.0,
+        "support_lo": 0.5,
+        "support_hi": 9.0,
+        "total_weight": 16668.121767862576,
+        "source_mode": "bins.N_sig_noosc"
+      },
+      "diagnostics": {
+        "phase31": 2.053453397915564,
+        "dephasing_load": 1.242102301451453,
+        "asymmetry": 0.9038340718742813,
+        "coherence": 0.34791852289451747,
+        "lock_reference": 0.29573074446033987,
+        "route_modes": [
+          {
+            "name": "edge_coherent",
+            "weight": 0.10711450387811977,
+            "delay": -0.3238350590786642,
+            "lock": 0.358356078581353,
+            "gate_phase": 0.2792144187452405,
+            "holo_phase": 0.3665749475727055,
+            "orientation": 1.0
+          },
+          {
+            "name": "mixed_bridge",
+            "weight": 0.32647319402662317,
+            "delay": 0.011611389451045074,
+            "lock": 0.1963625603442236,
+            "gate_phase": 0.11108353710796845,
+            "holo_phase": 0.11596302462910885,
+            "orientation": 0.0
+          },
+          {
+            "name": "bulk_return",
+            "weight": 0.5664123020952571,
+            "delay": 0.5545955960417395,
+            "lock": 0.0,
+            "gate_phase": 0.316035199406056,
+            "holo_phase": -0.3115887054367997,
+            "orientation": -1.0
+          }
+        ]
+      },
+      "profile": {
+        "delta_mean": 3.386660641265133e-05,
+        "delta_var": 2.7436075546827166e-05,
+        "lambda_mean": 0.0,
+        "lambda_var": 1.749889750628582e-05,
+        "omega_even": 0.0001342242719486943,
+        "omega_odd": 1.1961264981980974e-05,
+        "phi_gate": 0.00014151104124557475,
+        "drive_frequency": 0.004274275719169786,
+        "drive_phase": 0.14381061212701543,
+        "drive_width_km": 193.09383780344936,
+        "drive_center_km": -1.0,
+        "xi_target": 1.0,
+        "q0": 0.0,
+        "p0": 0.0,
+        "phi0": 0.011093941152805042,
+        "chi0": 0.061804887302719574,
+        "xi0": 0.8
+      }
+    },
+    "NOvA_app_FHC": {
+      "metrics": {
+        "channel": "NOvA_app_FHC",
+        "channel_type": "appearance",
+        "baseline_km": 810.0,
+        "is_antinu": 0.0,
+        "mean_E": 13.71814858127789,
+        "std_E": 3.779989953615058,
+        "frac_width": 0.27554665494539643,
+        "skewness": 0.2445016429384927,
+        "resolution_frac": 0.020827466915194364,
+        "support_lo": 0.07142857142857142,
+        "support_hi": 20.92857142857143,
+        "total_weight": 97790.29041351144,
+        "source_mode": "rate_kernel_true"
+      },
+      "diagnostics": {
+        "phase31": 0.1870277891217445,
+        "dephasing_load": 0.2911672551317922,
+        "asymmetry": 0.12164541681080306,
+        "coherence": 0.773271649065777,
+        "lock_reference": 0.7394989415363195,
+        "route_modes": [
+          {
+            "name": "edge_coherent",
+            "weight": 0.46163947408283795,
+            "delay": -0.03185282722927014,
+            "lock": 0.8786878383681593,
+            "gate_phase": 0.08205680304772721,
+            "holo_phase": 0.027510780977592367,
+            "orientation": 1.0
+          },
+          {
+            "name": "mixed_bridge",
+            "weight": 0.25584761831646435,
+            "delay": 0.0024495574131150172,
+            "lock": 0.716205561125776,
+            "gate_phase": 0.005154905024804182,
+            "holo_phase": 0.0011712961465834772,
+            "orientation": 0.0
+          },
+          {
+            "name": "bulk_return",
+            "weight": 0.2825129076006976,
+            "delay": 0.04246545902892041,
+            "lock": 0.6458075684183373,
+            "gate_phase": 0.10947244088104569,
+            "holo_phase": -0.02338416383095351,
+            "orientation": -1.0
+          }
+        ]
+      },
+      "profile": {
+        "delta_mean": -1.7254615621477816e-06,
+        "delta_var": 1.3171230933785142e-05,
+        "lambda_mean": 6.530384791325374e-05,
+        "lambda_var": 1.5492395476083037e-05,
+        "omega_even": 4.7884463865772485e-05,
+        "omega_odd": 2.259616988481226e-06,
+        "phi_gate": 0.00010707691834002511,
+        "drive_frequency": 0.0038785094488762877,
+        "drive_phase": 0.07653225186935615,
+        "drive_width_km": 118.20176647779057,
+        "drive_center_km": -1.0,
+        "xi_target": 1.0,
+        "q0": 0.0,
+        "p0": 0.0,
+        "phi0": 0.0011308206248587928,
+        "chi0": 0.0035573813493293667,
+        "xi0": 1.05
+      }
+    },
+    "NOvA_app_RHC": {
+      "metrics": {
+        "channel": "NOvA_app_RHC",
+        "channel_type": "appearance",
+        "baseline_km": 810.0,
+        "is_antinu": 1.0,
+        "mean_E": 13.74372219327038,
+        "std_E": 3.6975194896105408,
+        "frac_width": 0.2690333402854311,
+        "skewness": 0.32547071322876026,
+        "resolution_frac": 0.020788712235044,
+        "support_lo": 0.07142857142857142,
+        "support_hi": 20.92857142857143,
+        "total_weight": 33973.73728612613,
+        "source_mode": "rate_kernel_true"
+      },
+      "diagnostics": {
+        "phase31": 0.1866797774227628,
+        "dephasing_load": 0.2846248744617141,
+        "asymmetry": 0.1613138504677996,
+        "coherence": 0.7775977474008389,
+        "lock_reference": 0.7443991982154875,
+        "route_modes": [
+          {
+            "name": "edge_coherent",
+            "weight": 0.46650133507846187,
+            "delay": -0.031592981724346776,
+            "lock": 0.8843667927476385,
+            "gate_phase": -0.0901096853666253,
+            "holo_phase": -0.02897510354911662,
+            "orientation": 1.0
+          },
+          {
+            "name": "mixed_bridge",
+            "weight": 0.2539903487746151,
+            "delay": 0.002444674587609666,
+            "lock": 0.7216292082585504,
+            "gate_phase": -0.007507334495838343,
+            "holo_phase": -0.0016359299324239227,
+            "orientation": 0.0
+          },
+          {
+            "name": "bulk_return",
+            "weight": 0.279508316146923,
+            "delay": 0.04195399417361971,
+            "lock": 0.6485728483194276,
+            "gate_phase": -0.12022374998210068,
+            "holo_phase": 0.024628838016749127,
+            "orientation": -1.0
+          }
+        ]
+      },
+      "profile": {
+        "delta_mean": -2.015977736252718e-06,
+        "delta_var": 1.1383633485724222e-05,
+        "lambda_mean": 6.722962030063172e-05,
+        "lambda_var": 1.5438894430639298e-05,
+        "omega_even": 4.776040612098454e-05,
+        "omega_odd": 2.492726167830819e-06,
+        "phi_gate": 0.00010997622781397539,
+        "drive_frequency": 0.0038785094488762877,
+        "drive_phase": -0.08461002857763934,
+        "drive_width_km": 117.63697021924516,
+        "drive_center_km": -1.0,
+        "xi_target": 1.0,
+        "q0": 0.0,
+        "p0": 0.0,
+        "phi0": -0.0012476319013134016,
+        "chi0": 0.0047147282186440894,
+        "xi0": 1.05
+      }
+    },
+    "NOvA_dis_FHC": {
+      "metrics": {
+        "channel": "NOvA_dis_FHC",
+        "channel_type": "disappearance",
+        "baseline_km": 810.0,
+        "is_antinu": 0.0,
+        "mean_E": 2.075386995427177,
+        "std_E": 0.6169624176182239,
+        "frac_width": 0.29727584251882355,
+        "skewness": 1.6482207224273302,
+        "resolution_frac": 0.0,
+        "support_lo": 0.375,
+        "support_hi": 4.5,
+        "total_weight": 1153.580770177459,
+        "source_mode": "bins.N_sig_noosc"
+      },
+      "diagnostics": {
+        "phase31": 1.2362393161627703,
+        "dephasing_load": 0.29727584251882355,
+        "asymmetry": 0.6773008619048099,
+        "coherence": 0.7767129223881436,
+        "lock_reference": 0.7420782241284146,
+        "route_modes": [
+          {
+            "name": "edge_coherent",
+            "weight": 0.2653171232497684,
+            "delay": -0.14856212652830256,
+            "lock": 0.8818865501582804,
+            "gate_phase": 0.2199416802762935,
+            "holo_phase": 0.2303368433060343,
+            "orientation": 1.0
+          },
+          {
+            "name": "mixed_bridge",
+            "weight": 0.4110515222800164,
+            "delay": 0.010132555374126846,
+            "lock": 0.7182961567269087,
+            "gate_phase": 0.0671317521747195,
+            "holo_phase": 0.05460256987486355,
+            "orientation": 0.0
+          },
+          {
+            "name": "bulk_return",
+            "weight": 0.32363135447021524,
+            "delay": 0.1967567494996976,
+            "lock": 0.591110902032663,
+            "gate_phase": 0.2548712327142987,
+            "holo_phase": -0.19578631681012915,
+            "orientation": -1.0
+          }
+        ]
+      },
+      "profile": {
+        "delta_mean": 2.321742048327898e-05,
+        "delta_var": 1.2527046655026895e-05,
+        "lambda_mean": 4.892274479238758e-05,
+        "lambda_var": 1.6929155843413763e-05,
+        "omega_even": 0.00011711762281168269,
+        "omega_odd": 1.37090893895699e-05,
+        "phi_gate": 0.00013969998491292898,
+        "drive_frequency": 0.0038785094488762877,
+        "drive_phase": 0.18796731825642005,
+        "drive_width_km": 118.0629975155889,
+        "drive_center_km": -1.0,
+        "xi_target": 1.0,
+        "q0": 0.0,
+        "p0": 0.0,
+        "phi0": 0.012622624379727767,
+        "chi0": 0.04214096927223922,
+        "xi0": 1.04372070599865
+      }
+    },
+    "NOvA_dis_RHC": {
+      "metrics": {
+        "channel": "NOvA_dis_RHC",
+        "channel_type": "disappearance",
+        "baseline_km": 810.0,
+        "is_antinu": 1.0,
+        "mean_E": 2.156663598040305,
+        "std_E": 0.7106153183042387,
+        "frac_width": 0.32949752522829867,
+        "skewness": 1.5157297081219367,
+        "resolution_frac": 0.0,
+        "support_lo": 0.375,
+        "support_hi": 4.5,
+        "total_weight": 487.2858937704469,
+        "source_mode": "bins.N_sig_noosc"
+      },
+      "diagnostics": {
+        "phase31": 1.1896500698260735,
+        "dephasing_load": 0.32949752522829867,
+        "asymmetry": 0.6398175949222777,
+        "coherence": 0.7557286495165273,
+        "lock_reference": 0.7183770415525543,
+        "route_modes": [
+          {
+            "name": "edge_coherent",
+            "weight": 0.2579330238379718,
+            "delay": -0.15061042827838128,
+            "lock": 0.8544081984655292,
+            "gate_phase": -0.21064080297131607,
+            "holo_phase": -0.22183495758448932,
+            "orientation": 1.0
+          },
+          {
+            "name": "mixed_bridge",
+            "weight": 0.40832010738713614,
+            "delay": 0.009965643721040442,
+            "lock": 0.6920172395342904,
+            "gate_phase": -0.060898380908897196,
+            "holo_phase": -0.04967686816098771,
+            "orientation": 0.0
+          },
+          {
+            "name": "bulk_return",
+            "weight": 0.3337468687748921,
+            "delay": 0.20314890737261743,
+            "lock": 0.562135974996403,
+            "gate_phase": -0.244750750629015,
+            "holo_phase": 0.18855971394681592,
+            "orientation": -1.0
+          }
+        ]
+      },
+      "profile": {
+        "delta_mean": 2.487779854520257e-05,
+        "delta_var": 1.0746366541303633e-05,
+        "lambda_mean": 4.182711765510162e-05,
+        "lambda_var": 1.6962995706876326e-05,
+        "omega_even": 0.00011557834644406867,
+        "omega_odd": 1.256318200182321e-05,
+        "phi_gate": 0.00013445003147025074,
+        "drive_frequency": 0.0038785094488762877,
+        "drive_phase": -0.17483155297210234,
+        "drive_width_km": 120.85986230983283,
+        "drive_center_km": -1.0,
+        "xi_target": 1.0,
+        "q0": 0.0,
+        "p0": 0.0,
+        "phi0": -0.011556310665452513,
+        "chi0": 0.039363827721147195,
+        "xi0": 1.0290603724674028
+      }
+    }
+  }
+}

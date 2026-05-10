@@ -1,0 +1,436 @@
+{
+  "method": "strict_cycle_foundational_form_validation",
+  "channels": [
+    {
+      "channel": "NOvA_app_FHC",
+      "channel_type": "appearance",
+      "is_antinu": false,
+      "baseline_km": 810.0,
+      "mean_E": 10.5,
+      "reference_energy_gev": 10.5,
+      "weak_dim": 3,
+      "edge_dim": 6,
+      "env_dim": 6,
+      "route_mode_count": 6,
+      "route_mode_names": [
+        "edge_coherent",
+        "edge_shear",
+        "mixed_bridge",
+        "relay_loop",
+        "bulk_return",
+        "lock_memory"
+      ],
+      "top3_projector_nontrivial": true,
+      "route_basis_nontrivial": true,
+      "schur_psd": true,
+      "schur_min_eval": 5153.125051954579,
+      "selector_gap_available": true,
+      "selector_gap_23": 20.48264155828292,
+      "selector_gap_34": 39.18975323628092,
+      "basis_overlap_min_abs": 0.99999999999999,
+      "basis_overlap_offdiag_max_abs": 8.823371411940805e-08,
+      "hgeo_hermiticity_residual": 0.0,
+      "hgeo_trace_residual": 4.930380657631324e-32,
+      "connection_hermiticity_residual": 0.0,
+      "connection_trace_residual": 2.2958874039497803e-41,
+      "gamma3": 8.867197412933013e-29,
+      "gamma8": 1.5927189566445656e-36,
+      "gamma_nonnegative": true,
+      "reference_snapshot": {
+        "sigma2": [
+          5366.02209419574,
+          5270.051155421104,
+          5249.568513862821
+        ],
+        "delta_modes": [
+          0.1147871737745381,
+          0.11163219850356278,
+          0.11021884993782075
+        ],
+        "lambda_modes": [
+          0.37999999937449014,
+          0.2999999976716789,
+          0.2600000001067378
+        ],
+        "omega_even_modes": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "omega_odd_modes": [
+          -0.0,
+          -0.0,
+          -0.0
+        ],
+        "phi_gate_modes": [
+          7.835200288586461e-13,
+          4.544416070763371e-13,
+          1.723744181917638e-13
+        ],
+        "gamma3": 8.867197412933013e-29,
+        "gamma8": 1.5927189566445656e-36,
+        "drive_frequency": 0.0038785094488762877,
+        "drive_phase": 4.70112018042249e-13,
+        "drive_width_km": 127.71231974893273,
+        "xi_target": 0.9999998520676704,
+        "q0": 5.2978379348487656e-08,
+        "p0": 0.0,
+        "phi0": 2.21951381493608e-19,
+        "chi0": 0.0,
+        "xi0": 0.9999998520676704
+      }
+    },
+    {
+      "channel": "NOvA_dis_FHC",
+      "channel_type": "disappearance",
+      "is_antinu": false,
+      "baseline_km": 810.0,
+      "mean_E": 1.986842105263158,
+      "reference_energy_gev": 1.6333594344691942,
+      "weak_dim": 3,
+      "edge_dim": 6,
+      "env_dim": 6,
+      "route_mode_count": 6,
+      "route_mode_names": [
+        "edge_coherent",
+        "edge_shear",
+        "mixed_bridge",
+        "relay_loop",
+        "bulk_return",
+        "lock_memory"
+      ],
+      "top3_projector_nontrivial": true,
+      "route_basis_nontrivial": true,
+      "schur_psd": true,
+      "schur_min_eval": 1.8513686041137072,
+      "selector_gap_available": true,
+      "selector_gap_23": 1.2085665883831247,
+      "selector_gap_34": 0.9206058518189923,
+      "basis_overlap_min_abs": 0.9999999999790505,
+      "basis_overlap_offdiag_max_abs": 4.153102695144962e-06,
+      "hgeo_hermiticity_residual": 0.0,
+      "hgeo_trace_residual": 4.1359030627651384e-25,
+      "connection_hermiticity_residual": 0.0,
+      "connection_trace_residual": 1.2037062152420224e-35,
+      "gamma3": 2.4977340154118762e-17,
+      "gamma8": 2.9540150789689134e-20,
+      "gamma_nonnegative": true,
+      "reference_snapshot": {
+        "sigma2": [
+          10.5167072058015,
+          6.287799325828889,
+          5.079232737445764
+        ],
+        "delta_modes": [
+          -1.3640303760173876e-21,
+          5.868556511223855e-21,
+          3.157517342933291e-15
+        ],
+        "lambda_modes": [
+          0.23999994486234263,
+          0.4199961113228137,
+          0.1100024390004713
+        ],
+        "omega_even_modes": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "omega_odd_modes": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "phi_gate_modes": [
+          0.050443701476014804,
+          0.19718679320714794,
+          0.16967308624609886
+        ],
+        "gamma3": 2.4977340154118762e-17,
+        "gamma8": 2.9540150789689134e-20,
+        "drive_frequency": 0.0038785094488762877,
+        "drive_phase": 0.13910119364308718,
+        "drive_width_km": 122.21152746565947,
+        "xi_target": 0.9999120353147013,
+        "q0": 3.607155304488241e-19,
+        "p0": 0.0,
+        "phi0": 4.7672792089850016e-05,
+        "chi0": 0.0,
+        "xi0": 0.9999120353147013
+      }
+    },
+    {
+      "channel": "MINOS_dis_FHC",
+      "channel_type": "disappearance",
+      "is_antinu": false,
+      "baseline_km": 735.0,
+      "mean_E": 3.8,
+      "reference_energy_gev": 1.4821224497961207,
+      "weak_dim": 3,
+      "edge_dim": 6,
+      "env_dim": 6,
+      "route_mode_count": 6,
+      "route_mode_names": [
+        "edge_coherent",
+        "edge_shear",
+        "mixed_bridge",
+        "relay_loop",
+        "bulk_return",
+        "lock_memory"
+      ],
+      "top3_projector_nontrivial": true,
+      "route_basis_nontrivial": true,
+      "schur_psd": true,
+      "schur_min_eval": 0.8003452026214067,
+      "selector_gap_available": true,
+      "selector_gap_23": 0.5240826391956048,
+      "selector_gap_34": 0.3960500019192079,
+      "basis_overlap_min_abs": 0.9999999999861302,
+      "basis_overlap_offdiag_max_abs": 3.3572394503981775e-06,
+      "hgeo_hermiticity_residual": 0.0,
+      "hgeo_trace_residual": 0.0,
+      "connection_hermiticity_residual": 0.0,
+      "connection_trace_residual": 1.2037062152420224e-35,
+      "gamma3": 1.594889365015432e-17,
+      "gamma8": 6.456327191712153e-23,
+      "gamma_nonnegative": true,
+      "reference_snapshot": {
+        "sigma2": [
+          4.545031800874849,
+          2.718248234478612,
+          2.1941655952830073
+        ],
+        "delta_modes": [
+          2.8651560593975814e-15,
+          2.8651603474823478e-15,
+          -2.8651587532502194e-15
+        ],
+        "lambda_modes": [
+          0.2399999631484673,
+          0.41999742594257644,
+          0.1100016072164169
+        ],
+        "omega_even_modes": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "omega_odd_modes": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "phi_gate_modes": [
+          0.05044359182728143,
+          0.19718711573279668,
+          0.16967311802642682
+        ],
+        "gamma3": 1.594889365015432e-17,
+        "gamma8": 6.456327191712153e-23,
+        "drive_frequency": 0.004274275719169786,
+        "drive_phase": 0.13910127519550164,
+        "drive_width_km": 123.13426923137848,
+        "xi_target": 0.9997964569328812,
+        "q0": 7.573814763333963e-19,
+        "p0": 0.0,
+        "phi0": 0.00011031092376431173,
+        "chi0": 0.0,
+        "xi0": 0.9997964569328812
+      }
+    },
+    {
+      "channel": "T2K_app_FHC",
+      "channel_type": "appearance",
+      "is_antinu": false,
+      "baseline_km": 295.0,
+      "mean_E": 0.6,
+      "reference_energy_gev": 0.6,
+      "weak_dim": 3,
+      "edge_dim": 6,
+      "env_dim": 6,
+      "route_mode_count": 6,
+      "route_mode_names": [
+        "edge_coherent",
+        "edge_shear",
+        "mixed_bridge",
+        "relay_loop",
+        "bulk_return",
+        "lock_memory"
+      ],
+      "top3_projector_nontrivial": true,
+      "route_basis_nontrivial": true,
+      "schur_psd": true,
+      "schur_min_eval": 0.039572009123575155,
+      "selector_gap_available": true,
+      "selector_gap_23": 0.00011166922401098511,
+      "selector_gap_34": 0.00010829028174532546,
+      "basis_overlap_min_abs": 0.9999999993568756,
+      "basis_overlap_offdiag_max_abs": 2.1901798398862572e-05,
+      "hgeo_hermiticity_residual": 0.0,
+      "hgeo_trace_residual": 0.0,
+      "connection_hermiticity_residual": 0.0,
+      "connection_trace_residual": 1.925929944387236e-34,
+      "gamma3": 3.3001876148596757e-19,
+      "gamma8": 0.0,
+      "gamma_nonnegative": true,
+      "reference_snapshot": {
+        "sigma2": [
+          0.04036502935729858,
+          0.03990691139948351,
+          0.03979524217547253
+        ],
+        "delta_modes": [
+          0.00023308287286014887,
+          0.00023048331134966935,
+          0.0002333605253901248
+        ],
+        "lambda_modes": [
+          0.08000514061034618,
+          0.12002773233911761,
+          0.20001585143697503
+        ],
+        "omega_even_modes": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "omega_odd_modes": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "phi_gate_modes": [
+          0.06404420894429284,
+          0.031106829574453487,
+          0.01099417985260531
+        ],
+        "gamma3": 3.3001876148596757e-19,
+        "gamma8": 0.0,
+        "drive_frequency": 0.010649466622338281,
+        "drive_phase": 0.035381739457117214,
+        "drive_width_km": 46.50552893629869,
+        "xi_target": 0.9996666260630113,
+        "q0": 5.807722579999525e-07,
+        "p0": 0.0,
+        "phi0": 8.845434864279304e-05,
+        "chi0": 0.0,
+        "xi0": 0.9996666260630113
+      }
+    },
+    {
+      "channel": "T2K_dis_FHC",
+      "channel_type": "disappearance",
+      "is_antinu": false,
+      "baseline_km": 295.0,
+      "mean_E": 1.5,
+      "reference_energy_gev": 0.5948654730474227,
+      "weak_dim": 3,
+      "edge_dim": 6,
+      "env_dim": 6,
+      "route_mode_count": 6,
+      "route_mode_names": [
+        "edge_coherent",
+        "edge_shear",
+        "mixed_bridge",
+        "relay_loop",
+        "bulk_return",
+        "lock_memory"
+      ],
+      "top3_projector_nontrivial": true,
+      "route_basis_nontrivial": true,
+      "schur_psd": true,
+      "schur_min_eval": 0.0005504209533828017,
+      "selector_gap_available": true,
+      "selector_gap_23": 0.0003637847165990659,
+      "selector_gap_34": 0.0002703508946544451,
+      "basis_overlap_min_abs": 0.9999999999996256,
+      "basis_overlap_offdiag_max_abs": 5.413280780434403e-07,
+      "hgeo_hermiticity_residual": 0.0,
+      "hgeo_trace_residual": 2.5849394142282115e-26,
+      "connection_hermiticity_residual": 0.0,
+      "connection_trace_residual": 1.504632769052528e-36,
+      "gamma3": 3.4764051005634875e-19,
+      "gamma8": 1.8153481535596942e-24,
+      "gamma_nonnegative": true,
+      "reference_snapshot": {
+        "sigma2": [
+          0.0031286457213912577,
+          0.0018722280607703032,
+          0.0015084433441712372
+        ],
+        "delta_modes": [
+          1.1499606975510952e-15,
+          -1.149960630081769e-15,
+          3.67089801157969e-23
+        ],
+        "lambda_modes": [
+          0.23999999882579864,
+          0.4199999236203802,
+          0.11000004860420298
+        ],
+        "omega_even_modes": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "omega_odd_modes": [
+          0.0,
+          -0.0,
+          0.0
+        ],
+        "phi_gate_modes": [
+          0.050443384391381595,
+          0.19718773381472046,
+          0.16967318058843253
+        ],
+        "gamma3": 3.4764051005634875e-19,
+        "gamma8": 1.8153481535596942e-24,
+        "drive_frequency": 0.010649466622338281,
+        "drive_phase": 0.13910143293151153,
+        "drive_width_km": 46.50552893629869,
+        "xi_target": 0.999358333357458,
+        "q0": 8.681525535886329e-26,
+        "p0": 0.0,
+        "phi0": 0.00034775358232877886,
+        "chi0": 0.0,
+        "xi0": 0.999358333357458
+      }
+    }
+  ],
+  "summary": {
+    "tested_channels": [
+      "NOvA_app_FHC",
+      "NOvA_dis_FHC",
+      "MINOS_dis_FHC",
+      "T2K_app_FHC",
+      "T2K_dis_FHC"
+    ],
+    "internal_math_consistency": {
+      "all_schur_psd": true,
+      "all_hgeo_hermitian": true,
+      "all_hgeo_traceless": true,
+      "all_connection_hermitian": true,
+      "all_connection_traceless": true,
+      "all_gamma_nonnegative": true
+    },
+    "foundational_nontriviality": {
+      "top3_projector_nontrivial_any": true,
+      "top3_projector_nontrivial_all": true,
+      "route_basis_nontrivial_any": true,
+      "route_basis_nontrivial_all": true,
+      "selector_gap_available_any": true,
+      "selector_gap_available_all": true
+    },
+    "foundational_fragility": {
+      "selector_gap_strong_all": true,
+      "min_selector_gap_34": 0.00010829028174532546,
+      "min_basis_overlap_diag": 0.9999999993568756,
+      "max_basis_overlap_offdiag": 2.1901798398862572e-05
+    },
+    "verdict": {
+      "internal_consistency": "pass",
+      "foundational_form_nontriviality": "pass",
+      "full_physical_structure_closed": "no"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "computed_locked_param_hash": "b19a87c96a1b0a28c96294874cf0d84edb5e8fb99a343d36035cc4a4d3b7831d",
+  "declared_locked_param_hash": null,
+  "dynamic_time_model": true,
+  "engine": "UnifiedGKSLv2",
+  "gate_acceptance_by_setting": {
+    "00": 1.0,
+    "01": 1.0,
+    "10": 1.0,
+    "11": 1.0
+  },
+  "hash_verified": true,
+  "locked_param_hash": "b19a87c96a1b0a28c96294874cf0d84edb5e8fb99a343d36035cc4a4d3b7831d",
+  "no_observed_probability_injection": true,
+  "no_target_run_fit": true,
+  "provider_label": "ENTANGLEMENT_SECTOR_ADAPTER_V1",
+  "run_id": "nist_raw_fixture_events_v1",
+  "state_dimension": 9,
+  "window": "slots4-8"
+}

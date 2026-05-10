@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "pack": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\nova_channels_official_merged_explicit_v1.json",
+    "profile": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\weak_observable_profile_from_pack_v3.json",
+    "runner": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\weak_closure_native_pack_runner_v2.py",
+    "steps": 120,
+    "true_energy_substeps": 3,
+    "channels": [
+      "NOvA_dis_FHC",
+      "NOvA_app_FHC",
+      "NOvA_dis_RHC",
+      "NOvA_app_RHC"
+    ]
+  },
+  "results": [
+    {
+      "variant": "baseline",
+      "total_dchi2": -3.858,
+      "channels": {
+        "NOvA_app_FHC": -0.924,
+        "NOvA_app_RHC": -0.213,
+        "NOvA_dis_FHC": -1.895,
+        "NOvA_dis_RHC": -0.826
+      },
+      "target_channels": {
+        "NOvA_dis_FHC": -1.895,
+        "NOvA_app_FHC": -0.924,
+        "NOvA_dis_RHC": -0.826,
+        "NOvA_app_RHC": -0.213
+      },
+      "delta_vs_baseline": {
+        "NOvA_app_FHC": 0.0,
+        "NOvA_app_RHC": 0.0,
+        "NOvA_dis_FHC": 0.0,
+        "NOvA_dis_RHC": 0.0
+      },
+      "target_delta_vs_baseline": {
+        "NOvA_dis_FHC": 0.0,
+        "NOvA_app_FHC": 0.0,
+        "NOvA_dis_RHC": 0.0,
+        "NOvA_app_RHC": 0.0
+      }
+    },
+    {
+      "variant": "no_delta",
+      "total_dchi2": -0.328,
+      "channels": {
+        "NOvA_app_FHC": -0.183,
+        "NOvA_app_RHC": -0.113,
+        "NOvA_dis_FHC": 0.057,
+        "NOvA_dis_RHC": -0.089
+      },
+      "target_channels": {
+        "NOvA_dis_FHC": 0.057,
+        "NOvA_app_FHC": -0.183,
+        "NOvA_dis_RHC": -0.089,
+        "NOvA_app_RHC": -0.113
+      },
+      "delta_vs_baseline": {
+        "NOvA_app_FHC": 0.7410000000000001,
+        "NOvA_app_RHC": 0.09999999999999999,
+        "NOvA_dis_FHC": 1.952,
+        "NOvA_dis_RHC": 0.737
+      },
+      "target_delta_vs_baseline": {
+        "NOvA_dis_FHC": 1.952,
+        "NOvA_app_FHC": 0.7410000000000001,
+        "NOvA_dis_RHC": 0.737,
+        "NOvA_app_RHC": 0.09999999999999999
+      }
+    }
+  ]
+}

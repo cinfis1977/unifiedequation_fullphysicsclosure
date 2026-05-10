@@ -1,0 +1,1099 @@
+{
+  "case_results": [
+    {
+      "case_id": "toy_closed_ideal_singlet_chsh",
+      "counts_per_setting": {
+        "00": 100000,
+        "01": 100000,
+        "10": 100000,
+        "11": 100000
+      },
+      "is_performance_claim": false,
+      "is_real_data_eval": false,
+      "kind": "toy/smoketest-only",
+      "pass_flags": {
+        "bell_direction_viable": true,
+        "case_pass": true,
+        "mathematical_integrity": true,
+        "no_fit_audit": true
+      },
+      "rationale": "Closed-form singlet smoke test with fixed ideal measurements. Declared by construction; no search/tuning.",
+      "result": {
+        "E_model": {
+          "00": -0.7071067811865475,
+          "01": -0.7071067811865475,
+          "10": -0.7071067811865477,
+          "11": 0.7071067811865476
+        },
+        "J_model_count": -120710.67811865476,
+        "J_model_prob": -1.2071067811865475,
+        "P_00": {
+          "00": 0.07322330470336313,
+          "01": 0.07322330470336313,
+          "10": 0.0732233047033631,
+          "11": 0.42677669529663687
+        },
+        "P_0p": {
+          "00": 0.42677669529663687,
+          "01": 0.42677669529663687,
+          "10": 0.42677669529663687,
+          "11": 0.07322330470336309
+        },
+        "P_p0": {
+          "00": 0.42677669529663687,
+          "01": 0.42677669529663687,
+          "10": 0.42677669529663687,
+          "11": 0.0732233047033631
+        },
+        "P_pp": {
+          "00": 0.0732233047033631,
+          "01": 0.0732233047033631,
+          "10": 0.07322330470336307,
+          "11": 0.42677669529663687
+        },
+        "P_proj_mm": {
+          "00": 0.0732233047033631,
+          "01": 0.0732233047033631,
+          "10": 0.07322330470336307,
+          "11": 0.42677669529663687
+        },
+        "P_proj_mp": {
+          "00": 0.42677669529663687,
+          "01": 0.42677669529663687,
+          "10": 0.42677669529663687,
+          "11": 0.07322330470336308
+        },
+        "P_proj_pm": {
+          "00": 0.42677669529663687,
+          "01": 0.42677669529663687,
+          "10": 0.42677669529663687,
+          "11": 0.07322330470336308
+        },
+        "P_proj_pp": {
+          "00": 0.0732233047033631,
+          "01": 0.0732233047033631,
+          "10": 0.07322330470336307,
+          "11": 0.42677669529663687
+        },
+        "S_model": -2.8284271247461903,
+        "__provider_label__": "BELL_FIRSTPRINCIPLES_V1",
+        "__state_audit__": {
+          "per_setting": {
+            "00": {
+              "dissipators": {
+                "active_rates": {},
+                "locked_channels": []
+              },
+              "eigenvalues": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "gap_center_z": 0.0,
+              "gap_spread_z": 0.0,
+              "hamiltonian": {
+                "H0_fro_norm": 0.0,
+                "H_bias_fro_norm": 0.0,
+                "H_couple_effective_fro_norm": 0.0,
+                "H_couple_fro_norm": 0.0,
+                "coupling_envelope_final": 1.0,
+                "setting_labels": {
+                  "alice": "a",
+                  "bob": "b"
+                }
+              },
+              "hermiticity_error": 0.0,
+              "max_eigenvalue": 1.0,
+              "measurement": {
+                "alice": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "a",
+                  "theta": 0.0
+                },
+                "bob": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "b",
+                  "theta": 0.7853981633974483
+                }
+              },
+              "min_eigenvalue": 0.0,
+              "purity": 1.0,
+              "setting_pair": "00",
+              "trace_error": 0.0,
+              "trace_imag": 0.0,
+              "trace_real": 1.0
+            },
+            "01": {
+              "dissipators": {
+                "active_rates": {},
+                "locked_channels": []
+              },
+              "eigenvalues": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "gap_center_z": 0.0,
+              "gap_spread_z": 0.0,
+              "hamiltonian": {
+                "H0_fro_norm": 0.0,
+                "H_bias_fro_norm": 0.0,
+                "H_couple_effective_fro_norm": 0.0,
+                "H_couple_fro_norm": 0.0,
+                "coupling_envelope_final": 1.0,
+                "setting_labels": {
+                  "alice": "a",
+                  "bob": "bp"
+                }
+              },
+              "hermiticity_error": 0.0,
+              "max_eigenvalue": 1.0,
+              "measurement": {
+                "alice": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "a",
+                  "theta": 0.0
+                },
+                "bob": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "bp",
+                  "theta": -0.7853981633974483
+                }
+              },
+              "min_eigenvalue": 0.0,
+              "purity": 1.0,
+              "setting_pair": "01",
+              "trace_error": 0.0,
+              "trace_imag": 0.0,
+              "trace_real": 1.0
+            },
+            "10": {
+              "dissipators": {
+                "active_rates": {},
+                "locked_channels": []
+              },
+              "eigenvalues": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "gap_center_z": 0.0,
+              "gap_spread_z": 0.0,
+              "hamiltonian": {
+                "H0_fro_norm": 0.0,
+                "H_bias_fro_norm": 0.0,
+                "H_couple_effective_fro_norm": 0.0,
+                "H_couple_fro_norm": 0.0,
+                "coupling_envelope_final": 1.0,
+                "setting_labels": {
+                  "alice": "ap",
+                  "bob": "b"
+                }
+              },
+              "hermiticity_error": 0.0,
+              "max_eigenvalue": 1.0,
+              "measurement": {
+                "alice": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "ap",
+                  "theta": 1.5707963267948966
+                },
+                "bob": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "b",
+                  "theta": 0.7853981633974483
+                }
+              },
+              "min_eigenvalue": 0.0,
+              "purity": 1.0,
+              "setting_pair": "10",
+              "trace_error": 0.0,
+              "trace_imag": 0.0,
+              "trace_real": 1.0
+            },
+            "11": {
+              "dissipators": {
+                "active_rates": {},
+                "locked_channels": []
+              },
+              "eigenvalues": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ],
+              "gap_center_z": 0.0,
+              "gap_spread_z": 0.0,
+              "hamiltonian": {
+                "H0_fro_norm": 0.0,
+                "H_bias_fro_norm": 0.0,
+                "H_couple_effective_fro_norm": 0.0,
+                "H_couple_fro_norm": 0.0,
+                "coupling_envelope_final": 1.0,
+                "setting_labels": {
+                  "alice": "ap",
+                  "bob": "bp"
+                }
+              },
+              "hermiticity_error": 0.0,
+              "max_eigenvalue": 1.0,
+              "measurement": {
+                "alice": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "ap",
+                  "theta": 1.5707963267948966
+                },
+                "bob": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "bp",
+                  "theta": -0.7853981633974483
+                }
+              },
+              "min_eigenvalue": 0.0,
+              "purity": 1.0,
+              "setting_pair": "11",
+              "trace_error": 0.0,
+              "trace_imag": 0.0,
+              "trace_real": 1.0
+            }
+          },
+          "provider_label": "BELL_FIRSTPRINCIPLES_V1",
+          "run_id": "synthetic_mechanism_gate",
+          "window": "toy_smoketest_only"
+        },
+        "__telemetry__": {
+          "active_dissipator_rates": {
+            "00": {},
+            "01": {},
+            "10": {},
+            "11": {}
+          },
+          "computed_locked_param_hash": "88f484b5d524affe55e425135146f7b654caf817a3fcd6ee225554b98816f0f0",
+          "declared_locked_param_hash": null,
+          "final_hermiticity_error": 0.0,
+          "final_min_eigenvalue": 0.0,
+          "final_trace_error": 0.0,
+          "hash_verified": true,
+          "locked_param_hash": "88f484b5d524affe55e425135146f7b654caf817a3fcd6ee225554b98816f0f0",
+          "no_observed_probability_injection": true,
+          "no_target_run_fit": true,
+          "positivity_repair_count": 0,
+          "positivity_repair_needed": false,
+          "provider_label": "BELL_FIRSTPRINCIPLES_V1",
+          "run_id": "synthetic_mechanism_gate",
+          "solver_step_count": 4,
+          "window": "toy_smoketest_only"
+        }
+      },
+      "summary": {
+        "J_model_count": -120710.67811865476,
+        "J_model_prob": -1.2071067811865475,
+        "S_model": -2.8284271247461903,
+        "final_hermiticity_error": 0.0,
+        "final_min_eigenvalue": 0.0,
+        "final_trace_error": 0.0,
+        "hash_verified": true,
+        "locked_param_hash": "88f484b5d524affe55e425135146f7b654caf817a3fcd6ee225554b98816f0f0",
+        "no_observed_probability_injection": true,
+        "positivity_repair_needed": false
+      },
+      "thresholds": {
+        "J_model_prob_gt": 0.0,
+        "abs_S_model_gt": 2.0,
+        "hermiticity_tol": 1e-08,
+        "min_eigenvalue_tol": -1e-08,
+        "trace_tol": 1e-08
+      },
+      "uses_observed_probability_injection": false,
+      "uses_parameter_search": false,
+      "uses_target_run_fit": false
+    },
+    {
+      "case_id": "toy_closed_maximally_mixed_null",
+      "counts_per_setting": {
+        "00": 100000,
+        "01": 100000,
+        "10": 100000,
+        "11": 100000
+      },
+      "is_performance_claim": false,
+      "is_real_data_eval": false,
+      "kind": "toy/smoketest-only",
+      "pass_flags": {
+        "bell_direction_viable": false,
+        "case_pass": false,
+        "mathematical_integrity": true,
+        "no_fit_audit": true
+      },
+      "rationale": "Null-style contrast case. Same closed setting geometry, but maximally mixed source state should suppress CHSH signal.",
+      "result": {
+        "E_model": {
+          "00": 0.0,
+          "01": 0.0,
+          "10": 0.0,
+          "11": 0.0
+        },
+        "J_model_count": -50000.0,
+        "J_model_prob": -0.5,
+        "P_00": {
+          "00": 0.25,
+          "01": 0.25,
+          "10": 0.25,
+          "11": 0.25
+        },
+        "P_0p": {
+          "00": 0.25,
+          "01": 0.25,
+          "10": 0.25,
+          "11": 0.25
+        },
+        "P_p0": {
+          "00": 0.25,
+          "01": 0.25,
+          "10": 0.25,
+          "11": 0.25
+        },
+        "P_pp": {
+          "00": 0.25,
+          "01": 0.25,
+          "10": 0.24999999999999997,
+          "11": 0.24999999999999997
+        },
+        "P_proj_mm": {
+          "00": 0.25,
+          "01": 0.25,
+          "10": 0.24999999999999997,
+          "11": 0.24999999999999997
+        },
+        "P_proj_mp": {
+          "00": 0.25,
+          "01": 0.25,
+          "10": 0.24999999999999997,
+          "11": 0.24999999999999997
+        },
+        "P_proj_pm": {
+          "00": 0.25,
+          "01": 0.25,
+          "10": 0.24999999999999997,
+          "11": 0.24999999999999997
+        },
+        "P_proj_pp": {
+          "00": 0.25,
+          "01": 0.25,
+          "10": 0.24999999999999997,
+          "11": 0.24999999999999997
+        },
+        "S_model": 0.0,
+        "__provider_label__": "BELL_FIRSTPRINCIPLES_V1",
+        "__state_audit__": {
+          "per_setting": {
+            "00": {
+              "dissipators": {
+                "active_rates": {},
+                "locked_channels": []
+              },
+              "eigenvalues": [
+                0.25,
+                0.25,
+                0.25,
+                0.25
+              ],
+              "gap_center_z": 0.0,
+              "gap_spread_z": 0.0,
+              "hamiltonian": {
+                "H0_fro_norm": 0.0,
+                "H_bias_fro_norm": 0.0,
+                "H_couple_effective_fro_norm": 0.0,
+                "H_couple_fro_norm": 0.0,
+                "coupling_envelope_final": 1.0,
+                "setting_labels": {
+                  "alice": "a",
+                  "bob": "b"
+                }
+              },
+              "hermiticity_error": 0.0,
+              "max_eigenvalue": 0.25,
+              "measurement": {
+                "alice": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "a",
+                  "theta": 0.0
+                },
+                "bob": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "b",
+                  "theta": 0.7853981633974483
+                }
+              },
+              "min_eigenvalue": 0.25,
+              "purity": 0.25,
+              "setting_pair": "00",
+              "trace_error": 0.0,
+              "trace_imag": 0.0,
+              "trace_real": 1.0
+            },
+            "01": {
+              "dissipators": {
+                "active_rates": {},
+                "locked_channels": []
+              },
+              "eigenvalues": [
+                0.25,
+                0.25,
+                0.25,
+                0.25
+              ],
+              "gap_center_z": 0.0,
+              "gap_spread_z": 0.0,
+              "hamiltonian": {
+                "H0_fro_norm": 0.0,
+                "H_bias_fro_norm": 0.0,
+                "H_couple_effective_fro_norm": 0.0,
+                "H_couple_fro_norm": 0.0,
+                "coupling_envelope_final": 1.0,
+                "setting_labels": {
+                  "alice": "a",
+                  "bob": "bp"
+                }
+              },
+              "hermiticity_error": 0.0,
+              "max_eigenvalue": 0.25,
+              "measurement": {
+                "alice": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "a",
+                  "theta": 0.0
+                },
+                "bob": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "bp",
+                  "theta": -0.7853981633974483
+                }
+              },
+              "min_eigenvalue": 0.25,
+              "purity": 0.25,
+              "setting_pair": "01",
+              "trace_error": 0.0,
+              "trace_imag": 0.0,
+              "trace_real": 1.0
+            },
+            "10": {
+              "dissipators": {
+                "active_rates": {},
+                "locked_channels": []
+              },
+              "eigenvalues": [
+                0.25,
+                0.25,
+                0.25,
+                0.25
+              ],
+              "gap_center_z": 0.0,
+              "gap_spread_z": 0.0,
+              "hamiltonian": {
+                "H0_fro_norm": 0.0,
+                "H_bias_fro_norm": 0.0,
+                "H_couple_effective_fro_norm": 0.0,
+                "H_couple_fro_norm": 0.0,
+                "coupling_envelope_final": 1.0,
+                "setting_labels": {
+                  "alice": "ap",
+                  "bob": "b"
+                }
+              },
+              "hermiticity_error": 0.0,
+              "max_eigenvalue": 0.25,
+              "measurement": {
+                "alice": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "ap",
+                  "theta": 1.5707963267948966
+                },
+                "bob": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "b",
+                  "theta": 0.7853981633974483
+                }
+              },
+              "min_eigenvalue": 0.25,
+              "purity": 0.25,
+              "setting_pair": "10",
+              "trace_error": 0.0,
+              "trace_imag": 0.0,
+              "trace_real": 1.0
+            },
+            "11": {
+              "dissipators": {
+                "active_rates": {},
+                "locked_channels": []
+              },
+              "eigenvalues": [
+                0.25,
+                0.25,
+                0.25,
+                0.25
+              ],
+              "gap_center_z": 0.0,
+              "gap_spread_z": 0.0,
+              "hamiltonian": {
+                "H0_fro_norm": 0.0,
+                "H_bias_fro_norm": 0.0,
+                "H_couple_effective_fro_norm": 0.0,
+                "H_couple_fro_norm": 0.0,
+                "coupling_envelope_final": 1.0,
+                "setting_labels": {
+                  "alice": "ap",
+                  "bob": "bp"
+                }
+              },
+              "hermiticity_error": 0.0,
+              "max_eigenvalue": 0.25,
+              "measurement": {
+                "alice": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "ap",
+                  "theta": 1.5707963267948966
+                },
+                "bob": {
+                  "eta": 1.0,
+                  "phi": 0.0,
+                  "setting": "bp",
+                  "theta": -0.7853981633974483
+                }
+              },
+              "min_eigenvalue": 0.25,
+              "purity": 0.25,
+              "setting_pair": "11",
+              "trace_error": 0.0,
+              "trace_imag": 0.0,
+              "trace_real": 1.0
+            }
+          },
+          "provider_label": "BELL_FIRSTPRINCIPLES_V1",
+          "run_id": "synthetic_mechanism_gate",
+          "window": "toy_smoketest_only"
+        },
+        "__telemetry__": {
+          "active_dissipator_rates": {
+            "00": {},
+            "01": {},
+            "10": {},
+            "11": {}
+          },
+          "computed_locked_param_hash": "f8b07343576df452e175d8e2ff646c8ef6e984140af8e60df492fa6133c4c278",
+          "declared_locked_param_hash": null,
+          "final_hermiticity_error": 0.0,
+          "final_min_eigenvalue": 0.25,
+          "final_trace_error": 0.0,
+          "hash_verified": true,
+          "locked_param_hash": "f8b07343576df452e175d8e2ff646c8ef6e984140af8e60df492fa6133c4c278",
+          "no_observed_probability_injection": true,
+          "no_target_run_fit": true,
+          "positivity_repair_count": 0,
+          "positivity_repair_needed": false,
+          "provider_label": "BELL_FIRSTPRINCIPLES_V1",
+          "run_id": "synthetic_mechanism_gate",
+          "solver_step_count": 4,
+          "window": "toy_smoketest_only"
+        }
+      },
+      "summary": {
+        "J_model_count": -50000.0,
+        "J_model_prob": -0.5,
+        "S_model": 0.0,
+        "final_hermiticity_error": 0.0,
+        "final_min_eigenvalue": 0.25,
+        "final_trace_error": 0.0,
+        "hash_verified": true,
+        "locked_param_hash": "f8b07343576df452e175d8e2ff646c8ef6e984140af8e60df492fa6133c4c278",
+        "no_observed_probability_injection": true,
+        "positivity_repair_needed": false
+      },
+      "thresholds": {
+        "J_model_prob_gt": 0.0,
+        "abs_S_model_gt": 2.0,
+        "hermiticity_tol": 1e-08,
+        "min_eigenvalue_tol": -1e-08,
+        "trace_tol": 1e-08
+      },
+      "uses_observed_probability_injection": false,
+      "uses_parameter_search": false,
+      "uses_target_run_fit": false
+    },
+    {
+      "case_id": "toy_current_engine_default_scaffold",
+      "counts_per_setting": {
+        "00": 100000,
+        "01": 100000,
+        "10": 100000,
+        "11": 100000
+      },
+      "is_performance_claim": false,
+      "is_real_data_eval": false,
+      "kind": "toy/smoketest-only",
+      "pass_flags": {
+        "bell_direction_viable": true,
+        "case_pass": true,
+        "mathematical_integrity": true,
+        "no_fit_audit": true
+      },
+      "rationale": "Current engine default scaffold as-is, evaluated once with fixed synthetic metadata and no parameter search.",
+      "result": {
+        "E_model": {
+          "00": -0.640953166060725,
+          "01": -0.640953167272912,
+          "10": -0.5671486597524451,
+          "11": 0.5676420597636145
+        },
+        "J_model_count": -91978.29714098378,
+        "J_model_prob": -0.9197829714098376,
+        "P_00": {
+          "00": 0.21328351062910286,
+          "01": 0.2150717494064635,
+          "10": 0.2297595705526296,
+          "11": 0.4352679762287991
+        },
+        "P_0p": {
+          "00": 0.36121476560072724,
+          "01": 0.3701383927022828,
+          "10": 0.3402404294473703,
+          "11": 0.13473202377120075
+        },
+        "P_p0": {
+          "00": 0.36431602197217394,
+          "01": 0.3549531787220269,
+          "10": 0.35730246057168047,
+          "11": 0.14422493496156383
+        },
+        "P_pp": {
+          "00": 0.06118570179799598,
+          "01": 0.05983667916922682,
+          "10": 0.07269753942831968,
+          "11": 0.28577506503843636
+        },
+        "P_proj_mm": {
+          "00": 0.09679531827034593,
+          "01": 0.09861930715690959,
+          "10": 0.11813262059927815,
+          "11": 0.3974296493539051
+        },
+        "P_proj_mp": {
+          "00": 0.4084352354852704,
+          "01": 0.4190669045974466,
+          "10": 0.3818673794007216,
+          "11": 0.10257035064609456
+        },
+        "P_proj_pm": {
+          "00": 0.4120413475450921,
+          "01": 0.4014096790390094,
+          "10": 0.40170695047550087,
+          "11": 0.1136086194720981
+        },
+        "P_proj_pp": {
+          "00": 0.08272809869929147,
+          "01": 0.08090410920663442,
+          "10": 0.0982930495244993,
+          "11": 0.38639138052790206
+        },
+        "S_model": -2.4166970528496963,
+        "__provider_label__": "BELL_FIRSTPRINCIPLES_V1",
+        "__state_audit__": {
+          "per_setting": {
+            "00": {
+              "dissipators": {
+                "active_rates": {
+                  "amplitude_a": 0.018,
+                  "amplitude_b": 0.018,
+                  "common_memory": 0.008,
+                  "dephasing_a": 0.035,
+                  "dephasing_b": 0.035
+                },
+                "locked_channels": [
+                  "dephasing_a",
+                  "dephasing_b",
+                  "amplitude_a",
+                  "amplitude_b",
+                  "common_memory"
+                ]
+              },
+              "eigenvalues": [
+                0.014486288691701097,
+                0.03229138116377285,
+                0.07530000050946432,
+                0.8779223296350618
+              ],
+              "gap_center_z": 0.0,
+              "gap_spread_z": 0.0,
+              "hamiltonian": {
+                "H0_fro_norm": 0.367967389859482,
+                "H_bias_fro_norm": 0.03841874542459709,
+                "H_couple_effective_fro_norm": 2.2759613353482084,
+                "H_couple_fro_norm": 2.2759613353482084,
+                "coupling_envelope_final": 1.0,
+                "setting_labels": {
+                  "alice": "a",
+                  "bob": "b"
+                }
+              },
+              "hermiticity_error": 0.0,
+              "max_eigenvalue": 0.8779223296350618,
+              "measurement": {
+                "alice": {
+                  "eta": 0.86,
+                  "phi": 0.0,
+                  "setting": "a",
+                  "theta": 0.0
+                },
+                "bob": {
+                  "eta": 0.86,
+                  "phi": 0.0,
+                  "setting": "b",
+                  "theta": 0.7853981633974483
+                }
+              },
+              "min_eigenvalue": 0.014486288691701097,
+              "purity": 0.7776702928061028,
+              "setting_pair": "00",
+              "trace_error": 0.0,
+              "trace_imag": 0.0,
+              "trace_real": 1.0
+            },
+            "01": {
+              "dissipators": {
+                "active_rates": {
+                  "amplitude_a": 0.018,
+                  "amplitude_b": 0.018,
+                  "common_memory": 0.008,
+                  "dephasing_a": 0.035,
+                  "dephasing_b": 0.035
+                },
+                "locked_channels": [
+                  "dephasing_a",
+                  "dephasing_b",
+                  "amplitude_a",
+                  "amplitude_b",
+                  "common_memory"
+                ]
+              },
+              "eigenvalues": [
+                0.014486317892401672,
+                0.03229135110592706,
+                0.07529134733900177,
+                0.8779309836626685
+              ],
+              "gap_center_z": 0.0,
+              "gap_spread_z": 0.0,
+              "hamiltonian": {
+                "H0_fro_norm": 0.367967389859482,
+                "H_bias_fro_norm": 0.03841874542459709,
+                "H_couple_effective_fro_norm": 2.2759613353482084,
+                "H_couple_fro_norm": 2.2759613353482084,
+                "coupling_envelope_final": 1.0,
+                "setting_labels": {
+                  "alice": "a",
+                  "bob": "bp"
+                }
+              },
+              "hermiticity_error": 0.0,
+              "max_eigenvalue": 0.8779309836626685,
+              "measurement": {
+                "alice": {
+                  "eta": 0.86,
+                  "phi": 0.0,
+                  "setting": "a",
+                  "theta": 0.0
+                },
+                "bob": {
+                  "eta": 0.86,
+                  "phi": 0.0,
+                  "setting": "bp",
+                  "theta": -0.7853981633974483
+                }
+              },
+              "min_eigenvalue": 0.014486317892401672,
+              "purity": 0.7776841838213506,
+              "setting_pair": "01",
+              "trace_error": 2.220446049250313e-16,
+              "trace_imag": 0.0,
+              "trace_real": 1.0000000000000002
+            },
+            "10": {
+              "dissipators": {
+                "active_rates": {
+                  "amplitude_a": 0.018,
+                  "amplitude_b": 0.018,
+                  "common_memory": 0.008,
+                  "dephasing_a": 0.035,
+                  "dephasing_b": 0.035
+                },
+                "locked_channels": [
+                  "dephasing_a",
+                  "dephasing_b",
+                  "amplitude_a",
+                  "amplitude_b",
+                  "common_memory"
+                ]
+              },
+              "eigenvalues": [
+                0.01448632480241936,
+                0.032291343993079175,
+                0.07525243252307415,
+                0.8779698986814277
+              ],
+              "gap_center_z": 0.0,
+              "gap_spread_z": 0.0,
+              "hamiltonian": {
+                "H0_fro_norm": 0.367967389859482,
+                "H_bias_fro_norm": 0.03841874542459709,
+                "H_couple_effective_fro_norm": 2.2759613353482084,
+                "H_couple_fro_norm": 2.2759613353482084,
+                "coupling_envelope_final": 1.0,
+                "setting_labels": {
+                  "alice": "ap",
+                  "bob": "b"
+                }
+              },
+              "hermiticity_error": 0.0,
+              "max_eigenvalue": 0.8779698986814277,
+              "measurement": {
+                "alice": {
+                  "eta": 0.86,
+                  "phi": 0.0,
+                  "setting": "ap",
+                  "theta": 1.5707963267948966
+                },
+                "bob": {
+                  "eta": 0.86,
+                  "phi": 0.0,
+                  "setting": "b",
+                  "theta": 0.7853981633974483
+                }
+              },
+              "min_eigenvalue": 0.01448632480241936,
+              "purity": 0.7777466560944766,
+              "setting_pair": "10",
+              "trace_error": 0.0,
+              "trace_imag": 0.0,
+              "trace_real": 1.0
+            },
+            "11": {
+              "dissipators": {
+                "active_rates": {
+                  "amplitude_a": 0.018,
+                  "amplitude_b": 0.018,
+                  "common_memory": 0.008,
+                  "dephasing_a": 0.035,
+                  "dephasing_b": 0.035
+                },
+                "locked_channels": [
+                  "dephasing_a",
+                  "dephasing_b",
+                  "amplitude_a",
+                  "amplitude_b",
+                  "common_memory"
+                ]
+              },
+              "eigenvalues": [
+                0.01448635087551444,
+                0.03229131715467669,
+                0.07529567435705131,
+                0.8779266576127566
+              ],
+              "gap_center_z": 0.0,
+              "gap_spread_z": 0.0,
+              "hamiltonian": {
+                "H0_fro_norm": 0.367967389859482,
+                "H_bias_fro_norm": 0.03841874542459709,
+                "H_couple_effective_fro_norm": 2.2759613353482084,
+                "H_couple_fro_norm": 2.2759613353482084,
+                "coupling_envelope_final": 1.0,
+                "setting_labels": {
+                  "alice": "ap",
+                  "bob": "bp"
+                }
+              },
+              "hermiticity_error": 0.0,
+              "max_eigenvalue": 0.8779266576127566,
+              "measurement": {
+                "alice": {
+                  "eta": 0.86,
+                  "phi": 0.0,
+                  "setting": "ap",
+                  "theta": 1.5707963267948966
+                },
+                "bob": {
+                  "eta": 0.86,
+                  "phi": 0.0,
+                  "setting": "bp",
+                  "theta": -0.7853981633974483
+                }
+              },
+              "min_eigenvalue": 0.01448635087551444,
+              "purity": 0.7776772382492634,
+              "setting_pair": "11",
+              "trace_error": 0.0,
+              "trace_imag": 0.0,
+              "trace_real": 1.0
+            }
+          },
+          "provider_label": "BELL_FIRSTPRINCIPLES_V1",
+          "run_id": "synthetic_mechanism_gate",
+          "window": "toy_smoketest_only"
+        },
+        "__telemetry__": {
+          "active_dissipator_rates": {
+            "00": {
+              "amplitude_a": 0.018,
+              "amplitude_b": 0.018,
+              "common_memory": 0.008,
+              "dephasing_a": 0.035,
+              "dephasing_b": 0.035
+            },
+            "01": {
+              "amplitude_a": 0.018,
+              "amplitude_b": 0.018,
+              "common_memory": 0.008,
+              "dephasing_a": 0.035,
+              "dephasing_b": 0.035
+            },
+            "10": {
+              "amplitude_a": 0.018,
+              "amplitude_b": 0.018,
+              "common_memory": 0.008,
+              "dephasing_a": 0.035,
+              "dephasing_b": 0.035
+            },
+            "11": {
+              "amplitude_a": 0.018,
+              "amplitude_b": 0.018,
+              "common_memory": 0.008,
+              "dephasing_a": 0.035,
+              "dephasing_b": 0.035
+            }
+          },
+          "computed_locked_param_hash": "cd671e5e9eb35feff0b9472f84f3c2908d317f875b954919e2f18a0e2bc98b37",
+          "declared_locked_param_hash": null,
+          "final_hermiticity_error": 0.0,
+          "final_min_eigenvalue": 0.014486288691701097,
+          "final_trace_error": 2.220446049250313e-16,
+          "hash_verified": true,
+          "locked_param_hash": "cd671e5e9eb35feff0b9472f84f3c2908d317f875b954919e2f18a0e2bc98b37",
+          "no_observed_probability_injection": true,
+          "no_target_run_fit": true,
+          "positivity_repair_count": 128,
+          "positivity_repair_needed": true,
+          "provider_label": "BELL_FIRSTPRINCIPLES_V1",
+          "run_id": "synthetic_mechanism_gate",
+          "solver_step_count": 1024,
+          "window": "toy_smoketest_only"
+        }
+      },
+      "summary": {
+        "J_model_count": -91978.29714098378,
+        "J_model_prob": -0.9197829714098376,
+        "S_model": -2.4166970528496963,
+        "final_hermiticity_error": 0.0,
+        "final_min_eigenvalue": 0.014486288691701097,
+        "final_trace_error": 2.220446049250313e-16,
+        "hash_verified": true,
+        "locked_param_hash": "cd671e5e9eb35feff0b9472f84f3c2908d317f875b954919e2f18a0e2bc98b37",
+        "no_observed_probability_injection": true,
+        "positivity_repair_needed": true
+      },
+      "thresholds": {
+        "J_model_prob_gt": 0.0,
+        "abs_S_model_gt": 2.0,
+        "hermiticity_tol": 1e-08,
+        "min_eigenvalue_tol": -1e-08,
+        "trace_tol": 1e-08
+      },
+      "uses_observed_probability_injection": false,
+      "uses_parameter_search": false,
+      "uses_target_run_fit": false
+    }
+  ],
+  "default_run_ctx": {
+    "gap_metadata": {
+      "gap_center": 0.0,
+      "gap_spread": 0.0
+    },
+    "run_id": "synthetic_mechanism_gate",
+    "settings_counts": {
+      "00": 100000,
+      "01": 100000,
+      "10": 100000,
+      "11": 100000
+    },
+    "window": "toy_smoketest_only"
+  },
+  "gate_summary": {
+    "bell_viable_case_ids": [
+      "toy_closed_ideal_singlet_chsh",
+      "toy_current_engine_default_scaffold"
+    ],
+    "gate_A_mathematical_integrity_pass_for_all_cases": true,
+    "gate_B_synthetic_bell_direction_viable": true,
+    "gate_C_no_fit_audit_pass_for_all_cases": true,
+    "integrity_fail_case_ids": [],
+    "no_fit_fail_case_ids": [],
+    "null_case_fail_ids": [],
+    "overall_synthetic_gate_pass": true,
+    "passed_case_ids": [
+      "toy_closed_ideal_singlet_chsh",
+      "toy_current_engine_default_scaffold"
+    ],
+    "policy_note": "Pass requires Gate A integrity, Gate B Bell-direction viability in at least one fixed toy case, Gate C no-fit audit consistency, and a non-viable null contrast. No sweep/search/tuning is performed.",
+    "toy_null_contrast_stays_subcritical": true
+  },
+  "is_performance_claim": false,
+  "is_real_data_eval": false,
+  "provider_under_test": "BELL_FIRSTPRINCIPLES_V1",
+  "purpose": "Synthetic mechanism gate only. Not a real-data eval, not a performance pass, not a locked-parameter claim.",
+  "test_label": "BELL_FORWARD_MECHANISM_TEST_V2",
+  "thresholds": {
+    "J_model_prob_gt": 0.0,
+    "abs_S_model_gt": 2.0,
+    "hermiticity_tol": 1e-08,
+    "min_eigenvalue_tol": -1e-08,
+    "trace_tol": 1e-08
+  },
+  "toy_case_count": 3,
+  "toy_case_manifest": [
+    {
+      "case_id": "toy_closed_ideal_singlet_chsh",
+      "kind": "toy/smoketest-only",
+      "rationale": "Closed-form singlet smoke test with fixed ideal measurements. Declared by construction; no search/tuning."
+    },
+    {
+      "case_id": "toy_closed_maximally_mixed_null",
+      "kind": "toy/smoketest-only",
+      "rationale": "Null-style contrast case. Same closed setting geometry, but maximally mixed source state should suppress CHSH signal."
+    },
+    {
+      "case_id": "toy_current_engine_default_scaffold",
+      "kind": "toy/smoketest-only",
+      "rationale": "Current engine default scaffold as-is, evaluated once with fixed synthetic metadata and no parameter search."
+    }
+  ],
+  "uses_observed_probability_injection": false,
+  "uses_parameter_search": false,
+  "uses_target_run_fit": false
+}

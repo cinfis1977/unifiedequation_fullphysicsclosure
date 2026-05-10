@@ -1,0 +1,104 @@
+{
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "operator_count": 2,
+    "ports": {
+      "input_modes_shape": [
+        10,
+        2
+      ],
+      "force_output_modes_shape": [
+        2,
+        10
+      ],
+      "input_norm": 0.565123670680154,
+      "force_output_norm": 0.00038114970870833557
+    },
+    "separation": {
+      "response": {
+        "lag0_norm": 3.777103853083857e-07,
+        "lag_last_norm": 6.3675281509655975e-06,
+        "lag0_hermitian_min_eig": 1.0606551502986975e-07,
+        "block_toeplitz_min_eig": -1.1932583389696083e-05
+      },
+      "force_noise": {
+        "lag0_norm": 2.9105038293292335e-08,
+        "lag_last_norm": 2.8510826725766622e-08,
+        "lag0_hermitian_min_eig": 8.440715462014268e-09,
+        "block_toeplitz_min_eig": 6.092662542869399e-12
+      },
+      "norms": {
+        "response_history_norm": 1.1686257918956034e-05,
+        "force_noise_history_norm": 8.654688211629144e-08,
+        "response_over_noise": 135.02806378690136
+      },
+      "block_shapes": {
+        "response_toeplitz": [
+          18,
+          18
+        ],
+        "force_noise_toeplitz": [
+          18,
+          18
+        ]
+      }
+    },
+    "lag0": {
+      "response_nonhermiticity": 4.233446437309374e-14,
+      "force_noise_nonhermiticity": 3.198979784093631e-15
+    }
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "operator_count": 4,
+    "ports": {
+      "input_modes_shape": [
+        10,
+        4
+      ],
+      "force_output_modes_shape": [
+        4,
+        10
+      ],
+      "input_norm": 0.6292425993118113,
+      "force_output_norm": 0.0004278422589723251
+    },
+    "separation": {
+      "response": {
+        "lag0_norm": 4.0951776893637145e-07,
+        "lag_last_norm": 6.903447090774836e-06,
+        "lag0_hermitian_min_eig": 1.3902007571928927e-10,
+        "block_toeplitz_min_eig": -1.2157595871053121e-05
+      },
+      "force_noise": {
+        "lag0_norm": 3.171995055377829e-08,
+        "lag_last_norm": 3.1068982233246364e-08,
+        "lag0_hermitian_min_eig": 1.0477195657409153e-11,
+        "block_toeplitz_min_eig": 7.155139528470925e-15
+      },
+      "norms": {
+        "response_history_norm": 1.2669973369115818e-05,
+        "force_noise_history_norm": 9.43182436265898e-08,
+        "response_over_noise": 134.33215973864841
+      },
+      "block_shapes": {
+        "response_toeplitz": [
+          36,
+          36
+        ],
+        "force_noise_toeplitz": [
+          36,
+          36
+        ]
+      }
+    },
+    "lag0": {
+      "response_nonhermiticity": 8.175378057054458e-14,
+      "force_noise_nonhermiticity": 9.330041753233393e-15
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "source_audit": {
+    "active_module_count": 11,
+    "forbidden_symbol_count": 20,
+    "finding_count": 0,
+    "findings": []
+  },
+  "intrinsic_admissibility_grid": {
+    "point_count": 55125,
+    "all_points_admissible": true,
+    "all_points_energy_contracting": true,
+    "phi_marker_min": 0.0,
+    "phi_marker_max": 0.004371269822051023,
+    "chi_marker_min": 0.0,
+    "chi_marker_max": 0.004371269822051023,
+    "phi_energy_derivative_max": -0.0,
+    "chi_energy_derivative_max": -0.0,
+    "lock_mobility_rule": "mu_w * (1 + q^2 + p^2 + (xi_ord - 1)^2)",
+    "lock_rhs_rule": "theta_prime = mobility * sin(2*theta)"
+  },
+  "appearance_passivity_path": {
+    "point_count": 33,
+    "all_points_passive": true,
+    "k_dot_max_eig_max": 0.0,
+    "gamma_min_eig_min": 0.004614344663878473,
+    "metric_damping_min_eig_min": -0.0,
+    "metric_damping_max_eig_max": 0.01,
+    "analytic_balance_residual_max": 0.0,
+    "phi_contraction_marker_min": 0.0013041244446960203,
+    "phi_contraction_marker_max": 0.0013131045993227738,
+    "chi_contraction_marker_min": 0.000384310510918473,
+    "chi_contraction_marker_max": 0.0003887278975341831,
+    "condition": "K_QQ_dot <= 0 and Gamma_Q >= 0, equivalently sin(2*phi_lock)*dphi/dL >= 0 and sin(2*chi_eb)*dchi/dL >= 0 for the active diagonal feature metric."
+  },
+  "disappearance_passivity_path": {
+    "point_count": 33,
+    "all_points_passive": true,
+    "k_dot_max_eig_max": 0.0,
+    "gamma_min_eig_min": 0.004614344663878473,
+    "metric_damping_min_eig_min": -0.0,
+    "metric_damping_max_eig_max": 0.01,
+    "analytic_balance_residual_max": 0.0,
+    "phi_contraction_marker_min": 0.0013041244446960203,
+    "phi_contraction_marker_max": 0.0013131045993227738,
+    "chi_contraction_marker_min": 0.000384310510918473,
+    "chi_contraction_marker_max": 0.0003887278975341831,
+    "condition": "K_QQ_dot <= 0 and Gamma_Q >= 0, equivalently sin(2*phi_lock)*dphi/dL >= 0 and sin(2*chi_eb)*dchi/dL >= 0 for the active diagonal feature metric."
+  },
+  "appearance_runtime": {
+    "point_count": 9,
+    "L_start": 0.0,
+    "L_end": 2.0,
+    "max_reduced_trace_error": 1.3322676295501878e-15,
+    "max_joint_trace_error": 1.1102230246251565e-15,
+    "max_hermiticity_error": 0.0,
+    "min_reduced_density_eig": 0.0,
+    "min_joint_density_eig": -6.150159473858636e-16,
+    "target_probability_initial": 0.0,
+    "target_probability_final": 0.004907275040637661,
+    "target_probability_min": 0.0,
+    "target_probability_max": 0.004907275040637661,
+    "final_reduced_diag": [
+      0.004907275040637661,
+      0.9919290383423487,
+      0.0031636866170123273
+    ]
+  },
+  "disappearance_runtime": {
+    "point_count": 9,
+    "L_start": 0.0,
+    "L_end": 2.0,
+    "max_reduced_trace_error": 6.217248937900877e-15,
+    "max_joint_trace_error": 6.217248937900877e-15,
+    "max_hermiticity_error": 0.0,
+    "min_reduced_density_eig": 0.0,
+    "min_joint_density_eig": -1.430393652953295e-15,
+    "target_probability_initial": 0.9999999999999999,
+    "target_probability_final": 0.9919248212964812,
+    "target_probability_min": 0.9919248212964812,
+    "target_probability_max": 0.9999999999999999,
+    "final_reduced_diag": [
+      0.004907377725250013,
+      0.9919248212964812,
+      0.0031678009782635467
+    ]
+  }
+}

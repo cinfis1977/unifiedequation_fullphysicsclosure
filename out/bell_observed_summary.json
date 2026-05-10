@@ -1,0 +1,23 @@
+{
+  "run": "03_43",
+  "window": "slots4-8",
+  "J_observed": 0.0001,
+  "observed_terms": {
+    "N_pp_ab": 0.0100,
+    "N_p0_abp": 0.0030,
+    "N_0p_apb": 0.0025,
+    "N_pp_apbp": 0.0044
+  },
+  "provider": "template_only",
+  "engine": "manual_template",
+  "is_real_data_eval": true,
+  "observed_source_label": "manual_template",
+  "observed_source_path": "out/bell_observed_summary.json",
+  "observed_builder_mode": "manual_template",
+  "policy_flags": {
+    "no_target_run_fit": true,
+    "no_observed_probability_injection": true,
+    "dynamic_time_model": true,
+    "state_dimension": 9
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "operator_count": 2,
+    "input_port_correlation": {
+      "lag_count": 9,
+      "lag0_min_eig": 0.01706251477660079,
+      "lag0_norm": 0.06505194324850615,
+      "lag8_norm": 0.06434586671467035,
+      "block_toeplitz_min_eig": 1.4289661849189725e-06
+    },
+    "output_port_correlation": {
+      "lag_count": 9,
+      "lag0_min_eig": 8.440715462014268e-09,
+      "lag0_norm": 2.9105038293292335e-08,
+      "lag8_norm": 2.8510826725766622e-08,
+      "block_toeplitz_min_eig": 6.092662542869399e-12
+    },
+    "scale_comparison": {
+      "input_port_norm": 0.565123670680154,
+      "output_port_dag_norm": 0.00038114970870833557,
+      "lag0_input_over_output_norm": 2235074.9926172844
+    }
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "operator_count": 4,
+    "input_port_correlation": {
+      "lag_count": 9,
+      "lag0_min_eig": 2.4875364879350148e-05,
+      "lag0_norm": 0.0698272235046004,
+      "lag8_norm": 0.06906561510375657,
+      "block_toeplitz_min_eig": 1.9720219089495125e-09
+    },
+    "output_port_correlation": {
+      "lag_count": 9,
+      "lag0_min_eig": 1.0477195657409153e-11,
+      "lag0_norm": 3.171995055377829e-08,
+      "lag8_norm": 3.1068982233246364e-08,
+      "block_toeplitz_min_eig": 7.155139528470925e-15
+    },
+    "scale_comparison": {
+      "input_port_norm": 0.6292425993118113,
+      "output_port_dag_norm": 0.0004278422589723251,
+      "lag0_input_over_output_norm": 2201366.0893390956
+    }
+  }
+}

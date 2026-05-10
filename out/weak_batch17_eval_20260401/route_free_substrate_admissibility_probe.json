@@ -1,0 +1,45 @@
+{
+  "coefficients": {
+    "omega_lock": 0.02,
+    "delta_k_eb": 0.01,
+    "c_q": 0.2,
+    "c_p": 0.05,
+    "c_phi": 0.2,
+    "c_chi": 0.1
+  },
+  "legacy_rhs_equations": {
+    "dphi_dL": "omega_lock + c_q*q + c_p*p",
+    "dchi_dL": "delta_k_eb + c_phi*sin(phi_lock) + c_chi*q"
+  },
+  "unrestricted_local_domain": {
+    "point_count": 23409,
+    "all_points_admissible": false,
+    "admissible_fraction": 0.29257977700884275,
+    "phi_marker_min": -0.06997015221290537,
+    "phi_marker_max": 0.06997015221290537,
+    "chi_marker_min": -0.17339725058008626,
+    "chi_marker_max": 0.17339725058008626,
+    "first_counterexample": {
+      "q": -0.2,
+      "p": -0.2,
+      "phi_lock": -0.8,
+      "chi_eb": 0.09999999999999998,
+      "dphi_dL": -0.03000000000000001,
+      "dchi_dL": -0.15347121817990456,
+      "phi_marker": 0.029987208091245162,
+      "chi_marker": -0.030490024212104463
+    },
+    "condition": "sin(2*phi_lock)*(omega_lock + c_q*q + c_p*p) >= 0 and sin(2*chi_eb)*(delta_k_eb + c_phi*sin(phi_lock) + c_chi*q) >= 0"
+  },
+  "positive_lock_domain": {
+    "point_count": 2025,
+    "all_points_admissible": true,
+    "admissible_fraction": 1.0,
+    "phi_marker_min": 0.0,
+    "phi_marker_max": 0.06997015221290537,
+    "chi_marker_min": 0.0,
+    "chi_marker_max": 0.17339725058008626,
+    "first_counterexample": null,
+    "condition": "sin(2*phi_lock)*(omega_lock + c_q*q + c_p*p) >= 0 and sin(2*chi_eb)*(delta_k_eb + c_phi*sin(phi_lock) + c_chi*q) >= 0"
+  }
+}

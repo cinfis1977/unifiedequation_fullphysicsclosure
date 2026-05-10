@@ -1,0 +1,21 @@
+{
+  "run_id": "SMOKE_EXAMPLE",
+  "window": "slots4-8",
+  "settings_counts": {
+    "00": 1000,
+    "01": 1000,
+    "10": 1000,
+    "11": 1000
+  },
+  "timing": {
+    "source_t0_s": 0.0,
+    "gate_half_width_s": 2.0e-10,
+    "jitter_sigma_s": 0.0,
+    "per_setting": {
+      "00": {"t_arrive_a_s": 5.0e-9, "t_arrive_b_s": 5.0e-9},
+      "01": {"t_arrive_a_s": 5.0e-9, "t_arrive_b_s": 5.5e-9},
+      "10": {"t_arrive_a_s": 5.6e-9, "t_arrive_b_s": 5.0e-9},
+      "11": {"t_arrive_a_s": 5.0e-9, "t_arrive_b_s": 5.0e-9}
+    }
+  }
+}

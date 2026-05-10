@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "description": "Example observable-native weak profile. This is an explicit closure-observable input, not a historical weak knob translation."
+  },
+  "default": {
+    "delta_mean": -0.002,
+    "delta_var": 0.0005,
+    "lambda_mean": 0.001,
+    "lambda_var": 0.0002,
+    "omega_even": 0.0015,
+    "omega_odd": 0.0012,
+    "phi_gate": 0.0008,
+    "drive_frequency": 0.0038785,
+    "drive_phase": 1.57079632679,
+    "drive_width_km": 120.0,
+    "drive_center_km": -1.0,
+    "xi_target": 1.0,
+    "q0": 0.0,
+    "p0": 0.0,
+    "phi0": 0.15,
+    "chi0": 0.02,
+    "xi0": 0.99
+  },
+  "types": {
+    "appearance": {
+      "delta_mean": -0.0015,
+      "omega_even": 0.0018,
+      "omega_odd": 0.0015,
+      "phi_gate": 0.001
+    },
+    "disappearance": {
+      "delta_mean": -0.0025,
+      "lambda_mean": 0.0015,
+      "delta_var": 0.0007,
+      "lambda_var": 0.0003
+    }
+  },
+  "channels": {
+    "MINOS_dis_FHC": {
+      "delta_mean": -0.001,
+      "delta_var": 0.0002,
+      "lambda_mean": 0.0007,
+      "lambda_var": 0.0001,
+      "omega_even": 0.001,
+      "omega_odd": 0.0008,
+      "phi_gate": 0.0004,
+      "drive_width_km": 90.0,
+      "phi0": 0.05,
+      "chi0": 0.01
+    },
+    "NOvA_app_FHC": {
+      "delta_mean": -0.0017,
+      "omega_even": 0.0019,
+      "omega_odd": 0.0016,
+      "phi_gate": 0.0011,
+      "drive_width_km": 140.0
+    }
+  }
+}

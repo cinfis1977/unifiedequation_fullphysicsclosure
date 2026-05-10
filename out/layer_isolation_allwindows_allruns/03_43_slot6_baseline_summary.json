@@ -1,0 +1,485 @@
+{
+  "mode": "P",
+  "J_model": -0.04209356719421578,
+  "S_model": 0.0,
+  "E_ab": -0.6739457580429056,
+  "E_ab_prime": -0.6739457580429056,
+  "E_a_prime_b": -0.46851755897737246,
+  "E_a_prime_b_prime": 0.46851755897737246,
+  "layout": {
+    "ab": [
+      "a",
+      "b"
+    ],
+    "ab_prime": [
+      "a",
+      "b_prime"
+    ],
+    "a_prime_b": [
+      "a_prime",
+      "b"
+    ],
+    "a_prime_b_prime": [
+      "a_prime",
+      "b_prime"
+    ]
+  },
+  "source_observables": {
+    "O_s": 0.24591161082830448,
+    "C_s": 0.8709964684749281,
+    "M_s": 0.07816128111984419,
+    "phi_s": -0.5995235773727555,
+    "tau_s": 0.24591161082830448,
+    "overlap_integral": 2389.0,
+    "center_coords": [
+      0.0,
+      0.0
+    ],
+    "center_index": [
+      0,
+      0
+    ],
+    "local_weight_mass": 2389.0,
+    "metadata": {
+      "provenance": "realdata_effective_hdf5_v1_1",
+      "note": "Deterministic effective observables from processed-compressed NIST HDF5; phase arrays are used when present and a CH/slot-moment surrogate is used when phase arrays are absent.",
+      "window": "slot6",
+      "detect_rates": {
+        "alice": 8.825539777033609e-05,
+        "bob": 9.321293677552476e-05,
+        "both": 2.2304257407524907e-05
+      },
+      "phase_mode": "hdf5_phase_arrays",
+      "same_slot_fraction": 1.0,
+      "mean_abs_slot_diff": 0.0,
+      "phase_stats": {
+        "alice": {
+          "mean": 1.5474945364033037,
+          "resultant": 0.9160610934221433,
+          "std_linear": 0.4316577156355997
+        },
+        "bob": {
+          "mean": 2.14745330820444,
+          "resultant": 0.9501524517083356,
+          "std_linear": 0.35168193896749095
+        },
+        "diff": {
+          "mean": -0.5995235773727555,
+          "resultant": 0.8709964684749281,
+          "std_linear": 0.5555511131348716
+        },
+        "metadata": {
+          "mode": "hdf5_phase_arrays",
+          "n_phase_pairs": 4339158
+        }
+      },
+      "mapping": {
+        "O_s": "sqrt(cond_A * cond_B) * same_slot_fraction",
+        "C_s": "phase difference resultant length when HDF5 phase arrays exist; otherwise CH-margin/slot-moment surrogate coherence",
+        "M_s": "0.5 * ((1 - C_s) + detect_asymmetry)",
+        "phi_s": "phase difference circular mean when HDF5 phase arrays exist; otherwise surrogate slot-center offset difference",
+        "tau_s": "sqrt(cond_A * cond_B)"
+      }
+    }
+  },
+  "path_A": {
+    "side": "A",
+    "tau": 1.2527240029620226,
+    "sigma": 0.15325421551727267,
+    "omega": 0.5454317038280323,
+    "b": 0.5,
+    "a": 0.1454874392486485,
+    "c": 0.9571108051955861,
+    "ell": 0.290974878497297,
+    "kappa": 0.2189322016043184,
+    "length": 1.0,
+    "num_points": 3,
+    "end_coords": [
+      1.0,
+      0.0
+    ],
+    "end_index": [
+      2,
+      0
+    ],
+    "trace": {
+      "side": "A",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "indices": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "step_size": 0.5,
+      "total_length": 1.0,
+      "terminated_reason": "effective_empirical_endpoint"
+    }
+  },
+  "path_B": {
+    "side": "B",
+    "tau": 1.2392828525641026,
+    "sigma": 0.12485990106465553,
+    "omega": 0.7528611183048041,
+    "b": 0.5,
+    "a": 0.1502981750745938,
+    "c": 0.974757637419854,
+    "ell": 0.3005963501491876,
+    "kappa": 0.21303069644237704,
+    "length": 1.25,
+    "num_points": 3,
+    "end_coords": [
+      -1.25,
+      0.0
+    ],
+    "end_index": [
+      0,
+      2
+    ],
+    "trace": {
+      "side": "B",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -0.625,
+          0.0
+        ],
+        [
+          -1.25,
+          0.0
+        ]
+      ],
+      "indices": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "step_size": 0.625,
+      "total_length": 1.25,
+      "terminated_reason": "effective_empirical_endpoint"
+    }
+  },
+  "universal_constants": {
+    "d_B": 0.2,
+    "r_c": 0.6,
+    "gamma_A": 0.15,
+    "r_phi": 0.8,
+    "gamma_C": 0.18,
+    "lambda_L": 0.25,
+    "eps_dir": 1e-12,
+    "eps_den": 1e-12
+  },
+  "bell_bridge_constants": {
+    "beta_C": 0.7,
+    "r_M": 0.8,
+    "r_kappa": 0.6,
+    "r_LSigma": 0.3,
+    "r_pb": 0.2,
+    "eps": 1e-12
+  },
+  "hamiltonian_constants": {
+    "g_lock": 0.35,
+    "g_shear": 0.22,
+    "g_omega_bias": 1.0,
+    "g_branch_bias": 0.9,
+    "g_pair_phase": 0.5,
+    "g_pair_exchange": 1.0,
+    "g_same_exchange": 0.6,
+    "g_cross_kappa": 0.5,
+    "eps": 1e-12
+  },
+  "evolution": {
+    "t_final": 1.0,
+    "num_steps": 128,
+    "method": "rk4",
+    "renormalize_trace_each_step": true,
+    "enforce_hermiticity_each_step": true,
+    "eps": 1e-12
+  },
+  "source_coefficients": {
+    "A_s": 0.14084371061494713,
+    "chi_s": -0.5995235773727554,
+    "epsilon_s": 0.07816128111984419,
+    "kappa_src": 0.8319793264620295,
+    "Delta_same": 0.023448384335953257
+  },
+  "source_diagnostics": {
+    "pair_budget": 0.14084371061494713,
+    "vacuum_budget": 0.8591562893850528,
+    "odd_budget": 0.13754115315714607,
+    "same_budget": 0.00330255745780106,
+    "coherence_fraction": 0.8319793264620295,
+    "trace": 1.0,
+    "min_eigenvalue": -1.6861132866670622e-37,
+    "hermiticity_error": 0.0,
+    "opposite_sector_weight": 0.1375411531571461,
+    "same_sector_weight": 0.003302557457801059,
+    "vacuum_weight": 0.8591562893850528,
+    "reserved_pair_break_scale": 0.2,
+    "metadata": {
+      "basis": [
+        "00",
+        "0+",
+        "0-",
+        "+0",
+        "++",
+        "+-",
+        "-0",
+        "-+",
+        "--"
+      ],
+      "coeffs": {
+        "A_s": 0.14084371061494713,
+        "chi_s": -0.5995235773727554,
+        "epsilon_s": 0.07816128111984419,
+        "kappa_src": 0.8319793264620295,
+        "Delta_same": 0.023448384335953257
+      },
+      "pair_break_note": "r_pb is intentionally reserved for bell_dissipator_builder_v2.py"
+    }
+  },
+  "hamiltonian_diagnostics": {
+    "fro_H_src": 0.1626450461582873,
+    "fro_H_prop": 3.3012278470551637,
+    "fro_H_lock": 0.443864871042465,
+    "fro_H_shear": 0.16173205296930768,
+    "fro_H_total": 3.4268433202222317,
+    "hermiticity_error": 0.0,
+    "spectral_radius": 2.2702397823266365,
+    "source_pair_weight": 0.14084371061494713,
+    "metadata": {
+      "basis": [
+        "00",
+        "0+",
+        "0-",
+        "+0",
+        "++",
+        "+-",
+        "-0",
+        "-+",
+        "--"
+      ],
+      "note": "No analyzer settings or detector inefficiency included here."
+    }
+  },
+  "dissipator_rates": {
+    "gamma_loss_A": 0.028256495107959356,
+    "gamma_loss_B": 0.02633108064821097,
+    "gamma_dephase_A": 0.0077200550647945,
+    "gamma_dephase_B": 0.004543625264426281,
+    "gamma_odd": 0.015490228649542253,
+    "gamma_pair_break": 0.0030980457299084507,
+    "c_lock_bar": 0.9329510672214636,
+    "Xi_sh": 0.019007893052253894
+  },
+  "per_setting": {
+    "ab": {
+      "setting_A": "a",
+      "setting_B": "b",
+      "q_ab": 0.9996387362234398,
+      "delta_t": 0.013441150397919932,
+      "raw_Eab": -0.6739457580429056,
+      "gated_Eab": -0.6739457580429056,
+      "gated_probability_sum": 1.0,
+      "reclassification": {
+        "split_a": 0.5197548609523595,
+        "split_b": 0.48006450715936044,
+        "split_00": 0.0001806318882801028,
+        "asymmetry_score": 0.03969752443179709,
+        "severity_score": 0.0003612637765602056,
+        "loss_bias_A": 0.18837663405306238,
+        "loss_bias_B": 0.17554053765473981
+      },
+      "raw_probabilities": {
+        "++": 0.009476597366636712,
+        "+-": 0.04983970061824371,
+        "+0": 0.014903416324647794,
+        "-+": 0.02498138433799626,
+        "--": 0.005097191551312734,
+        "-0": 0.007804451632648201,
+        "0+": 0.008956816380771134,
+        "0-": 0.013967268136524052,
+        "00": 0.8649731736512194
+      },
+      "gated_probabilities": {
+        "++": 0.009473173815283101,
+        "+-": 0.04982169533977573,
+        "+0": 0.014913703545275096,
+        "-+": 0.02497235946874661,
+        "--": 0.0050953501206430565,
+        "-0": 0.007809668157563617,
+        "0+": 0.008963286507890857,
+        "0-": 0.013977583560072256,
+        "00": 0.8649731794847497
+      }
+    },
+    "ab_prime": {
+      "setting_A": "a",
+      "setting_B": "b_prime",
+      "q_ab": 0.9996387362234398,
+      "delta_t": 0.013441150397919932,
+      "raw_Eab": -0.6739457580429056,
+      "gated_Eab": -0.6739457580429056,
+      "gated_probability_sum": 1.0,
+      "reclassification": {
+        "split_a": 0.5197548609523595,
+        "split_b": 0.48006450715936044,
+        "split_00": 0.0001806318882801028,
+        "asymmetry_score": 0.03969752443179709,
+        "severity_score": 0.0003612637765602056,
+        "loss_bias_A": 0.18837663405306238,
+        "loss_bias_B": 0.17554053765473981
+      },
+      "raw_probabilities": {
+        "++": 0.009476597366636712,
+        "+-": 0.04983970061824371,
+        "+0": 0.014903416324647794,
+        "-+": 0.02498138433799626,
+        "--": 0.005097191551312734,
+        "-0": 0.007804451632648201,
+        "0+": 0.008956816380771134,
+        "0-": 0.013967268136524052,
+        "00": 0.8649731736512194
+      },
+      "gated_probabilities": {
+        "++": 0.009473173815283101,
+        "+-": 0.04982169533977573,
+        "+0": 0.014913703545275096,
+        "-+": 0.02497235946874661,
+        "--": 0.0050953501206430565,
+        "-0": 0.007809668157563617,
+        "0+": 0.008963286507890857,
+        "0-": 0.013977583560072256,
+        "00": 0.8649731794847497
+      }
+    },
+    "a_prime_b": {
+      "setting_A": "a_prime",
+      "setting_B": "b",
+      "q_ab": 0.9996387362234398,
+      "delta_t": 0.013441150397919932,
+      "raw_Eab": -0.46851755897737235,
+      "gated_Eab": -0.46851755897737246,
+      "gated_probability_sum": 1.0,
+      "reclassification": {
+        "split_a": 0.5197548609523595,
+        "split_b": 0.48006450715936044,
+        "split_00": 0.0001806318882801028,
+        "asymmetry_score": 0.03969752443179709,
+        "severity_score": 0.0003612637765602056,
+        "loss_bias_A": 0.18837663405306238,
+        "loss_bias_B": 0.17554053765473981
+      },
+      "raw_probabilities": {
+        "++": 0.006758223829160161,
+        "+-": 0.037939213107934563,
+        "+0": 0.011353933978648,
+        "-+": 0.02769975787547282,
+        "--": 0.0169976790616219,
+        "-0": 0.011353933978648001,
+        "0+": 0.008956816380771134,
+        "0-": 0.013967268136524052,
+        "00": 0.8649731736512195
+      },
+      "gated_probabilities": {
+        "++": 0.0067557823276967995,
+        "+-": 0.03792550704452747,
+        "+0": 0.01136168585141936,
+        "-+": 0.027689750956332925,
+        "--": 0.01699153841589134,
+        "-0": 0.01136168585141936,
+        "0+": 0.008963286507890859,
+        "0-": 0.013977583560072256,
+        "00": 0.8649731794847497
+      }
+    },
+    "a_prime_b_prime": {
+      "setting_A": "a_prime",
+      "setting_B": "b_prime",
+      "q_ab": 0.9996387362234398,
+      "delta_t": 0.013441150397919932,
+      "raw_Eab": 0.4685175589773724,
+      "gated_Eab": 0.46851755897737246,
+      "gated_probability_sum": 1.0,
+      "reclassification": {
+        "split_a": 0.5197548609523595,
+        "split_b": 0.48006450715936044,
+        "split_00": 0.0001806318882801028,
+        "asymmetry_score": 0.03969752443179709,
+        "severity_score": 0.0003612637765602056,
+        "loss_bias_A": 0.18837663405306238,
+        "loss_bias_B": 0.17554053765473981
+      },
+      "raw_probabilities": {
+        "++": 0.02769975787547282,
+        "+-": 0.0169976790616219,
+        "+0": 0.011353933978648001,
+        "-+": 0.006758223829160161,
+        "--": 0.037939213107934563,
+        "-0": 0.011353933978648,
+        "0+": 0.008956816380771134,
+        "0-": 0.01396726813652405,
+        "00": 0.8649731736512195
+      },
+      "gated_probabilities": {
+        "++": 0.027689750956332925,
+        "+-": 0.01699153841589134,
+        "+0": 0.01136168585141936,
+        "-+": 0.0067557823276967995,
+        "--": 0.03792550704452747,
+        "-0": 0.01136168585141936,
+        "0+": 0.008963286507890859,
+        "0-": 0.013977583560072254,
+        "00": 0.8649731794847497
+      }
+    }
+  },
+  "run": "03_43_run4_afterfixingModeLocking.build",
+  "window": "slot6",
+  "J_observed": 13.0,
+  "delta_J": -13.042093567194216,
+  "abs_delta_J": 13.042093567194216,
+  "sign_match": false,
+  "params_hash": "16c36afef8ded702dee56c882343c5e35ddc42ceccaa9547e1b2e29606859871",
+  "observed_summary_source": "C:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\out\\bell_observed_summary_realdata_03_43_slot6.json",
+  "params_source": "C:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\out\\layer_isolation_allwindows_allruns\\params_baseline.json",
+  "observed_terms": {
+    "N_pp_ab": 783.0,
+    "N_p0_abp": 370.0,
+    "N_0p_apb": 391.0,
+    "N_pp_apbp": 9.0
+  }
+}

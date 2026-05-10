@@ -1,0 +1,738 @@
+{
+  "mode": "P",
+  "entry_contract": {
+    "mode": "P",
+    "substrate_params": {
+      "d_B": 0.2,
+      "r_c": 0.6,
+      "gamma_A": 0.0,
+      "r_phi": 0.8,
+      "gamma_C": 0.0,
+      "lambda_L": 0.25,
+      "eps_dir": 1e-12,
+      "eps_den": 1e-12
+    },
+    "bridge_params": {
+      "beta_C": 0.7,
+      "r_M": 0.8,
+      "r_kappa": 0.6,
+      "r_LSigma": 0.3,
+      "r_pb": 0.2,
+      "eps": 1e-12
+    },
+    "hamiltonian_params": {
+      "g_lock": 0.35,
+      "g_shear": 0.22,
+      "g_omega_bias": 1.0,
+      "g_branch_bias": 0.9,
+      "g_pair_phase": 0.5,
+      "g_pair_exchange": 1.0,
+      "g_same_exchange": 0.6,
+      "g_cross_kappa": 0.5,
+      "eps": 1e-12
+    },
+    "measurement_params": {
+      "setting_angle_map_A": {
+        "a": {
+          "angle": 0.0,
+          "phase": 0.0
+        },
+        "a_prime": {
+          "angle": 0.7853981633974483,
+          "phase": 0.0
+        }
+      },
+      "setting_angle_map_B": {
+        "b": {
+          "angle": 0.39269908169872414,
+          "phase": 0.0
+        },
+        "b_prime": {
+          "angle": -0.39269908169872414,
+          "phase": 0.0
+        }
+      },
+      "detector_A": {
+        "eta_plus": 1.0,
+        "eta_minus": 1.0
+      },
+      "detector_B": {
+        "eta_plus": 1.0,
+        "eta_minus": 1.0
+      },
+      "eps": 1e-12
+    },
+    "gate_params": {
+      "setting_pair_gate_map": {
+        "(\"a\", \"b\")": {
+          "mode": "gaussian",
+          "delta": 0.5,
+          "t_center": 0.0,
+          "clamp_q": true,
+          "asymmetry_gain": 1.0,
+          "zero_share_scale": 0.5
+        },
+        "(\"a\", \"b_prime\")": {
+          "mode": "gaussian",
+          "delta": 0.5,
+          "t_center": 0.0,
+          "clamp_q": true,
+          "asymmetry_gain": 1.0,
+          "zero_share_scale": 0.5
+        },
+        "(\"a_prime\", \"b\")": {
+          "mode": "gaussian",
+          "delta": 0.5,
+          "t_center": 0.0,
+          "clamp_q": true,
+          "asymmetry_gain": 1.0,
+          "zero_share_scale": 0.5
+        },
+        "(\"a_prime\", \"b_prime\")": {
+          "mode": "gaussian",
+          "delta": 0.5,
+          "t_center": 0.0,
+          "clamp_q": true,
+          "asymmetry_gain": 1.0,
+          "zero_share_scale": 0.5
+        }
+      },
+      "default_spec": {
+        "mode": "gaussian",
+        "delta": 0.5,
+        "t_center": 0.0,
+        "clamp_q": true,
+        "asymmetry_gain": 1.0,
+        "zero_share_scale": 0.5
+      },
+      "eps": 1e-12
+    },
+    "layout": {
+      "ab": [
+        "a",
+        "b"
+      ],
+      "ab_prime": [
+        "a",
+        "b_prime"
+      ],
+      "a_prime_b": [
+        "a_prime",
+        "b"
+      ],
+      "a_prime_b_prime": [
+        "a_prime",
+        "b_prime"
+      ]
+    },
+    "spacing": 1.0,
+    "local_radius_cells": 1.5,
+    "path_step_size": null,
+    "path_max_steps": 256,
+    "path_min_flux_norm": 1e-12,
+    "path_max_length": null
+  },
+  "evolution": {
+    "t_final": 0.0,
+    "num_steps": 128,
+    "method": "rk4",
+    "renormalize_trace_each_step": true,
+    "enforce_hermiticity_each_step": true,
+    "eps": 1e-12
+  },
+  "rho0_stats": {
+    "trace": 1.0,
+    "min_eigenvalue": -1.6861132866670622e-37,
+    "max_eigenvalue": 0.8591562893850528,
+    "purity": 0.7541842800420164,
+    "hermiticity_error": 0.0
+  },
+  "rho_final_stats": {
+    "trace": 1.0,
+    "min_eigenvalue": -1.6861132866670622e-37,
+    "max_eigenvalue": 0.8591562893850528,
+    "purity": 0.7541842800420164,
+    "hermiticity_error": 0.0
+  },
+  "hamiltonian_diagnostics": {
+    "fro_H_src": 0.1626450461582873,
+    "fro_H_prop": 3.3012278470551637,
+    "fro_H_lock": 0.443864871042465,
+    "fro_H_shear": 0.16173205296930768,
+    "fro_H_total": 3.4268433202222317,
+    "hermiticity_error": 0.0,
+    "spectral_radius": 2.2702397823266365,
+    "source_pair_weight": 0.14084371061494713,
+    "metadata": {
+      "basis": [
+        "00",
+        "0+",
+        "0-",
+        "+0",
+        "++",
+        "+-",
+        "-0",
+        "-+",
+        "--"
+      ],
+      "note": "No analyzer settings or detector inefficiency included here."
+    }
+  },
+  "dissipator_diagnostics": {
+    "num_channels": 15,
+    "num_pair_break_channels": 8,
+    "num_loss_channels": 4,
+    "num_dephase_channels": 2,
+    "num_odd_channels": 1,
+    "trace_test_error": 0.0,
+    "hermiticity_test_error": 0.0,
+    "no_detector_channel_confirmed": true,
+    "rates": {
+      "gamma_loss_A": 0.0,
+      "gamma_loss_B": 0.0,
+      "gamma_dephase_A": 0.0,
+      "gamma_dephase_B": 0.0,
+      "gamma_odd": 0.0,
+      "gamma_pair_break": 0.0,
+      "c_lock_bar": 0.9329510672214636,
+      "Xi_sh": 0.019007893052253894
+    },
+    "metadata": {
+      "basis": [
+        "00",
+        "0+",
+        "0-",
+        "+0",
+        "++",
+        "+-",
+        "-0",
+        "-+",
+        "--"
+      ],
+      "note": "Detector inefficiency is intentionally excluded from dissipator channels."
+    }
+  },
+  "measurement_diagnostics": {
+    "ab": {
+      "setting_A": "a",
+      "setting_B": "b",
+      "angle_A": {
+        "angle": 0.0,
+        "phase": 0.0
+      },
+      "angle_B": {
+        "angle": 0.39269908169872414,
+        "phase": 0.0
+      },
+      "cptp_error_A": 0.0,
+      "cptp_error_B": 0.0,
+      "probability_sum": 1.0,
+      "normalization_error": 0.0,
+      "min_probability": 0.0,
+      "max_probability": 0.8591562893850528,
+      "raw_double_click_mass": 0.14084371061494713,
+      "raw_Eab": -0.6739457580429056,
+      "detector_efficiency_only_here_confirmed": true,
+      "metadata": {
+        "basis": [
+          "00",
+          "0+",
+          "0-",
+          "+0",
+          "++",
+          "+-",
+          "-0",
+          "-+",
+          "--"
+        ],
+        "joint_outcomes": [
+          "++",
+          "+-",
+          "+0",
+          "-+",
+          "--",
+          "-0",
+          "0+",
+          "0-",
+          "00"
+        ],
+        "note": "This is ungated measurement output; gate/coarse-grain belongs to bell_gate_builder_v2.py."
+      }
+    },
+    "ab_prime": {
+      "setting_A": "a",
+      "setting_B": "b_prime",
+      "angle_A": {
+        "angle": 0.0,
+        "phase": 0.0
+      },
+      "angle_B": {
+        "angle": -0.39269908169872414,
+        "phase": 0.0
+      },
+      "cptp_error_A": 0.0,
+      "cptp_error_B": 0.0,
+      "probability_sum": 1.0,
+      "normalization_error": 0.0,
+      "min_probability": 0.0,
+      "max_probability": 0.8591562893850528,
+      "raw_double_click_mass": 0.14084371061494713,
+      "raw_Eab": -0.6739457580429056,
+      "detector_efficiency_only_here_confirmed": true,
+      "metadata": {
+        "basis": [
+          "00",
+          "0+",
+          "0-",
+          "+0",
+          "++",
+          "+-",
+          "-0",
+          "-+",
+          "--"
+        ],
+        "joint_outcomes": [
+          "++",
+          "+-",
+          "+0",
+          "-+",
+          "--",
+          "-0",
+          "0+",
+          "0-",
+          "00"
+        ],
+        "note": "This is ungated measurement output; gate/coarse-grain belongs to bell_gate_builder_v2.py."
+      }
+    },
+    "a_prime_b": {
+      "setting_A": "a_prime",
+      "setting_B": "b",
+      "angle_A": {
+        "angle": 0.7853981633974483,
+        "phase": 0.0
+      },
+      "angle_B": {
+        "angle": 0.39269908169872414,
+        "phase": 0.0
+      },
+      "cptp_error_A": 2.220446049250313e-16,
+      "cptp_error_B": 0.0,
+      "probability_sum": 1.0,
+      "normalization_error": 0.0,
+      "min_probability": 0.0,
+      "max_probability": 0.8591562893850528,
+      "raw_double_click_mass": 0.14084371061494716,
+      "raw_Eab": -0.45917276110370137,
+      "detector_efficiency_only_here_confirmed": true,
+      "metadata": {
+        "basis": [
+          "00",
+          "0+",
+          "0-",
+          "+0",
+          "++",
+          "+-",
+          "-0",
+          "-+",
+          "--"
+        ],
+        "joint_outcomes": [
+          "++",
+          "+-",
+          "+0",
+          "-+",
+          "--",
+          "-0",
+          "0+",
+          "0-",
+          "00"
+        ],
+        "note": "This is ungated measurement output; gate/coarse-grain belongs to bell_gate_builder_v2.py."
+      }
+    },
+    "a_prime_b_prime": {
+      "setting_A": "a_prime",
+      "setting_B": "b_prime",
+      "angle_A": {
+        "angle": 0.7853981633974483,
+        "phase": 0.0
+      },
+      "angle_B": {
+        "angle": -0.39269908169872414,
+        "phase": 0.0
+      },
+      "cptp_error_A": 2.220446049250313e-16,
+      "cptp_error_B": 0.0,
+      "probability_sum": 1.0,
+      "normalization_error": 0.0,
+      "min_probability": 0.0,
+      "max_probability": 0.8591562893850528,
+      "raw_double_click_mass": 0.14084371061494716,
+      "raw_Eab": 0.45917276110370137,
+      "detector_efficiency_only_here_confirmed": true,
+      "metadata": {
+        "basis": [
+          "00",
+          "0+",
+          "0-",
+          "+0",
+          "++",
+          "+-",
+          "-0",
+          "-+",
+          "--"
+        ],
+        "joint_outcomes": [
+          "++",
+          "+-",
+          "+0",
+          "-+",
+          "--",
+          "-0",
+          "0+",
+          "0-",
+          "00"
+        ],
+        "note": "This is ungated measurement output; gate/coarse-grain belongs to bell_gate_builder_v2.py."
+      }
+    }
+  },
+  "gate_diagnostics": {
+    "ab": {
+      "setting_A": "a",
+      "setting_B": "b",
+      "gate_spec": {
+        "mode": "gaussian",
+        "delta": 0.5,
+        "t_center": 0.0,
+        "clamp_q": true,
+        "asymmetry_gain": 1.0,
+        "zero_share_scale": 0.5
+      },
+      "delta_t": 0.013441150397919932,
+      "q_ab": 0.9996387362234398,
+      "reclassification": {
+        "split_a": 0.5197548609523595,
+        "split_b": 0.48006450715936044,
+        "split_00": 0.0001806318882801028,
+        "asymmetry_score": 0.03969752443179709,
+        "severity_score": 0.0003612637765602056,
+        "loss_bias_A": 0.18837663405306238,
+        "loss_bias_B": 0.17554053765473981
+      },
+      "raw_probability_sum": 1.0,
+      "gated_probability_sum": 1.0,
+      "normalization_error": 0.0,
+      "raw_double_click_mass": 0.14084371061494713,
+      "gated_double_click_mass": 0.14079282888414563,
+      "discarded_double_click_mass": 5.0881730801505265e-05,
+      "redistributed_to_singles_mass": 5.087253993839488e-05,
+      "redistributed_to_00_mass": 9.190863181629538e-09,
+      "gated_Eab": -0.6739457580429057,
+      "gate_reclassification_complete": true,
+      "metadata": {
+        "joint_outcomes": [
+          "++",
+          "+-",
+          "+0",
+          "-+",
+          "--",
+          "-0",
+          "0+",
+          "0-",
+          "00"
+        ],
+        "double_click_outcomes": [
+          "++",
+          "+-",
+          "-+",
+          "--"
+        ],
+        "single_or_zero_outcomes": [
+          "+0",
+          "-0",
+          "0+",
+          "0-",
+          "00"
+        ],
+        "gate_rule": "All double-click outcomes are gated; rejected coincidence mass is redistributed to relevant singles and 00 via split_a/split_b/split_00."
+      }
+    },
+    "ab_prime": {
+      "setting_A": "a",
+      "setting_B": "b_prime",
+      "gate_spec": {
+        "mode": "gaussian",
+        "delta": 0.5,
+        "t_center": 0.0,
+        "clamp_q": true,
+        "asymmetry_gain": 1.0,
+        "zero_share_scale": 0.5
+      },
+      "delta_t": 0.013441150397919932,
+      "q_ab": 0.9996387362234398,
+      "reclassification": {
+        "split_a": 0.5197548609523595,
+        "split_b": 0.48006450715936044,
+        "split_00": 0.0001806318882801028,
+        "asymmetry_score": 0.03969752443179709,
+        "severity_score": 0.0003612637765602056,
+        "loss_bias_A": 0.18837663405306238,
+        "loss_bias_B": 0.17554053765473981
+      },
+      "raw_probability_sum": 1.0,
+      "gated_probability_sum": 1.0,
+      "normalization_error": 0.0,
+      "raw_double_click_mass": 0.14084371061494713,
+      "gated_double_click_mass": 0.14079282888414563,
+      "discarded_double_click_mass": 5.0881730801505265e-05,
+      "redistributed_to_singles_mass": 5.087253993839488e-05,
+      "redistributed_to_00_mass": 9.190863181629538e-09,
+      "gated_Eab": -0.6739457580429057,
+      "gate_reclassification_complete": true,
+      "metadata": {
+        "joint_outcomes": [
+          "++",
+          "+-",
+          "+0",
+          "-+",
+          "--",
+          "-0",
+          "0+",
+          "0-",
+          "00"
+        ],
+        "double_click_outcomes": [
+          "++",
+          "+-",
+          "-+",
+          "--"
+        ],
+        "single_or_zero_outcomes": [
+          "+0",
+          "-0",
+          "0+",
+          "0-",
+          "00"
+        ],
+        "gate_rule": "All double-click outcomes are gated; rejected coincidence mass is redistributed to relevant singles and 00 via split_a/split_b/split_00."
+      }
+    },
+    "a_prime_b": {
+      "setting_A": "a_prime",
+      "setting_B": "b",
+      "gate_spec": {
+        "mode": "gaussian",
+        "delta": 0.5,
+        "t_center": 0.0,
+        "clamp_q": true,
+        "asymmetry_gain": 1.0,
+        "zero_share_scale": 0.5
+      },
+      "delta_t": 0.013441150397919932,
+      "q_ab": 0.9996387362234398,
+      "reclassification": {
+        "split_a": 0.5197548609523595,
+        "split_b": 0.48006450715936044,
+        "split_00": 0.0001806318882801028,
+        "asymmetry_score": 0.03969752443179709,
+        "severity_score": 0.0003612637765602056,
+        "loss_bias_A": 0.18837663405306238,
+        "loss_bias_B": 0.17554053765473981
+      },
+      "raw_probability_sum": 1.0,
+      "gated_probability_sum": 1.0,
+      "normalization_error": 0.0,
+      "raw_double_click_mass": 0.14084371061494716,
+      "gated_double_click_mass": 0.14079282888414568,
+      "discarded_double_click_mass": 5.088173080147751e-05,
+      "redistributed_to_singles_mass": 5.0872539938394895e-05,
+      "redistributed_to_00_mass": 9.190863181629538e-09,
+      "gated_Eab": -0.45917276110370125,
+      "gate_reclassification_complete": true,
+      "metadata": {
+        "joint_outcomes": [
+          "++",
+          "+-",
+          "+0",
+          "-+",
+          "--",
+          "-0",
+          "0+",
+          "0-",
+          "00"
+        ],
+        "double_click_outcomes": [
+          "++",
+          "+-",
+          "-+",
+          "--"
+        ],
+        "single_or_zero_outcomes": [
+          "+0",
+          "-0",
+          "0+",
+          "0-",
+          "00"
+        ],
+        "gate_rule": "All double-click outcomes are gated; rejected coincidence mass is redistributed to relevant singles and 00 via split_a/split_b/split_00."
+      }
+    },
+    "a_prime_b_prime": {
+      "setting_A": "a_prime",
+      "setting_B": "b_prime",
+      "gate_spec": {
+        "mode": "gaussian",
+        "delta": 0.5,
+        "t_center": 0.0,
+        "clamp_q": true,
+        "asymmetry_gain": 1.0,
+        "zero_share_scale": 0.5
+      },
+      "delta_t": 0.013441150397919932,
+      "q_ab": 0.9996387362234398,
+      "reclassification": {
+        "split_a": 0.5197548609523595,
+        "split_b": 0.48006450715936044,
+        "split_00": 0.0001806318882801028,
+        "asymmetry_score": 0.03969752443179709,
+        "severity_score": 0.0003612637765602056,
+        "loss_bias_A": 0.18837663405306238,
+        "loss_bias_B": 0.17554053765473981
+      },
+      "raw_probability_sum": 1.0,
+      "gated_probability_sum": 1.0,
+      "normalization_error": 0.0,
+      "raw_double_click_mass": 0.14084371061494716,
+      "gated_double_click_mass": 0.14079282888414568,
+      "discarded_double_click_mass": 5.088173080147751e-05,
+      "redistributed_to_singles_mass": 5.0872539938394895e-05,
+      "redistributed_to_00_mass": 9.190863181629538e-09,
+      "gated_Eab": 0.45917276110370137,
+      "gate_reclassification_complete": true,
+      "metadata": {
+        "joint_outcomes": [
+          "++",
+          "+-",
+          "+0",
+          "-+",
+          "--",
+          "-0",
+          "0+",
+          "0-",
+          "00"
+        ],
+        "double_click_outcomes": [
+          "++",
+          "+-",
+          "-+",
+          "--"
+        ],
+        "single_or_zero_outcomes": [
+          "+0",
+          "-0",
+          "0+",
+          "0-",
+          "00"
+        ],
+        "gate_rule": "All double-click outcomes are gated; rejected coincidence mass is redistributed to relevant singles and 00 via split_a/split_b/split_00."
+      }
+    }
+  },
+  "measurement_raw_normalization_ok": true,
+  "measurement_raw_probability_sums": {
+    "ab": 1.0,
+    "ab_prime": 1.0,
+    "a_prime_b": 1.0,
+    "a_prime_b_prime": 1.0
+  },
+  "gate_reclassification_ok": true,
+  "gate_reclassification_flags": {
+    "ab": true,
+    "ab_prime": true,
+    "a_prime_b": true,
+    "a_prime_b_prime": true
+  },
+  "gated_probability_normalization_ok": true,
+  "gated_probability_sums": {
+    "ab": 1.0,
+    "ab_prime": 1.0,
+    "a_prime_b": 1.0,
+    "a_prime_b_prime": 1.0
+  },
+  "separation_checks": {
+    "mode_entry_validated": true,
+    "detector_inefficiency_absent_from_dissipator": true,
+    "analyzer_settings_absent_from_propagation": true,
+    "gate_reclassification_complete": true,
+    "gated_probabilities_normalized": true,
+    "same_event_model_used_for_J_and_S": true
+  },
+  "limits_visible": {
+    "gate_builder_minimal_only": false,
+    "gate_builder_note": "If either gate_reclassification_ok=False or gated_probability_normalization_ok=False, the gate layer is not yet closing the full normalized reclassification contract."
+  },
+  "bell_observable_summary": {
+    "layout": {
+      "ab": [
+        "a",
+        "b"
+      ],
+      "ab_prime": [
+        "a",
+        "b_prime"
+      ],
+      "a_prime_b": [
+        "a_prime",
+        "b"
+      ],
+      "a_prime_b_prime": [
+        "a_prime",
+        "b_prime"
+      ]
+    },
+    "J_model": -0.03722276800224078,
+    "S_model": 1.1102230246251565e-16,
+    "E_ab": -0.6739457580429057,
+    "E_ab_prime": -0.6739457580429057,
+    "E_a_prime_b": -0.45917276110370125,
+    "E_a_prime_b_prime": 0.45917276110370137,
+    "per_setting_q": {
+      "ab": 0.9996387362234398,
+      "ab_prime": 0.9996387362234398,
+      "a_prime_b": 0.9996387362234398,
+      "a_prime_b_prime": 0.9996387362234398
+    },
+    "per_setting_gate_sum": {
+      "ab": 1.0,
+      "ab_prime": 1.0,
+      "a_prime_b": 1.0,
+      "a_prime_b_prime": 1.0
+    },
+    "metadata": {
+      "J_rule": "P(++|ab) - P(+0|ab') - P(0+|a'b) - P(++|a'b')",
+      "S_rule": "E(ab) - E(ab') + E(a'b) + E(a'b')",
+      "gate_rule": "All double-click outcomes are gated and rejected coincidence mass is reclassified into singles/no-click channels before J and S."
+    }
+  },
+  "realdata_eval": {
+    "run": "03_43_run4_afterfixingModeLocking.build",
+    "window": "slot6",
+    "J_observed": 13.0,
+    "J_model": -0.03722276800224078,
+    "delta_J": -13.037222768002241,
+    "abs_delta_J": 13.037222768002241,
+    "sign_match": false,
+    "params_hash": "0bbf6ea4e3744f21465ff86d3af86988ab503033fdd98ad336eacef4901b029f",
+    "observed_summary_source": "C:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\out\\bell_observed_summary_realdata_03_43_slot6.json",
+    "params_source": "C:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\out\\layer_isolation_allwindows_allruns\\params_eta1_gamma0_t0.json",
+    "mode": "P",
+    "observed_terms": {
+      "N_pp_ab": 783.0,
+      "N_p0_abp": 370.0,
+      "N_0p_apb": 391.0,
+      "N_pp_apbp": 9.0
+    }
+  }
+}

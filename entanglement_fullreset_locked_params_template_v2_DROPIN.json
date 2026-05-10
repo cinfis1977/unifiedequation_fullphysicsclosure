@@ -1,0 +1,99 @@
+{
+  "version": "entanglement_fullreset_v2_dynamic_time",
+  "creation_note": "Template defaults for smoke runs only. Not a locked real-data Bell parameter file.",
+  "no_target_run_fit": true,
+  "solver": {
+    "n_steps": 256,
+    "project_every": 8,
+    "positivity_tol": 1e-10,
+    "min_time_span_s": 1e-15,
+    "post_readout_pad_s": 0.0
+  },
+  "source_state": {
+    "alpha_k": 0.7853981633974483,
+    "phi_k": 0.0,
+    "p_mix": 0.0,
+    "p_vac": 0.0,
+    "mix_even_weight": 0.5
+  },
+  "hamiltonian": {
+    "omega_a": 0.0,
+    "omega_b": 0.0,
+    "j_xy": 1.0,
+    "j_z": 0.0,
+    "g_lock_plane": 0.0,
+    "chi_plus": 0.0,
+    "chi_cross": 0.0
+  },
+  "dissipators": {
+    "loss": {
+      "gamma_a_up": 0.0,
+      "gamma_a_down": 0.0,
+      "gamma_b_up": 0.0,
+      "gamma_b_down": 0.0
+    },
+    "common": {
+      "gamma_common": 0.0
+    },
+    "pair": {
+      "gamma_pair": 0.0
+    }
+  },
+  "timing": {
+    "source_t0_s": 0.0,
+    "arm_a_length_m": 1.0,
+    "arm_b_length_m": 1.0,
+    "v_a_mps": 200000000.0,
+    "v_b_mps": 200000000.0,
+    "arm_a_delay_s": 0.0,
+    "arm_b_delay_s": 0.0,
+    "tau_detach_s": 1e-12,
+    "gate_half_width_s": 5e-10,
+    "jitter_sigma_s": 0.0,
+    "gate_shape": "hard",
+    "per_setting": {
+      "00": {},
+      "01": {},
+      "10": {},
+      "11": {}
+    }
+  },
+  "measurement": {
+    "a": {
+      "theta": 0.0,
+      "phi": 0.0,
+      "eta": 1.0
+    },
+    "ap": {
+      "theta": 1.5707963267948966,
+      "phi": 0.0,
+      "eta": 1.0
+    },
+    "b": {
+      "theta": 0.7853981633974483,
+      "phi": 0.0,
+      "eta": 1.0
+    },
+    "bp": {
+      "theta": -0.7853981633974483,
+      "phi": 0.0,
+      "eta": 1.0
+    }
+  },
+  "geometry": {
+    "q_plus": 0.0,
+    "q_cross": 0.0,
+    "delta_theta": {
+      "a": 0.0,
+      "ap": 0.0,
+      "b": 0.0,
+      "bp": 0.0
+    },
+    "delta_phi": {
+      "a": 0.0,
+      "ap": 0.0,
+      "b": 0.0,
+      "bp": 0.0
+    }
+  }
+}

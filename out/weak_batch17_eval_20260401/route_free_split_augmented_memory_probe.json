@@ -1,0 +1,128 @@
+{
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "state": {
+      "h_geo_norm": 1.5011912851652947e-08,
+      "lindblad_count": 2
+    },
+    "memory": {
+      "direct_dissipative_aux_shape": [
+        2,
+        2,
+        10,
+        3,
+        3
+      ],
+      "adjoint_dissipative_aux_shape": [
+        2,
+        2,
+        10,
+        3,
+        3
+      ],
+      "direct_lamb_aux_shape": [
+        2,
+        2,
+        10,
+        3,
+        3
+      ],
+      "adjoint_lamb_aux_shape": [
+        2,
+        2,
+        10,
+        3,
+        3
+      ],
+      "constant_input_steps": 8,
+      "constant_input_dL": 0.25
+    },
+    "comparison": {
+      "split_dissipative_norm": 4.194477888618679e-05,
+      "reference_dissipative_norm": 4.194477888619119e-05,
+      "dissipative_diff_norm": 4.395157659627052e-18,
+      "dissipative_relative_error": 1.0478438023365048e-13,
+      "split_lamb_norm": 1.2287062612870535e-12,
+      "reference_lamb_norm": 1.2287063152494797e-12,
+      "lamb_diff_norm": 5.442346301839929e-20,
+      "lamb_relative_error": 4.4293304545561e-08,
+      "split_total_norm": 4.1944778888253154e-05,
+      "reference_total_norm": 4.194477888825755e-05,
+      "total_diff_norm": 4.395442133979947e-18,
+      "total_relative_error": 1.0479116234441401e-13
+    },
+    "generator_invariants": {
+      "split_dissipative_hermiticity_error": 2.1932730367465956e-19,
+      "split_lamb_hermiticity_error": 1.3019551478265009e-20,
+      "split_total_hermiticity_error": 2.1969892599118987e-19,
+      "split_dissipative_trace_abs": 4.360555435578145e-21,
+      "split_lamb_trace_abs": 0.0,
+      "split_total_trace_abs": 4.360555435578145e-21
+    }
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "state": {
+      "h_geo_norm": 4.102252220435196e-07,
+      "lindblad_count": 4
+    },
+    "memory": {
+      "direct_dissipative_aux_shape": [
+        4,
+        4,
+        10,
+        3,
+        3
+      ],
+      "adjoint_dissipative_aux_shape": [
+        4,
+        4,
+        10,
+        3,
+        3
+      ],
+      "direct_lamb_aux_shape": [
+        4,
+        4,
+        10,
+        3,
+        3
+      ],
+      "adjoint_lamb_aux_shape": [
+        4,
+        4,
+        10,
+        3,
+        3
+      ],
+      "constant_input_steps": 8,
+      "constant_input_dL": 0.25
+    },
+    "comparison": {
+      "split_dissipative_norm": 4.98228023399098e-05,
+      "reference_dissipative_norm": 4.982280233991495e-05,
+      "dissipative_diff_norm": 5.165138401178173e-18,
+      "dissipative_relative_error": 1.0367017025536082e-13,
+      "split_lamb_norm": 6.024870090786894e-13,
+      "reference_lamb_norm": 6.024870363722717e-13,
+      "lamb_diff_norm": 5.972841130058126e-20,
+      "lamb_relative_error": 9.913642567352366e-08,
+      "split_total_norm": 4.982280232373731e-05,
+      "reference_total_norm": 4.982280232374246e-05,
+      "total_diff_norm": 5.164523446600706e-18,
+      "total_relative_error": 1.0365782745503286e-13
+    },
+    "generator_invariants": {
+      "split_dissipative_hermiticity_error": 2.9360277325048373e-19,
+      "split_lamb_hermiticity_error": 5.000827081999574e-21,
+      "split_total_hermiticity_error": 2.9355146686111708e-19,
+      "split_dissipative_trace_abs": 3.405406466236003e-21,
+      "split_lamb_trace_abs": 0.0,
+      "split_total_trace_abs": 3.405406466236003e-21
+    }
+  }
+}

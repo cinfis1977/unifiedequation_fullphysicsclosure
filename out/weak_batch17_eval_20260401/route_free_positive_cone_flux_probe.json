@@ -1,0 +1,84 @@
+{
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "initial_boundary_flux": {
+      "null_count": 2,
+      "min_null_flux_real": 0.0,
+      "fluxes": [
+        {
+          "eigenvalue": 0.0,
+          "flux_real": 0.0,
+          "flux_imag": 0.0
+        },
+        {
+          "eigenvalue": 0.0,
+          "flux_real": 0.0,
+          "flux_imag": 0.0
+        }
+      ]
+    },
+    "worst_min_eigenvector_flux": {
+      "idx": 63,
+      "L": 1.96875,
+      "min_eigenvalue": -2.3331776360266646e-08,
+      "min_eigenvector_flux_real": -5.974423313416608e-08,
+      "min_eigenvector_flux_imag": 0.0,
+      "tail_norm": 4.143861933831519e-05,
+      "dissipative_tail_norm": 4.143868479969258e-05,
+      "lamb_tail_norm": 3.097491069157902e-08
+    },
+    "worst_min_eigenvalue_record": {
+      "idx": 63,
+      "L": 1.96875,
+      "min_eigenvalue": -2.3331776360266646e-08,
+      "min_eigenvector_flux_real": -5.974423313416608e-08,
+      "min_eigenvector_flux_imag": 0.0,
+      "tail_norm": 4.143861933831519e-05,
+      "dissipative_tail_norm": 4.143868479969258e-05,
+      "lamb_tail_norm": 3.097491069157902e-08
+    }
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "initial_boundary_flux": {
+      "null_count": 2,
+      "min_null_flux_real": 0.0,
+      "fluxes": [
+        {
+          "eigenvalue": 0.0,
+          "flux_real": 0.0,
+          "flux_imag": 0.0
+        },
+        {
+          "eigenvalue": 0.0,
+          "flux_real": 0.0,
+          "flux_imag": 0.0
+        }
+      ]
+    },
+    "worst_min_eigenvector_flux": {
+      "idx": 0,
+      "L": 0.0,
+      "min_eigenvalue": 0.0,
+      "min_eigenvector_flux_real": 0.0,
+      "min_eigenvector_flux_imag": 0.0,
+      "tail_norm": 0.0,
+      "dissipative_tail_norm": 0.0,
+      "lamb_tail_norm": 0.0
+    },
+    "worst_min_eigenvalue_record": {
+      "idx": 0,
+      "L": 0.0,
+      "min_eigenvalue": 0.0,
+      "min_eigenvector_flux_real": 0.0,
+      "min_eigenvector_flux_imag": 0.0,
+      "tail_norm": 0.0,
+      "dissipative_tail_norm": 0.0,
+      "lamb_tail_norm": 0.0
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "appearance": {
+    "h_geo_norm": 1.5011912851652947e-08,
+    "h_geo_hermiticity_error": 0.0,
+    "h_geo_trace_abs": 1.6543612251060553e-24,
+    "lindblad_count": 2,
+    "rate_min": 3.170361994992268e-08,
+    "op_norms": [
+      1.0,
+      1.0
+    ]
+  },
+  "disappearance": {
+    "h_geo_norm": 4.102252220435196e-07,
+    "h_geo_hermiticity_error": 0.0,
+    "h_geo_trace_abs": 7.940933880509066e-23,
+    "lindblad_count": 4,
+    "rate_min": 1.8755742925199922e-14,
+    "op_norms": [
+      0.9999999999999999,
+      1.0,
+      1.0,
+      1.0
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "channel": "NOvA_dis_RHC",
+  "disable": [
+    "decoherence"
+  ],
+  "chi_sm": 193.664744972334,
+  "chi_geo": 119.23321787725622,
+  "dchi2": 74.43152709507778,
+  "elapsed_sec": 3415.5778976000147
+}

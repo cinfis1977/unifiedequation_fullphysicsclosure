@@ -1,0 +1,255 @@
+{
+  "source": {
+    "O_s": 0.2465549879146307,
+    "C_s": 0.8709964684749281,
+    "M_s": 0.08005068747749813,
+    "phi_s": -0.5995235773727555,
+    "tau_s": 0.24680216083484585,
+    "overlap_integral": 11982.0,
+    "center_coords": [
+      0.0,
+      0.0
+    ],
+    "center_index": [
+      0,
+      0
+    ],
+    "local_weight_mass": 11982.0,
+    "metadata": {
+      "provenance": "realdata_effective_hdf5_v1_1",
+      "note": "Deterministic effective observables from processed-compressed NIST HDF5; phase arrays are used when present and a CH/slot-moment surrogate is used when phase arrays are absent.",
+      "window": "slots4-8",
+      "detect_rates": {
+        "alice": 0.000439381733827098,
+        "bob": 0.0004675864896362787,
+        "both": 0.00011186672760860754
+      },
+      "phase_mode": "hdf5_phase_arrays",
+      "same_slot_fraction": 0.99899849774662,
+      "mean_abs_slot_diff": 0.002086463027875146,
+      "phase_stats": {
+        "alice": {
+          "mean": 1.5474945364033037,
+          "resultant": 0.9160610934221433,
+          "std_linear": 0.4316577156355997
+        },
+        "bob": {
+          "mean": 2.14745330820444,
+          "resultant": 0.9501524517083356,
+          "std_linear": 0.35168193896749095
+        },
+        "diff": {
+          "mean": -0.5995235773727555,
+          "resultant": 0.8709964684749281,
+          "std_linear": 0.5555511131348716
+        },
+        "metadata": {
+          "mode": "hdf5_phase_arrays",
+          "n_phase_pairs": 4339158
+        }
+      },
+      "mapping": {
+        "O_s": "sqrt(cond_A * cond_B) * same_slot_fraction",
+        "C_s": "phase difference resultant length when HDF5 phase arrays exist; otherwise CH-margin/slot-moment surrogate coherence",
+        "M_s": "0.5 * ((1 - C_s) + detect_asymmetry)",
+        "phi_s": "phase difference circular mean when HDF5 phase arrays exist; otherwise surrogate slot-center offset difference",
+        "tau_s": "sqrt(cond_A * cond_B)"
+      }
+    }
+  },
+  "path_A": {
+    "side": "A",
+    "tau": 1.2546003144787727,
+    "sigma": 0.15325421551727267,
+    "omega": 0.5454317038280323,
+    "b": 0.10103693000722451,
+    "a": 0.14483125697546595,
+    "c": 0.9566314108228138,
+    "ell": 0.2896625139509319,
+    "kappa": 0.2197434133823729,
+    "length": 1.0,
+    "num_points": 3,
+    "end_coords": [
+      1.0,
+      0.0
+    ],
+    "end_index": [
+      2,
+      0
+    ],
+    "trace": {
+      "side": "A",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "indices": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "step_size": 0.5,
+      "total_length": 1.0,
+      "terminated_reason": "effective_empirical_endpoint"
+    }
+  },
+  "path_B": {
+    "side": "B",
+    "tau": 1.2392428568576164,
+    "sigma": 0.12485990106465553,
+    "omega": 0.7528611183048041,
+    "b": 0.10058303216660344,
+    "a": 0.1503127890013436,
+    "c": 0.9742694041623678,
+    "ell": 0.3006255780026872,
+    "kappa": 0.21301289184588226,
+    "length": 1.25,
+    "num_points": 3,
+    "end_coords": [
+      -1.25,
+      0.0
+    ],
+    "end_index": [
+      0,
+      2
+    ],
+    "trace": {
+      "side": "B",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -0.625,
+          0.0
+        ],
+        [
+          -1.25,
+          0.0
+        ]
+      ],
+      "indices": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "step_size": 0.625,
+      "total_length": 1.25,
+      "terminated_reason": "effective_empirical_endpoint"
+    }
+  },
+  "builder": {
+    "name": "bell_instance_observables_realdata_builder_v1_DROPIN.py",
+    "mode": "nist_processed_compressed_hdf5_effective_v1_1",
+    "h5_path": "C:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\data\\nist\\03_43_run4_afterfixingModeLocking.build.hdf5",
+    "window": "slots4-8",
+    "chunk": 2000000,
+    "raw_array_lengths": {
+      "alice/settings": 107109596,
+      "bob/settings": 107109596,
+      "alice/clicks": 107109596,
+      "bob/clicks": 107109596
+    },
+    "aligned_length_used": 107109596,
+    "config": {
+      "alice_bitoffset": 28,
+      "bob_bitoffset": 37,
+      "alice_pk": 90,
+      "bob_pk": 125,
+      "alice_radius": 4,
+      "bob_radius": 5
+    },
+    "detect_counts": {
+      "alice_window": 47062,
+      "bob_window": 50083,
+      "both_window": 11982
+    },
+    "settings_counts": {
+      "00": 26789179,
+      "01": 26775145,
+      "10": 26768994,
+      "11": 26776276
+    },
+    "observed_terms": {
+      "N_pp_ab": 3953,
+      "N_p0_abp": 1801,
+      "N_0p_apb": 1947,
+      "N_pp_apbp": 54
+    },
+    "J_observed": 151,
+    "dropped_invalid_settings": 2,
+    "derived_stats": {
+      "phase_mode": "hdf5_phase_arrays",
+      "conditional_both": {
+        "alice": 0.2546003144787727,
+        "bob": 0.23924285685761637,
+        "geom_mean": 0.24680216083484585
+      },
+      "same_slot_fraction": 0.99899849774662,
+      "mean_abs_slot_diff": 0.002086463027875146,
+      "detect_asymmetry": 0.03109784342992434,
+      "parity_bias": {
+        "alice": 0.20207386001444902,
+        "bob": 0.20116606433320688
+      },
+      "slot_mean": {
+        "alice": 6.00140240533764,
+        "bob": 5.996765369486652
+      },
+      "slot_std": {
+        "alice": 1.4140926618180725,
+        "bob": 1.415747968940783
+      },
+      "phase_stats": {
+        "alice": {
+          "mean": 1.5474945364033037,
+          "resultant": 0.9160610934221433,
+          "std_linear": 0.4316577156355997
+        },
+        "bob": {
+          "mean": 2.14745330820444,
+          "resultant": 0.9501524517083356,
+          "std_linear": 0.35168193896749095
+        },
+        "diff": {
+          "mean": -0.5995235773727555,
+          "resultant": 0.8709964684749281,
+          "std_linear": 0.5555511131348716
+        },
+        "metadata": {
+          "mode": "hdf5_phase_arrays",
+          "n_phase_pairs": 4339158
+        }
+      }
+    }
+  }
+}

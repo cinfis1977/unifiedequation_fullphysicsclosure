@@ -1,0 +1,22 @@
+{
+  "pack": "nova_channels_official_merged_explicit_v1.json",
+  "channel_filter": "NOvA_app_RHC",
+  "steps": 6,
+  "true_energy_substeps": 1,
+  "density_mode_geo": "non_markovian_raw_operator_exact_history",
+  "density_mode_sm": "gksl",
+  "channel_summaries": [
+    {
+      "channel": "NOvA_app_RHC",
+      "type": "appearance",
+      "chi_sm": 87.69526627726633,
+      "chi_geo": 87.73176395820907,
+      "dchi2": -0.03649768094274464,
+      "elapsed_sec": 5043.339593700017
+    }
+  ],
+  "total_sm": 87.69526627726633,
+  "total_geo": 87.73176395820907,
+  "total_dchi2": -0.03649768094274464,
+  "elapsed_sec": 5043.344334000023
+}

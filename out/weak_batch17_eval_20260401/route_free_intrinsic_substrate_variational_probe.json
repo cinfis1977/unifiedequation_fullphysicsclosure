@@ -1,0 +1,15 @@
+{
+  "variational_grid": {
+    "state_count": 55125,
+    "identity_count": 110250,
+    "mobility_min": 0.0025,
+    "mobility_max": 0.004375,
+    "max_rhs_residual": 0.0,
+    "max_potential_identity_residual": 4.336808689942018e-19,
+    "potential_derivative_max": -0.0,
+    "potential_derivative_min": -0.004371269822051023,
+    "all_potential_derivatives_nonpositive": true,
+    "potential": "V_lock(theta) = cos(theta)^2",
+    "flow": "theta_prime = -m(x) grad V_lock(theta) = m(x) sin(2 theta)"
+  }
+}

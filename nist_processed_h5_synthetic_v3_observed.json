@@ -1,0 +1,55 @@
+{
+  "run_id": "nist_processed_h5_synthetic_v3",
+  "window": "slots4-8",
+  "is_real_data": true,
+  "source_label": "raw_event_table_builder_v3",
+  "source_path": "/mnt/data/nist_processed_h5_synthetic_v3.h5",
+  "builder_mode": "nist_processed_compressed_hdf5_v3",
+  "processing_metadata": {
+    "alice_bitoffset": 1,
+    "alice_pk": 2,
+    "alice_radius": 3,
+    "bob_bitoffset": 1,
+    "bob_pk": 2,
+    "bob_radius": 3
+  },
+  "observed_terms": {
+    "N_pp_ab": 1,
+    "N_p0_abp": 1,
+    "N_0p_apb": 1,
+    "N_pp_apbp": 1
+  },
+  "settings_counts": {
+    "00": 1,
+    "01": 1,
+    "10": 1,
+    "11": 1
+  },
+  "J_observed": -2,
+  "trials_valid": 4,
+  "dropped_invalid": 2,
+  "notes": "Built from processed event/click semantics, not waveform reconstruction.",
+  "observed_payload_hash": "8e08303a0114483d5d1425f7f2c54a15e724a3eb789794ebef31b50899e5a457",
+  "observed_counts_complete": true,
+  "decode_diagnostics": {
+    "alice": {
+      "setting_encoding": "onehot_bitflag_low2bits",
+      "raw_unique": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "bob": {
+      "setting_encoding": "onehot_bitflag_low2bits",
+      "raw_unique": [
+        1,
+        2
+      ]
+    },
+    "alice_invalid_settings": 2,
+    "bob_invalid_settings": 0,
+    "window_mask_uint16": 248
+  }
+}

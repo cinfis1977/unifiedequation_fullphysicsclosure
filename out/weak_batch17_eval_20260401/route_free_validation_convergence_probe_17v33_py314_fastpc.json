@@ -1,0 +1,794 @@
+{
+  "current_label": "route-free validation convergence probe, diagnostic-only",
+  "full_physics_closure": false,
+  "benchmark_result": "validation_proxy_only",
+  "benchmark_relevance": "validation/falsification only",
+  "closure_gate_pass": true,
+  "legacy_free_model_path": true,
+  "uses_legacy_weak_runner": false,
+  "canonical_entrypoint": "weak_route_free_active_theorem_path_v1.propagate_intrinsic_route_free_energy_frame_runtime",
+  "diagnostic_only": true,
+  "data_limitations": [
+    "NOvA pack is a local public-release-derived JSON proxy, not a full official likelihood",
+    "MINOS hybrid pack includes provisional sibling channels; only MINOS_dis_FHC is explicit/current",
+    "T2K pack is a non-official digitized approximate pack",
+    "All count comparisons use representative-energy signal-only scaling, not full binned likelihoods",
+    "The default 33-point grid is a numerical-stability grid, not a fitted physics parameter"
+  ],
+  "settings": {
+    "reference_json": "out\\weak_batch17_eval_20260401\\route_free_broad_validation_adapter_py314_fastpc.json",
+    "reference_points": 33,
+    "probe_points": 17,
+    "mu_w": 0.0025,
+    "x0": [
+      0.08,
+      -0.03,
+      0.4,
+      -0.2,
+      0.92
+    ]
+  },
+  "reference_combined_proxy": {
+    "count_dchi2_by_pack": {
+      "NOvA": -0.00011852165220838096,
+      "MINOS": -0.00034628682737913863,
+      "T2K": 0.007327815843904517
+    },
+    "appearance_count_dchi2_by_pack": {
+      "NOvA": -0.00018404932827320586,
+      "MINOS": -0.0006964191495795191,
+      "T2K": 0.007640698343145402
+    },
+    "disappearance_count_dchi2_by_pack": {
+      "NOvA": 6.55276760648249e-05,
+      "MINOS": 0.0003501323222003805,
+      "T2K": -0.0003128824992408852
+    },
+    "total_count_dchi2": 0.0068630073643169975,
+    "t2k_penalty_improvement": -0.001801899694264697,
+    "combined_count_plus_t2k_penalty_improvement": 0.0050611076700523006,
+    "route_free_better_than_sm_proxy": true
+  },
+  "probe_combined_proxy": {
+    "count_dchi2_by_pack": {
+      "NOvA": -0.00011933182308232482,
+      "MINOS": -0.00035206451718661214,
+      "T2K": 0.0074051070817446885
+    },
+    "appearance_count_dchi2_by_pack": {
+      "NOvA": -0.0001849787079184484,
+      "MINOS": -0.000702965576571124,
+      "T2K": 0.007718823724584212
+    },
+    "disappearance_count_dchi2_by_pack": {
+      "NOvA": 6.564688483612358e-05,
+      "MINOS": 0.0003509010593845119,
+      "T2K": -0.0003137166428395233
+    },
+    "total_count_dchi2": 0.0069337107414757515,
+    "t2k_penalty_improvement": -0.001801899694264697,
+    "combined_count_plus_t2k_penalty_improvement": 0.0051318110472110545,
+    "route_free_better_than_sm_proxy": true
+  },
+  "combined_proxy_delta_probe_minus_reference": {
+    "total_count_dchi2": 7.070337715875397e-05,
+    "combined_count_plus_t2k_penalty_improvement": 7.070337715875397e-05
+  },
+  "probability_delta_summary": {
+    "max_absolute_probability_delta": 3.899455654904349e-08,
+    "max_relative_probability_delta_vs_reference": 1.3145101554771533e-06
+  },
+  "probability_deltas_by_pack": {
+    "NOvA": {
+      "NOvA_app_FHC": {
+        "channel_type": "appearance",
+        "reference_probability": 0.0007128277012063026,
+        "probe_probability": 0.0007128278232116483,
+        "absolute_probability_delta": 1.2200534571342458e-10,
+        "relative_probability_delta_vs_reference": 1.7115685250020114e-07
+      },
+      "NOvA_app_RHC": {
+        "channel_type": "appearance",
+        "reference_probability": 0.0006125923330475052,
+        "probe_probability": 0.0006125924426015122,
+        "absolute_probability_delta": 1.0955400703369783e-10,
+        "relative_probability_delta_vs_reference": 1.7883672570417587e-07
+      },
+      "NOvA_dis_FHC": {
+        "channel_type": "disappearance",
+        "reference_probability": 0.7676347406304171,
+        "probe_probability": 0.7676347327097262,
+        "absolute_probability_delta": 7.92069099198045e-09,
+        "relative_probability_delta_vs_reference": 1.0318307096778362e-08
+      },
+      "NOvA_dis_RHC": {
+        "channel_type": "disappearance",
+        "reference_probability": 0.7949579919319887,
+        "probe_probability": 0.794957984422028,
+        "absolute_probability_delta": 7.5099606533513e-09,
+        "relative_probability_delta_vs_reference": 9.446990570029771e-09
+      }
+    },
+    "MINOS": {
+      "MINOS_dis_FHC": {
+        "channel_type": "disappearance",
+        "reference_probability": 0.9310816938208429,
+        "probe_probability": 0.9310816892418042,
+        "absolute_probability_delta": 4.579038703766969e-09,
+        "relative_probability_delta_vs_reference": 4.917977374226046e-09
+      },
+      "MINOS_app_FHC": {
+        "channel_type": "appearance",
+        "reference_probability": 0.003591614278191891,
+        "probe_probability": 0.0035916155121324864,
+        "absolute_probability_delta": 1.2339405955352767e-09,
+        "relative_probability_delta_vs_reference": 3.435615575502371e-07
+      },
+      "MINOS_app_RHC": {
+        "channel_type": "appearance",
+        "reference_probability": 0.003153803768613609,
+        "probe_probability": 0.0031538049695232087,
+        "absolute_probability_delta": 1.2009095996280694e-09,
+        "relative_probability_delta_vs_reference": 3.807813319203373e-07
+      },
+      "MINOS_dis_RHC": {
+        "channel_type": "disappearance",
+        "reference_probability": 0.9703565368211654,
+        "probe_probability": 0.9703565347297783,
+        "absolute_probability_delta": 2.091387063529737e-09,
+        "relative_probability_delta_vs_reference": 2.155276936022924e-09
+      }
+    },
+    "T2K": {
+      "T2K_app_FHC": {
+        "channel_type": "appearance",
+        "reference_probability": 0.0445516682752534,
+        "probe_probability": 0.04455170726980995,
+        "absolute_probability_delta": 3.899455654904349e-08,
+        "relative_probability_delta_vs_reference": 8.752659116629163e-07
+      },
+      "T2K_app_RHC": {
+        "channel_type": "appearance",
+        "reference_probability": 0.024630091109479658,
+        "probe_probability": 0.02463012348598455,
+        "absolute_probability_delta": 3.2376504893738556e-08,
+        "relative_probability_delta_vs_reference": 1.3145101554771533e-06
+      },
+      "T2K_dis_FHC": {
+        "channel_type": "disappearance",
+        "reference_probability": 0.8047835170760903,
+        "probe_probability": 0.80478348649922,
+        "absolute_probability_delta": 3.057687025798117e-08,
+        "relative_probability_delta_vs_reference": 3.799390719267204e-08
+      },
+      "T2K_dis_RHC": {
+        "channel_type": "disappearance",
+        "reference_probability": 0.8653220749013822,
+        "probe_probability": 0.8653220511499193,
+        "absolute_probability_delta": 2.3751462907561915e-08,
+        "relative_probability_delta_vs_reference": 2.74481185635635e-08
+      }
+    }
+  },
+  "runtime_extrema_by_pack": {
+    "NOvA": {
+      "max_reduced_trace_error": 3.2085445411667024e-14,
+      "max_joint_trace_error": 3.197442310920451e-14,
+      "min_reduced_density_eig": -5.347235284714783e-15,
+      "min_joint_density_eig": -9.274023240821393e-15
+    },
+    "MINOS": {
+      "max_reduced_trace_error": 1.3211653993039363e-14,
+      "max_joint_trace_error": 1.3322676295501878e-14,
+      "min_reduced_density_eig": 0.0,
+      "min_joint_density_eig": -1.8537643339595733e-15
+    },
+    "T2K": {
+      "max_reduced_trace_error": 8.43769498715119e-15,
+      "max_joint_trace_error": 8.43769498715119e-15,
+      "min_reduced_density_eig": 0.0,
+      "min_joint_density_eig": -6.130076305807311e-16
+    }
+  },
+  "probe_packs": {
+    "NOvA": {
+      "pack_label": "NOvA",
+      "pack_path": "nova_channels_official_merged_v1.json",
+      "meta": {
+        "baseline_km": 810.0,
+        "matter_default": {
+          "density_gcm3": 2.8,
+          "Ye": 0.5
+        },
+        "source": "NOvA 2020 public data release (ROOT -> CSV -> JSON pack)"
+      },
+      "channel_count": 4,
+      "channels": {
+        "NOvA_app_FHC": {
+          "pack_label": "NOvA",
+          "channel_type": "appearance",
+          "is_antinu": false,
+          "baseline_km": 810.0,
+          "matter_density": 2.8,
+          "electron_fraction": 0.5,
+          "energy_gev": 10.598650326142815,
+          "p_sm": 0.0007128035346376297,
+          "p_route_free": 0.0007128278232116483,
+          "probability_ratio_route_free_over_sm": 1.0000340747104053,
+          "obs_total": 82.0,
+          "sm_signal_total_from_pack": 58.973676598437294,
+          "sm_background_total_from_pack": 26.832030556802373,
+          "sm_total_from_pack": 85.80570715523967,
+          "route_free_signal_proxy": 58.97568610938892,
+          "route_free_total_proxy": 85.80771666619128,
+          "chi2_sm_total_proxy": 0.17134537803094307,
+          "chi2_route_free_total_proxy": 0.17152367711959915,
+          "dchi2_total_proxy_sm_minus_route_free": -0.00017829908865607536,
+          "runtime_summary": {
+            "point_count": 17,
+            "L_start": 0.0,
+            "L_end": 810.0,
+            "max_reduced_trace_error": 3.2085445411667024e-14,
+            "max_joint_trace_error": 3.197442310920451e-14,
+            "max_hermiticity_error": 0.0,
+            "min_reduced_density_eig": -5.347235284714783e-15,
+            "min_joint_density_eig": -9.274023240821393e-15,
+            "target_probability_initial": 0.0,
+            "target_probability_final": 0.0007128278232116483,
+            "target_probability_min": 0.0,
+            "target_probability_max": 0.0007128278232116483,
+            "final_reduced_diag": [
+              0.0007128278232116483,
+              0.9860806965947804,
+              0.013206475581990148
+            ]
+          }
+        },
+        "NOvA_app_RHC": {
+          "pack_label": "NOvA",
+          "channel_type": "appearance",
+          "is_antinu": true,
+          "baseline_km": 810.0,
+          "matter_density": 2.8,
+          "electron_fraction": 0.5,
+          "energy_gev": 11.173943064873486,
+          "p_sm": 0.0006125705724895886,
+          "p_route_free": 0.0006125924426015122,
+          "probability_ratio_route_free_over_sm": 1.000035702191561,
+          "obs_total": 33.0,
+          "sm_signal_total_from_pack": 19.18050741668308,
+          "sm_background_total_from_pack": 13.980885182516984,
+          "sm_total_from_pack": 33.16139259920006,
+          "route_free_signal_proxy": 19.181192202833106,
+          "route_free_total_proxy": 33.16207738535009,
+          "chi2_sm_total_proxy": 0.0007867561940064771,
+          "chi2_route_free_total_proxy": 0.0007934358132688502,
+          "dchi2_total_proxy_sm_minus_route_free": -6.679619262373038e-06,
+          "runtime_summary": {
+            "point_count": 17,
+            "L_start": 0.0,
+            "L_end": 810.0,
+            "max_reduced_trace_error": 1.3988810110276972e-14,
+            "max_joint_trace_error": 1.3988810110276972e-14,
+            "max_hermiticity_error": 0.0,
+            "min_reduced_density_eig": -1.798070017577621e-15,
+            "min_joint_density_eig": -2.080737164957527e-15,
+            "target_probability_initial": 0.0,
+            "target_probability_final": 0.0006125924426015122,
+            "target_probability_min": 0.0,
+            "target_probability_max": 0.0006125924426015122,
+            "final_reduced_diag": [
+              0.0006125924426015122,
+              0.9874717014317945,
+              0.011915706125618031
+            ]
+          }
+        },
+        "NOvA_dis_FHC": {
+          "pack_label": "NOvA",
+          "channel_type": "disappearance",
+          "is_antinu": false,
+          "baseline_km": 810.0,
+          "matter_density": 2.8,
+          "electron_fraction": 0.5,
+          "energy_gev": 2.4912542337303796,
+          "p_sm": 0.767639095781226,
+          "p_route_free": 0.7676347327097262,
+          "probability_ratio_route_free_over_sm": 0.9999943162463665,
+          "obs_total": 211.0,
+          "sm_signal_total_from_pack": 214.09299230057678,
+          "sm_background_total_from_pack": 3.253663241581902,
+          "sm_total_from_pack": 217.3466555421587,
+          "route_free_signal_proxy": 214.09177544875388,
+          "route_free_total_proxy": 217.34543869033578,
+          "chi2_sm_total_proxy": 0.1871569190166813,
+          "chi2_route_free_total_proxy": 0.1870858599925569,
+          "dchi2_total_proxy_sm_minus_route_free": 7.105902412440912e-05,
+          "runtime_summary": {
+            "point_count": 17,
+            "L_start": 0.0,
+            "L_end": 810.0,
+            "max_reduced_trace_error": 2.4313884239290928e-14,
+            "max_joint_trace_error": 2.4313884239290928e-14,
+            "max_hermiticity_error": 0.0,
+            "min_reduced_density_eig": 0.0,
+            "min_joint_density_eig": -5.207370887717112e-16,
+            "target_probability_initial": 0.9999999999999999,
+            "target_probability_final": 0.7676347327097262,
+            "target_probability_min": 0.7676347327097262,
+            "target_probability_max": 0.9999999999999999,
+            "final_reduced_diag": [
+              0.01278332152716866,
+              0.7676347327097262,
+              0.21958194576309292
+            ]
+          }
+        },
+        "NOvA_dis_RHC": {
+          "pack_label": "NOvA",
+          "channel_type": "disappearance",
+          "is_antinu": true,
+          "baseline_km": 810.0,
+          "matter_density": 2.8,
+          "electron_fraction": 0.5,
+          "energy_gev": 2.6663957280242814,
+          "p_sm": 0.7949621427861271,
+          "p_route_free": 0.794957984422028,
+          "probability_ratio_route_free_over_sm": 0.9999947691042438,
+          "obs_total": 105.0,
+          "sm_signal_total_from_pack": 103.35780278599825,
+          "sm_background_total_from_pack": 1.119541059187214,
+          "sm_total_from_pack": 104.47734384518546,
+          "route_free_signal_proxy": 103.35726213210629,
+          "route_free_total_proxy": 104.4768031912935,
+          "chi2_sm_total_proxy": 0.0026102795577591653,
+          "chi2_route_free_total_proxy": 0.002615691697047451,
+          "dchi2_total_proxy_sm_minus_route_free": -5.412139288285545e-06,
+          "runtime_summary": {
+            "point_count": 17,
+            "L_start": 0.0,
+            "L_end": 810.0,
+            "max_reduced_trace_error": 2.5757174171303632e-14,
+            "max_joint_trace_error": 2.5757174171303632e-14,
+            "max_hermiticity_error": 0.0,
+            "min_reduced_density_eig": 0.0,
+            "min_joint_density_eig": -5.049901933617243e-16,
+            "target_probability_initial": 0.9999999999999999,
+            "target_probability_final": 0.794957984422028,
+            "target_probability_min": 0.794957984422028,
+            "target_probability_max": 0.9999999999999999,
+            "final_reduced_diag": [
+              0.009273954780234635,
+              0.794957984422028,
+              0.1957680607977147
+            ]
+          }
+        }
+      },
+      "totals": {
+        "all": {
+          "chi2_sm": 0.36189933279939,
+          "chi2_route_free": 0.36201866462247234,
+          "dchi2_sm_minus_route_free": -0.00011933182308232482,
+          "route_free_better_than_sm": false
+        },
+        "appearance": {
+          "chi2_sm": 0.17213213422494955,
+          "chi2_route_free": 0.172317112932868,
+          "dchi2_sm_minus_route_free": -0.0001849787079184484,
+          "route_free_better_than_sm": false
+        },
+        "disappearance": {
+          "chi2_sm": 0.18976719857444047,
+          "chi2_route_free": 0.18970155168960434,
+          "dchi2_sm_minus_route_free": 6.564688483612358e-05,
+          "route_free_better_than_sm": true
+        }
+      }
+    },
+    "MINOS": {
+      "pack_label": "MINOS",
+      "pack_path": "minos_channels_hybrid_v1.json",
+      "meta": {
+        "experiment": "MINOS+",
+        "baseline_km": 735.0,
+        "matter_density_g_cm3": 2.8,
+        "source": "hybrid(current explicit dis_FHC + provisional sibling app/RHC/dis_RHC)",
+        "closure_status": "hybrid_rate_pack"
+      },
+      "channel_count": 4,
+      "channels": {
+        "MINOS_dis_FHC": {
+          "pack_label": "MINOS",
+          "channel_type": "disappearance",
+          "is_antinu": false,
+          "baseline_km": 735.0,
+          "matter_density": 2.8,
+          "electron_fraction": 0.5,
+          "energy_gev": 4.281287396863387,
+          "p_sm": 0.9310837778559046,
+          "p_route_free": 0.9310816892418042,
+          "probability_ratio_route_free_over_sm": 0.9999977567925142,
+          "obs_total": 1527.0,
+          "sm_signal_total_from_pack": 1587.7,
+          "sm_background_total_from_pack": 11.4,
+          "sm_total_from_pack": 1599.1000000000001,
+          "route_free_signal_proxy": 1587.6964384594748,
+          "route_free_total_proxy": 1599.096438459475,
+          "chi2_sm_total_proxy": 3.30082474338289,
+          "chi2_route_free_total_proxy": 3.3005035864627814,
+          "dchi2_total_proxy_sm_minus_route_free": 0.0003211569201084785,
+          "runtime_summary": {
+            "point_count": 17,
+            "L_start": 0.0,
+            "L_end": 735.0,
+            "max_reduced_trace_error": 1.1324274851176597e-14,
+            "max_joint_trace_error": 1.1546319456101628e-14,
+            "max_hermiticity_error": 0.0,
+            "min_reduced_density_eig": 0.0,
+            "min_joint_density_eig": -3.2268899896780435e-16,
+            "target_probability_initial": 0.9999999999999999,
+            "target_probability_final": 0.9310816892418042,
+            "target_probability_min": 0.9310816892418042,
+            "target_probability_max": 0.9999999999999999,
+            "final_reduced_diag": [
+              0.0036278607597282136,
+              0.9310816892418042,
+              0.065290449998472
+            ]
+          }
+        },
+        "MINOS_app_FHC": {
+          "pack_label": "MINOS",
+          "channel_type": "appearance",
+          "is_antinu": false,
+          "baseline_km": 735.0,
+          "matter_density": 2.8,
+          "electron_fraction": 0.5,
+          "energy_gev": 4.302816901408452,
+          "p_sm": 0.0035914831006423073,
+          "p_route_free": 0.0035916155121324864,
+          "probability_ratio_route_free_over_sm": 1.000036868192462,
+          "obs_total": 80.0,
+          "sm_signal_total_from_pack": 85.19999999999999,
+          "sm_background_total_from_pack": 0.0,
+          "sm_total_from_pack": 85.19999999999999,
+          "route_free_signal_proxy": 85.20314116999776,
+          "route_free_total_proxy": 85.20314116999776,
+          "chi2_sm_total_proxy": 0.32403213417784826,
+          "chi2_route_free_total_proxy": 0.3244156721178708,
+          "dchi2_total_proxy_sm_minus_route_free": -0.00038353794002254915,
+          "runtime_summary": {
+            "point_count": 17,
+            "L_start": 0.0,
+            "L_end": 735.0,
+            "max_reduced_trace_error": 1.3211653993039363e-14,
+            "max_joint_trace_error": 1.3322676295501878e-14,
+            "max_hermiticity_error": 0.0,
+            "min_reduced_density_eig": 0.0,
+            "min_joint_density_eig": -1.8537643339595733e-15,
+            "target_probability_initial": 0.0,
+            "target_probability_final": 0.0035916155121324864,
+            "target_probability_min": 0.0,
+            "target_probability_max": 0.0035916155121324864,
+            "final_reduced_diag": [
+              0.0035916155121324864,
+              0.9317553977489194,
+              0.06465298673893542
+            ]
+          }
+        },
+        "MINOS_app_RHC": {
+          "pack_label": "MINOS",
+          "channel_type": "appearance",
+          "is_antinu": true,
+          "baseline_km": 735.0,
+          "matter_density": 2.8,
+          "electron_fraction": 0.5,
+          "energy_gev": 4.360433604336044,
+          "p_sm": 0.0031536758417348675,
+          "p_route_free": 0.0031538049695232087,
+          "probability_ratio_route_free_over_sm": 1.0000409451683754,
+          "obs_total": 33.0,
+          "sm_signal_total_from_pack": 36.9,
+          "sm_background_total_from_pack": 0.0,
+          "sm_total_from_pack": 36.9,
+          "route_free_signal_proxy": 36.90151087671305,
+          "route_free_total_proxy": 36.90151087671305,
+          "chi2_sm_total_proxy": 0.42753668771991205,
+          "chi2_route_free_total_proxy": 0.4278561153564606,
+          "dchi2_total_proxy_sm_minus_route_free": -0.00031942763654857487,
+          "runtime_summary": {
+            "point_count": 17,
+            "L_start": 0.0,
+            "L_end": 735.0,
+            "max_reduced_trace_error": 1.0547118733938987e-14,
+            "max_joint_trace_error": 1.0547118733938987e-14,
+            "max_hermiticity_error": 0.0,
+            "min_reduced_density_eig": 0.0,
+            "min_joint_density_eig": -7.539026825874285e-16,
+            "target_probability_initial": 0.0,
+            "target_probability_final": 0.0031538049695232087,
+            "target_probability_min": 0.0,
+            "target_probability_max": 0.0031538049695232087,
+            "final_reduced_diag": [
+              0.0031538049695232087,
+              0.9335116507237786,
+              0.06333454430669927
+            ]
+          }
+        },
+        "MINOS_dis_RHC": {
+          "pack_label": "MINOS",
+          "channel_type": "disappearance",
+          "is_antinu": true,
+          "baseline_km": 735.0,
+          "matter_density": 2.8,
+          "electron_fraction": 0.5,
+          "energy_gev": 6.572503671071953,
+          "p_sm": 0.9703574968325706,
+          "p_route_free": 0.9703565347297783,
+          "probability_ratio_route_free_over_sm": 0.9999990085068695,
+          "obs_total": 666.0,
+          "sm_signal_total_from_pack": 681.0,
+          "sm_background_total_from_pack": 0.0,
+          "sm_total_from_pack": 681.0,
+          "route_free_signal_proxy": 680.9993247931782,
+          "route_free_total_proxy": 680.9993247931782,
+          "chi2_sm_total_proxy": 0.3328493686479277,
+          "chi2_route_free_total_proxy": 0.33281962450865166,
+          "dchi2_total_proxy_sm_minus_route_free": 2.9744139276033366e-05,
+          "runtime_summary": {
+            "point_count": 17,
+            "L_start": 0.0,
+            "L_end": 735.0,
+            "max_reduced_trace_error": 3.774758283725532e-15,
+            "max_joint_trace_error": 3.552713678800501e-15,
+            "max_hermiticity_error": 0.0,
+            "min_reduced_density_eig": 0.0,
+            "min_joint_density_eig": -5.314446696785346e-16,
+            "target_probability_initial": 0.9999999999999999,
+            "target_probability_final": 0.9703565347297783,
+            "target_probability_min": 0.9703565347297783,
+            "target_probability_max": 0.9999999999999999,
+            "final_reduced_diag": [
+              0.0014321777045025242,
+              0.9703565347297783,
+              0.02821128756571991
+            ]
+          }
+        }
+      },
+      "totals": {
+        "all": {
+          "chi2_sm": 4.385242933928578,
+          "chi2_route_free": 4.3855949984457645,
+          "dchi2_sm_minus_route_free": -0.00035206451718661214,
+          "route_free_better_than_sm": false
+        },
+        "appearance": {
+          "chi2_sm": 0.7515688218977603,
+          "chi2_route_free": 0.7522717874743314,
+          "dchi2_sm_minus_route_free": -0.000702965576571124,
+          "route_free_better_than_sm": false
+        },
+        "disappearance": {
+          "chi2_sm": 3.6336741120308176,
+          "chi2_route_free": 3.633323210971433,
+          "dchi2_sm_minus_route_free": 0.0003509010593845119,
+          "route_free_better_than_sm": true
+        }
+      }
+    },
+    "T2K": {
+      "pack_label": "T2K",
+      "pack_path": "t2k_channels_real_approx.json",
+      "meta": {
+        "experiment": "T2K",
+        "baseline_km": 295.0,
+        "matter_density_g_cm3": 2.6,
+        "source": "Digitized (approx) from Fig. 17 in s10052-023-11819-x.pdf (Eur. Phys. J. C 83:782, 2023).",
+        "note": "NON-OFFICIAL approx pack created by pixel-digitizing inset projections (data + best-fit). Intended ONLY for rough debugging; NOT for claims/falsification.",
+        "created_at": "2026-02-06T16:14:34.681072Z",
+        "digitization": {
+          "method": "pixel-digitize",
+          "insets": {
+            "dis_FHC": "insetA_raw.png (v-mode 1R\u03bc, reconstructed \u03bd-energy [GeV])",
+            "app_FHC": "insetB_raw.png (v-mode 1Re, lepton momentum [MeV/c] mapped to GeV by /1000)",
+            "dis_RHC": "insetD_mu_raw2.png (v\u0304-mode 1R\u03bc, reconstructed \u03bd-energy [GeV])",
+            "app_RHC": "insetE_raw.png (v\u0304-mode 1Re, lepton momentum [MeV/c] mapped to GeV by /1000)"
+          },
+          "binning": "Uniform 18 bins per sample across the visible x-range (0\u20133 GeV for dis; 0\u20131.2 GeV for app (from 0\u20131200 MeV/c)).",
+          "assumptions": [
+            "N_sig_sm taken as digitized 'Best fit' red curve; N_bkg_sm=0 (no sig/bkg decomposition available in figure).",
+            "Appearance x-axis is lepton momentum; treated as E proxy after conversion to GeV (approx).",
+            "Observed counts obtained by digitizing black crosses; rounded to nearest integer."
+          ]
+        }
+      },
+      "channel_count": 4,
+      "channels": {
+        "T2K_app_FHC": {
+          "pack_label": "T2K",
+          "channel_type": "appearance",
+          "is_antinu": false,
+          "baseline_km": 295.0,
+          "matter_density": 2.6,
+          "electron_fraction": 0.5,
+          "energy_gev": 0.4326550387596899,
+          "p_sm": 0.04454783230624657,
+          "p_route_free": 0.04455170726980995,
+          "probability_ratio_route_free_over_sm": 1.0000869843348772,
+          "obs_total": 181.0,
+          "sm_signal_total_from_pack": 151.76470588235293,
+          "sm_background_total_from_pack": 0.0,
+          "sm_total_from_pack": 151.76470588235293,
+          "route_free_signal_proxy": 151.77790703435193,
+          "route_free_total_proxy": 151.77790703435193,
+          "chi2_sm_total_proxy": 5.3013942258150095,
+          "chi2_route_free_total_proxy": 5.296309570003757,
+          "dchi2_total_proxy_sm_minus_route_free": 0.005084655811252503,
+          "runtime_summary": {
+            "point_count": 17,
+            "L_start": 0.0,
+            "L_end": 295.0,
+            "max_reduced_trace_error": 4.884981308350689e-15,
+            "max_joint_trace_error": 4.9960036108132044e-15,
+            "max_hermiticity_error": 0.0,
+            "min_reduced_density_eig": 0.0,
+            "min_joint_density_eig": -6.130076305807311e-16,
+            "target_probability_initial": 0.0,
+            "target_probability_final": 0.04455170726980995,
+            "target_probability_min": 0.0,
+            "target_probability_max": 0.04455170726980995,
+            "final_reduced_diag": [
+              0.04455170726980995,
+              0.24501331986801825,
+              0.7104349728621732
+            ]
+          }
+        },
+        "T2K_app_RHC": {
+          "pack_label": "T2K",
+          "channel_type": "appearance",
+          "is_antinu": true,
+          "baseline_km": 295.0,
+          "matter_density": 2.6,
+          "electron_fraction": 0.5,
+          "energy_gev": 0.522353714661407,
+          "p_sm": 0.024626962466631312,
+          "p_route_free": 0.02463012348598455,
+          "probability_ratio_route_free_over_sm": 1.0001283560389358,
+          "obs_total": 55.0,
+          "sm_signal_total_from_pack": 44.73529411764706,
+          "sm_background_total_from_pack": 0.0,
+          "sm_total_from_pack": 44.73529411764706,
+          "route_free_signal_proxy": 44.741036162800626,
+          "route_free_total_proxy": 44.741036162800626,
+          "chi2_sm_total_proxy": 2.1933341701214566,
+          "chi2_route_free_total_proxy": 2.190700002208125,
+          "dchi2_total_proxy_sm_minus_route_free": 0.0026341679133317086,
+          "runtime_summary": {
+            "point_count": 17,
+            "L_start": 0.0,
+            "L_end": 295.0,
+            "max_reduced_trace_error": 4.440892098500626e-15,
+            "max_joint_trace_error": 4.440892098500626e-15,
+            "max_hermiticity_error": 0.0,
+            "min_reduced_density_eig": 0.0,
+            "min_joint_density_eig": -5.444594987406002e-16,
+            "target_probability_initial": 0.0,
+            "target_probability_final": 0.02463012348598455,
+            "target_probability_min": 0.0,
+            "target_probability_max": 0.02463012348598455,
+            "final_reduced_diag": [
+              0.02463012348598455,
+              0.41296733449786904,
+              0.5624025420161495
+            ]
+          }
+        },
+        "T2K_dis_FHC": {
+          "pack_label": "T2K",
+          "channel_type": "disappearance",
+          "is_antinu": false,
+          "baseline_km": 295.0,
+          "matter_density": 2.6,
+          "electron_fraction": 0.5,
+          "energy_gev": 0.9972698907956318,
+          "p_sm": 0.804795182843955,
+          "p_route_free": 0.80478348649922,
+          "probability_ratio_route_free_over_sm": 0.9999854666814808,
+          "obs_total": 136.0,
+          "sm_signal_total_from_pack": 117.83088235294117,
+          "sm_background_total_from_pack": 0.0,
+          "sm_total_from_pack": 117.83088235294117,
+          "route_free_signal_proxy": 117.82916987919654,
+          "route_free_total_proxy": 117.82916987919654,
+          "chi2_sm_total_proxy": 2.667785899721814,
+          "chi2_route_free_total_proxy": 2.668314043595572,
+          "dchi2_total_proxy_sm_minus_route_free": -0.0005281438737583244,
+          "runtime_summary": {
+            "point_count": 17,
+            "L_start": 0.0,
+            "L_end": 295.0,
+            "max_reduced_trace_error": 4.218847493575595e-15,
+            "max_joint_trace_error": 4.218847493575595e-15,
+            "max_hermiticity_error": 0.0,
+            "min_reduced_density_eig": 0.0,
+            "min_joint_density_eig": -5.631577738248452e-16,
+            "target_probability_initial": 0.9999999999999999,
+            "target_probability_final": 0.80478348649922,
+            "target_probability_min": 0.80478348649922,
+            "target_probability_max": 0.9999999999999999,
+            "final_reduced_diag": [
+              0.010553932794403023,
+              0.80478348649922,
+              0.18466258070638056
+            ]
+          }
+        },
+        "T2K_dis_RHC": {
+          "pack_label": "T2K",
+          "channel_type": "disappearance",
+          "is_antinu": true,
+          "baseline_km": 295.0,
+          "matter_density": 2.6,
+          "electron_fraction": 0.5,
+          "energy_gev": 1.2146350639578634,
+          "p_sm": 0.8653313681405356,
+          "p_route_free": 0.8653220511499193,
+          "probability_ratio_route_free_over_sm": 0.9999892330372395,
+          "obs_total": 46.0,
+          "sm_signal_total_from_pack": 55.9578947368421,
+          "sm_background_total_from_pack": 0.0,
+          "sm_total_from_pack": 55.9578947368421,
+          "route_free_signal_proxy": 55.95729224027331,
+          "route_free_total_proxy": 55.95729224027331,
+          "chi2_sm_total_proxy": 1.887641353282202,
+          "chi2_route_free_total_proxy": 1.8874269260512833,
+          "dchi2_total_proxy_sm_minus_route_free": 0.00021442723091880111,
+          "runtime_summary": {
+            "point_count": 17,
+            "L_start": 0.0,
+            "L_end": 295.0,
+            "max_reduced_trace_error": 8.43769498715119e-15,
+            "max_joint_trace_error": 8.43769498715119e-15,
+            "max_hermiticity_error": 0.0,
+            "min_reduced_density_eig": 0.0,
+            "min_joint_density_eig": -3.9748985633722736e-16,
+            "target_probability_initial": 0.9999999999999999,
+            "target_probability_final": 0.8653220511499193,
+            "target_probability_min": 0.8653220511499193,
+            "target_probability_max": 0.9999999999999999,
+            "final_reduced_diag": [
+              0.006284163104918409,
+              0.8653220511499193,
+              0.12839378574516985
+            ]
+          }
+        }
+      },
+      "totals": {
+        "all": {
+          "chi2_sm": 12.050155648940482,
+          "chi2_route_free": 12.042750541858737,
+          "dchi2_sm_minus_route_free": 0.0074051070817446885,
+          "route_free_better_than_sm": true
+        },
+        "appearance": {
+          "chi2_sm": 7.494728395936466,
+          "chi2_route_free": 7.487009572211882,
+          "dchi2_sm_minus_route_free": 0.007718823724584212,
+          "route_free_better_than_sm": true
+        },
+        "disappearance": {
+          "chi2_sm": 4.555427253004016,
+          "chi2_route_free": 4.555740969646855,
+          "dchi2_sm_minus_route_free": -0.0003137166428395233,
+          "route_free_better_than_sm": false
+        }
+      }
+    }
+  }
+}

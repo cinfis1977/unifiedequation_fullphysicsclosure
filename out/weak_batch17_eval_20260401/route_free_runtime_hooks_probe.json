@@ -1,0 +1,36 @@
+{
+  "h_geo": {
+    "shape": [
+      3,
+      3
+    ],
+    "hermiticity_error": 0.0,
+    "trace_abs": 1.6543612251060553e-24,
+    "norm": 1.5011912851652947e-08
+  },
+  "memory": {
+    "gamma_shape": [
+      2,
+      2
+    ],
+    "weights_shape": [
+      8,
+      2,
+      2
+    ],
+    "op_count": 2,
+    "gamma_hermiticity_error": 0.0,
+    "weights_norm": 0.0,
+    "op_norms": [
+      1.0,
+      1.0
+    ]
+  },
+  "connection": {
+    "shape": [
+      3,
+      3
+    ],
+    "norm": 0.0
+  }
+}

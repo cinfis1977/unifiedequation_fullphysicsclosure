@@ -1,0 +1,74 @@
+{
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "operator_count": 2,
+    "port_shapes": {
+      "input_modes": [
+        10,
+        2
+      ],
+      "output_modes": [
+        2,
+        10
+      ]
+    },
+    "passive_adjoint_test": {
+      "input_norm": 0.565123670680154,
+      "output_norm": 0.00038114970870833557,
+      "mismatch_norm": 0.5651237992140408,
+      "relative_mismatch": 1482.681965386169
+    },
+    "best_left_mixing": {
+      "S_shape": [
+        2,
+        2
+      ],
+      "S_norm": 3.397059534702394e-19,
+      "S_contraction_defect": 0.0,
+      "residual_norm": 0.00038114970870833557,
+      "relative_residual": 1.0
+    },
+    "kernel_positive_definiteness": {
+      "block_toeplitz_lag9_min_eig": -1.193258338969608e-05,
+      "lag0_min_eig": 1.0606551502986964e-07
+    }
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "operator_count": 4,
+    "port_shapes": {
+      "input_modes": [
+        10,
+        4
+      ],
+      "output_modes": [
+        4,
+        10
+      ]
+    },
+    "passive_adjoint_test": {
+      "input_norm": 0.6292425993118113,
+      "output_norm": 0.0004278422589723251,
+      "mismatch_norm": 0.6292427447636431,
+      "relative_mismatch": 1470.7353740022804
+    },
+    "best_left_mixing": {
+      "S_shape": [
+        4,
+        4
+      ],
+      "S_norm": 2.0386771868158282e-16,
+      "S_contraction_defect": 0.0,
+      "residual_norm": 0.0004278422589723251,
+      "relative_residual": 1.0
+    },
+    "kernel_positive_definiteness": {
+      "block_toeplitz_lag9_min_eig": -1.2157595871053114e-05,
+      "lag0_min_eig": 1.3902007571926815e-10
+    }
+  }
+}

@@ -15,6 +15,7 @@ import os
 import re
 import subprocess
 import sys
+import math
 from pathlib import Path
 from typing import List, Tuple, Optional
 
@@ -89,6 +90,22 @@ def run_t2k_penalty(penalty_cli: Path, profiles: Path, hierarchy: str, rc: str,
         raise RuntimeError(f"t2k_penalty_cli failed (code {cp.returncode}). Output tail:\n{tail}")
     return _parse_penalty(cp.stdout)
 
+def _resolve_dcp_radians(dcp_rad: Optional[float], dcp_deg: Optional[float]) -> float:
+    if dcp_deg is not None:
+        return float(math.radians(float(dcp_deg)))
+    if dcp_rad is None:
+        raise RuntimeError("Either --dcp or --dcp_deg must be provided.")
+    val = float(dcp_rad)
+    if abs(val) > (2.0 * math.pi + 1.0e-6):
+        # Backward-compatible guard for accidental degree input passed to --dcp.
+        # Keep this explicit in stdout/stderr rather than silently accepting it.
+        print(
+            f"WARNING: --dcp={val:.6f} exceeds 2pi; interpreting it as degrees and converting to radians.",
+            file=sys.stderr,
+        )
+        return float(math.radians(val))
+    return val
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="Compute (dchi2_NOvA + dchi2_MINOS) - T2K_penalty in one shot.")
     ap.add_argument("--runner", required=True, help="Path to nova_mastereq_forward_kernel_BREATH_THREAD_v2.py (or compatible).")
@@ -103,7 +120,8 @@ def main() -> int:
     ap.add_argument("--rc", default="wRC", choices=["wRC","woRC"])
     ap.add_argument("--s2th23", type=float, required=True)
     ap.add_argument("--dm2", type=float, required=True)
-    ap.add_argument("--dcp", type=float, required=True)
+    ap.add_argument("--dcp", type=float, default=None, help="delta_CP in radians")
+    ap.add_argument("--dcp_deg", type=float, default=None, help="delta_CP in degrees")
 
     args = ap.parse_args()
 
@@ -150,7 +168,8 @@ def main() -> int:
     dchi2_minos = run_pack(runner, pack_minos, args.null_device, runner_args)
 
     # Penalty
-    pen = run_t2k_penalty(penalty_cli, profiles, args.hierarchy, args.rc, args.s2th23, args.dm2, args.dcp)
+    dcp_rad = _resolve_dcp_radians(args.dcp, args.dcp_deg)
+    pen = run_t2k_penalty(penalty_cli, profiles, args.hierarchy, args.rc, args.s2th23, args.dm2, dcp_rad)
 
     total = (dchi2_nova + dchi2_minos) - pen
 
@@ -159,6 +178,7 @@ def main() -> int:
     print("============================================================")
     print(f"dchi2_NOvA   = {dchi2_nova:.6f}")
     print(f"dchi2_MINOS  = {dchi2_minos:.6f}")
+    print(f"dcp_rad      = {dcp_rad:.6f}")
     print(f"T2K penalty= {pen:.6f}")
     print("------------------------------------------------------------")
     print(f"TOTAL SCORE= {total:.6f}")

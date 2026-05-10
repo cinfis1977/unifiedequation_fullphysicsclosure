@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "profile": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\weak_observable_profile_from_pack_v2.json",
+    "scorer": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\score_nova_minos_t2k_penalty.py",
+    "runner": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\weak_closure_native_pack_runner_v2.py",
+    "pack_nova": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\nova_channels_bootstrap_rate_kernel_v1.json",
+    "pack_minos": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\minos_channels_explicit_noosc_v1.json",
+    "t2k_penalty_cli": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\t2k_penalty_cli.py",
+    "t2k_profiles": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\t2k_release_extract\\t2k_frequentist_profiles.json",
+    "hierarchy": "NH",
+    "rc": "wRC",
+    "s2th23": 0.55,
+    "dm2": 0.0025,
+    "dcp": -1.5,
+    "steps": 120,
+    "true_energy_substeps": 3
+  },
+  "results": [
+    {
+      "variant": "baseline",
+      "dchi2_nova": 2.467,
+      "dchi2_minos": 165.442,
+      "t2k_penalty": 0.392623,
+      "total_score": 167.516377,
+      "delta_total_vs_baseline": 0.0
+    },
+    {
+      "variant": "no_lambda",
+      "dchi2_nova": 2.473,
+      "dchi2_minos": 186.292,
+      "t2k_penalty": 0.392623,
+      "total_score": 188.372377,
+      "delta_total_vs_baseline": 20.855999999999995
+    },
+    {
+      "variant": "no_omega",
+      "dchi2_nova": 2.42,
+      "dchi2_minos": 166.678,
+      "t2k_penalty": 0.392623,
+      "total_score": 168.705377,
+      "delta_total_vs_baseline": 1.188999999999993
+    },
+    {
+      "variant": "no_gate",
+      "dchi2_nova": 0.64,
+      "dchi2_minos": -35.632,
+      "t2k_penalty": 0.392623,
+      "total_score": -35.384623,
+      "delta_total_vs_baseline": -202.901
+    },
+    {
+      "variant": "no_cpodd",
+      "dchi2_nova": 2.42,
+      "dchi2_minos": 166.787,
+      "t2k_penalty": 0.392623,
+      "total_score": 168.814377,
+      "delta_total_vs_baseline": 1.2980000000000018
+    },
+    {
+      "variant": "all_off",
+      "dchi2_nova": 0.0,
+      "dchi2_minos": 0.0,
+      "t2k_penalty": 0.392623,
+      "total_score": -0.392623,
+      "delta_total_vs_baseline": -167.909
+    }
+  ]
+}

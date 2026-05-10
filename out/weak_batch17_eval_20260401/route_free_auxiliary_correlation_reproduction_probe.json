@@ -1,0 +1,44 @@
+{
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "operator_count": 2,
+    "summary": {
+      "covariance_trace": 209990.22323572857,
+      "covariance_min_eig": 18734.896886634528,
+      "target_history_norm": 0.0018680888887865111,
+      "direct_unscaled_relative_residual": 0.9999952378735324,
+      "direct_scaled_relative_residual": 2.693742396506499e-15,
+      "regression_unscaled_relative_residual": 0.9999952378735324,
+      "regression_scaled_relative_residual": 3.342880479606981e-15,
+      "direct_regression_scaled_relative_residual": 1.8787181457247248e-15,
+      "target_lag0_norm": 0.0006252012234603684,
+      "direct_unscaled_lag0_norm": 2.9772872937924224e-09,
+      "direct_scaled_lag0_norm": 0.0006252012234603688,
+      "regression_unscaled_lag0_norm": 2.977287293792422e-09,
+      "regression_scaled_lag0_norm": 0.0006252012234603688
+    }
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "operator_count": 4,
+    "summary": {
+      "covariance_trace": 209990.22323572857,
+      "covariance_min_eig": 18734.896886634528,
+      "target_history_norm": 0.0020150999950436115,
+      "direct_unscaled_relative_residual": 0.9999952378735324,
+      "direct_scaled_relative_residual": 3.4246552334985216e-15,
+      "regression_unscaled_relative_residual": 0.9999952378735324,
+      "regression_scaled_relative_residual": 3.9354499775202486e-15,
+      "direct_regression_scaled_relative_residual": 1.903103975480888e-15,
+      "target_lag0_norm": 0.0006744156024159143,
+      "direct_unscaled_lag0_norm": 3.2116523904012263e-09,
+      "direct_scaled_lag0_norm": 0.0006744156024159147,
+      "regression_unscaled_lag0_norm": 3.211652390401226e-09,
+      "regression_scaled_lag0_norm": 0.0006744156024159146
+    }
+  }
+}

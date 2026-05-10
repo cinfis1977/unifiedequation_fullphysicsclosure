@@ -1,0 +1,102 @@
+{
+  "appearance": [
+    {
+      "point_count": 17,
+      "dL": 0.125,
+      "original_all_differential_passive": true,
+      "original_differential_damping_min": -0.0,
+      "original_differential_damping_max": 0.01,
+      "original_frozen_damping_min": -0.0,
+      "contractive_all_differential_passive": false,
+      "contractive_differential_damping_min": -1601.6762440009811,
+      "contractive_differential_damping_max": 1585.6597141440084,
+      "contractive_frozen_damping_min": -1592.6013486412885
+    },
+    {
+      "point_count": 33,
+      "dL": 0.0625,
+      "original_all_differential_passive": true,
+      "original_differential_damping_min": -0.0,
+      "original_differential_damping_max": 0.01,
+      "original_frozen_damping_min": -0.0,
+      "contractive_all_differential_passive": false,
+      "contractive_differential_damping_min": -1601.6742640573395,
+      "contractive_differential_damping_max": 1585.6616551082316,
+      "contractive_frozen_damping_min": -1592.6013486411548
+    },
+    {
+      "point_count": 65,
+      "dL": 0.03125,
+      "original_all_differential_passive": true,
+      "original_differential_damping_min": -0.0,
+      "original_differential_damping_max": 0.01,
+      "original_frozen_damping_min": -0.0,
+      "contractive_all_differential_passive": false,
+      "contractive_differential_damping_min": -1601.6732741457242,
+      "contractive_differential_damping_max": 1585.6626255331332,
+      "contractive_frozen_damping_min": -1592.6013486412662
+    },
+    {
+      "point_count": 129,
+      "dL": 0.015625,
+      "original_all_differential_passive": true,
+      "original_differential_damping_min": -0.0,
+      "original_differential_damping_max": 0.01,
+      "original_frozen_damping_min": -0.0,
+      "contractive_all_differential_passive": false,
+      "contractive_differential_damping_min": -1601.6727792050588,
+      "contractive_differential_damping_max": 1585.6631107310557,
+      "contractive_frozen_damping_min": -1592.6013486412912
+    }
+  ],
+  "disappearance": [
+    {
+      "point_count": 17,
+      "dL": 0.125,
+      "original_all_differential_passive": true,
+      "original_differential_damping_min": -0.0,
+      "original_differential_damping_max": 0.01,
+      "original_frozen_damping_min": -0.0,
+      "contractive_all_differential_passive": false,
+      "contractive_differential_damping_min": -1601.6762440009811,
+      "contractive_differential_damping_max": 1585.6597141440084,
+      "contractive_frozen_damping_min": -1592.6013486412885
+    },
+    {
+      "point_count": 33,
+      "dL": 0.0625,
+      "original_all_differential_passive": true,
+      "original_differential_damping_min": -0.0,
+      "original_differential_damping_max": 0.01,
+      "original_frozen_damping_min": -0.0,
+      "contractive_all_differential_passive": false,
+      "contractive_differential_damping_min": -1601.6742640573395,
+      "contractive_differential_damping_max": 1585.6616551082316,
+      "contractive_frozen_damping_min": -1592.6013486411548
+    },
+    {
+      "point_count": 65,
+      "dL": 0.03125,
+      "original_all_differential_passive": true,
+      "original_differential_damping_min": -0.0,
+      "original_differential_damping_max": 0.01,
+      "original_frozen_damping_min": -0.0,
+      "contractive_all_differential_passive": false,
+      "contractive_differential_damping_min": -1601.6732741457242,
+      "contractive_differential_damping_max": 1585.6626255331332,
+      "contractive_frozen_damping_min": -1592.6013486412662
+    },
+    {
+      "point_count": 129,
+      "dL": 0.015625,
+      "original_all_differential_passive": true,
+      "original_differential_damping_min": -0.0,
+      "original_differential_damping_max": 0.01,
+      "original_frozen_damping_min": -0.0,
+      "contractive_all_differential_passive": false,
+      "contractive_differential_damping_min": -1601.6727792050588,
+      "contractive_differential_damping_max": 1585.6631107310557,
+      "contractive_frozen_damping_min": -1592.6013486412912
+    }
+  ]
+}

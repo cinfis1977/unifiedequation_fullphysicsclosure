@@ -1,0 +1,448 @@
+{
+  "mode": "P",
+  "J_model": -0.1643791260200324,
+  "S_model": -5.551115123125783e-17,
+  "E_ab": -0.6561950929411161,
+  "E_ab_prime": -0.6561950929411161,
+  "E_a_prime_b": -0.40420440953153725,
+  "E_a_prime_b_prime": 0.4042044095315372,
+  "layout": {
+    "ab": [
+      "a",
+      "b"
+    ],
+    "ab_prime": [
+      "a",
+      "b_prime"
+    ],
+    "a_prime_b": [
+      "a_prime",
+      "b"
+    ],
+    "a_prime_b_prime": [
+      "a_prime",
+      "b_prime"
+    ]
+  },
+  "source_observables": {
+    "O_s": 0.88,
+    "C_s": 0.84,
+    "M_s": 0.12,
+    "phi_s": 0.2,
+    "tau_s": 0.6,
+    "overlap_integral": 1.0,
+    "center_coords": [
+      0.0,
+      0.0
+    ],
+    "center_index": [
+      0,
+      0
+    ],
+    "local_weight_mass": 1.0,
+    "metadata": {
+      "provenance": "template_only",
+      "note": "placeholder instance observables, not real data"
+    }
+  },
+  "path_A": {
+    "side": "A",
+    "tau": 1.1,
+    "sigma": 0.12,
+    "omega": 0.3,
+    "b": 0.1,
+    "a": 0.08,
+    "c": 0.88,
+    "ell": 0.11,
+    "kappa": 0.14,
+    "length": 1.0,
+    "num_points": 3,
+    "end_coords": [
+      1.0,
+      0.0
+    ],
+    "end_index": [
+      2,
+      0
+    ],
+    "trace": {
+      "side": "A",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "indices": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "step_size": 0.5,
+      "total_length": 1.0,
+      "terminated_reason": "template_endpoint"
+    }
+  },
+  "path_B": {
+    "side": "B",
+    "tau": 0.95,
+    "sigma": 0.1,
+    "omega": 0.28,
+    "b": 0.09,
+    "a": 0.07,
+    "c": 0.9,
+    "ell": 0.1,
+    "kappa": 0.13,
+    "length": 1.0,
+    "num_points": 3,
+    "end_coords": [
+      -1.0,
+      0.0
+    ],
+    "end_index": [
+      0,
+      2
+    ],
+    "trace": {
+      "side": "B",
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -0.5,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0
+        ]
+      ],
+      "indices": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "step_size": 0.5,
+      "total_length": 1.0,
+      "terminated_reason": "template_endpoint"
+    }
+  },
+  "universal_constants": {
+    "d_B": 0.2,
+    "r_c": 0.6,
+    "gamma_A": 0.15,
+    "r_phi": 0.8,
+    "gamma_C": 0.18,
+    "lambda_L": 0.25,
+    "eps_dir": 1e-12,
+    "eps_den": 1e-12
+  },
+  "bell_bridge_constants": {
+    "beta_C": 0.7,
+    "r_M": 0.8,
+    "r_kappa": 0.6,
+    "r_LSigma": 0.3,
+    "r_pb": 0.2,
+    "eps": 1e-12
+  },
+  "hamiltonian_constants": {
+    "g_lock": 0.35,
+    "g_shear": 0.22,
+    "g_omega_bias": 1.0,
+    "g_branch_bias": 0.9,
+    "g_pair_phase": 0.5,
+    "g_pair_exchange": 1.0,
+    "g_same_exchange": 0.6,
+    "g_cross_kappa": 0.5,
+    "eps": 1e-12
+  },
+  "evolution": {
+    "t_final": 1.0,
+    "num_steps": 128,
+    "method": "rk4",
+    "renormalize_trace_each_step": true,
+    "enforce_hermiticity_each_step": true,
+    "eps": 1e-12
+  },
+  "source_coefficients": {
+    "A_s": 0.47007562047459134,
+    "chi_s": 0.20000000000000018,
+    "epsilon_s": 0.12,
+    "kappa_src": 0.7835820895522387,
+    "Delta_same": 0.036
+  },
+  "source_diagnostics": {
+    "pair_budget": 0.47007562047459134,
+    "vacuum_budget": 0.5299243795254087,
+    "odd_budget": 0.45315289813750603,
+    "same_budget": 0.016922722337085288,
+    "coherence_fraction": 0.7835820895522387,
+    "trace": 1.0,
+    "min_eigenvalue": -1.0408340855860843e-17,
+    "hermiticity_error": 0.0,
+    "opposite_sector_weight": 0.45315289813750603,
+    "same_sector_weight": 0.016922722337085284,
+    "vacuum_weight": 0.5299243795254087,
+    "reserved_pair_break_scale": 0.2,
+    "metadata": {
+      "basis": [
+        "00",
+        "0+",
+        "0-",
+        "+0",
+        "++",
+        "+-",
+        "-0",
+        "-+",
+        "--"
+      ],
+      "coeffs": {
+        "A_s": 0.47007562047459134,
+        "chi_s": 0.20000000000000018,
+        "epsilon_s": 0.12,
+        "kappa_src": 0.7835820895522387,
+        "Delta_same": 0.036
+      },
+      "pair_break_note": "r_pb is intentionally reserved for bell_dissipator_builder_v2.py"
+    }
+  },
+  "hamiltonian_diagnostics": {
+    "fro_H_src": 0.5090305770446258,
+    "fro_H_prop": 1.333788214072984,
+    "fro_H_lock": 0.47670731734470984,
+    "fro_H_shear": 0.1026954721494575,
+    "fro_H_total": 1.715347438654359,
+    "hermiticity_error": 0.0,
+    "spectral_radius": 1.2898445380832173,
+    "source_pair_weight": 0.47007562047459134,
+    "metadata": {
+      "basis": [
+        "00",
+        "0+",
+        "0-",
+        "+0",
+        "++",
+        "+-",
+        "-0",
+        "-+",
+        "--"
+      ],
+      "note": "No analyzer settings or detector inefficiency included here."
+    }
+  },
+  "dissipator_rates": {
+    "gamma_loss_A": 0.03,
+    "gamma_loss_B": 0.0255,
+    "gamma_dephase_A": 0.021599999999999998,
+    "gamma_dephase_B": 0.017999999999999995,
+    "gamma_odd": 0.04013999999999999,
+    "gamma_pair_break": 0.008027999999999997,
+    "c_lock_bar": 0.792,
+    "Xi_sh": 0.014999999999999993
+  },
+  "per_setting": {
+    "ab": {
+      "setting_A": "a",
+      "setting_B": "b",
+      "q_ab": 0.9559974818330998,
+      "delta_t": 0.15000000000000013,
+      "raw_Eab": -0.6561950929411161,
+      "gated_Eab": -0.6561950929411161,
+      "gated_probability_sum": 1.0,
+      "reclassification": {
+        "split_a": 0.6447558298416107,
+        "split_b": 0.3332429110749392,
+        "split_00": 0.022001259083450075,
+        "asymmetry_score": 0.3185207769027711,
+        "severity_score": 0.04400251816690015,
+        "loss_bias_A": 0.2,
+        "loss_bias_B": 0.16999999999999998
+      },
+      "raw_probabilities": {
+        "++": 0.023871579754737124,
+        "+-": 0.110653616104237,
+        "+0": 0.035080418594581955,
+        "-+": 0.13497958656383374,
+        "--": 0.027118729764839845,
+        "-0": 0.0408893299316785,
+        "0+": 0.041054663222167026,
+        "0-": 0.036598846930286845,
+        "00": 0.549753229133638
+      },
+      "gated_probabilities": {
+        "++": 0.022821170132906698,
+        "+-": 0.10578457835137713,
+        "+0": 0.03705303246967866,
+        "-+": 0.12904014485389798,
+        "--": 0.025925437365699223,
+        "-0": 0.04326626301011063,
+        "0+": 0.04556141061804942,
+        "0-": 0.04050756963821375,
+        "00": 0.5500403935600666
+      }
+    },
+    "ab_prime": {
+      "setting_A": "a",
+      "setting_B": "b_prime",
+      "q_ab": 0.9559974818330998,
+      "delta_t": 0.15000000000000013,
+      "raw_Eab": -0.6561950929411161,
+      "gated_Eab": -0.6561950929411161,
+      "gated_probability_sum": 1.0,
+      "reclassification": {
+        "split_a": 0.6447558298416107,
+        "split_b": 0.3332429110749392,
+        "split_00": 0.022001259083450075,
+        "asymmetry_score": 0.3185207769027711,
+        "severity_score": 0.04400251816690015,
+        "loss_bias_A": 0.2,
+        "loss_bias_B": 0.16999999999999998
+      },
+      "raw_probabilities": {
+        "++": 0.023871579754737124,
+        "+-": 0.110653616104237,
+        "+0": 0.035080418594581955,
+        "-+": 0.13497958656383374,
+        "--": 0.027118729764839845,
+        "-0": 0.0408893299316785,
+        "0+": 0.041054663222167026,
+        "0-": 0.036598846930286845,
+        "00": 0.549753229133638
+      },
+      "gated_probabilities": {
+        "++": 0.022821170132906698,
+        "+-": 0.10578457835137713,
+        "+0": 0.03705303246967866,
+        "-+": 0.12904014485389798,
+        "--": 0.025925437365699223,
+        "-0": 0.04326626301011063,
+        "0+": 0.04556141061804942,
+        "0-": 0.04050756963821375,
+        "00": 0.5500403935600666
+      }
+    },
+    "a_prime_b": {
+      "setting_A": "a_prime",
+      "setting_B": "b",
+      "q_ab": 0.9559974818330998,
+      "delta_t": 0.15000000000000013,
+      "raw_Eab": -0.40420440953153713,
+      "gated_Eab": -0.40420440953153725,
+      "gated_probability_sum": 1.0,
+      "reclassification": {
+        "split_a": 0.6447558298416107,
+        "split_b": 0.3332429110749392,
+        "split_00": 0.022001259083450075,
+        "asymmetry_score": 0.3185207769027711,
+        "severity_score": 0.04400251816690015,
+        "loss_bias_A": 0.2,
+        "loss_bias_B": 0.16999999999999998
+      },
+      "raw_probabilities": {
+        "++": 0.049451450260040726,
+        "+-": 0.09886030583378319,
+        "+0": 0.03798487426313024,
+        "-+": 0.10939971605853019,
+        "--": 0.03891204003529373,
+        "-0": 0.03798487426313024,
+        "0+": 0.04105466322216703,
+        "0-": 0.036598846930286845,
+        "00": 0.5497532291336379
+      },
+      "gated_probabilities": {
+        "++": 0.04727546192159372,
+        "+-": 0.09451020343034684,
+        "+0": 0.04015964773989466,
+        "-+": 0.104585853065211,
+        "--": 0.03719981228672957,
+        "-0": 0.040159647739894666,
+        "0+": 0.045561410618049435,
+        "0-": 0.04050756963821375,
+        "00": 0.5500403935600665
+      }
+    },
+    "a_prime_b_prime": {
+      "setting_A": "a_prime",
+      "setting_B": "b_prime",
+      "q_ab": 0.9559974818330998,
+      "delta_t": 0.15000000000000013,
+      "raw_Eab": 0.4042044095315373,
+      "gated_Eab": 0.4042044095315372,
+      "gated_probability_sum": 1.0,
+      "reclassification": {
+        "split_a": 0.6447558298416107,
+        "split_b": 0.3332429110749392,
+        "split_00": 0.022001259083450075,
+        "asymmetry_score": 0.3185207769027711,
+        "severity_score": 0.04400251816690015,
+        "loss_bias_A": 0.2,
+        "loss_bias_B": 0.16999999999999998
+      },
+      "raw_probabilities": {
+        "++": 0.10939971605853019,
+        "+-": 0.03891204003529373,
+        "+0": 0.03798487426313024,
+        "-+": 0.049451450260040726,
+        "--": 0.09886030583378319,
+        "-0": 0.03798487426313024,
+        "0+": 0.04105466322216703,
+        "0-": 0.036598846930286845,
+        "00": 0.5497532291336379
+      },
+      "gated_probabilities": {
+        "++": 0.104585853065211,
+        "+-": 0.03719981228672957,
+        "+0": 0.040159647739894666,
+        "-+": 0.04727546192159372,
+        "--": 0.09451020343034684,
+        "-0": 0.04015964773989466,
+        "0+": 0.045561410618049435,
+        "0-": 0.04050756963821375,
+        "00": 0.5500403935600665
+      }
+    }
+  },
+  "run": "03_43",
+  "window": "slots4-8",
+  "J_observed": 0.0001,
+  "delta_J": -0.1644791260200324,
+  "abs_delta_J": 0.1644791260200324,
+  "sign_match": false,
+  "params_hash": "0220a18e62ac4021dea991922fbfc5d88028638d01da44bf5e45670e3f573427",
+  "observed_summary_source": "out\\bell_observed_summary.json",
+  "params_source": "out\\bell_locked_params_template_v2.json",
+  "observed_terms": {
+    "N_pp_ab": 0.01,
+    "N_p0_abp": 0.003,
+    "N_0p_apb": 0.0025,
+    "N_pp_apbp": 0.0044
+  }
+}

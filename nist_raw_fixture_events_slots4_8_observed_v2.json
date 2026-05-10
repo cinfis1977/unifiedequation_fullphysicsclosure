@@ -1,0 +1,25 @@
+{
+  "J_observed": 2,
+  "dropped_invalid": 1,
+  "is_real_data": true,
+  "notes": "Built from raw event-table semantics, not detector waveform reconstruction.",
+  "observed_counts_complete": true,
+  "observed_payload_hash": "de3be475c127c6a4f9240b457058d7c86f1969160f662c4d86e848590464c268",
+  "observed_terms": {
+    "N_0p_apb": 1,
+    "N_p0_abp": 1,
+    "N_pp_ab": 5,
+    "N_pp_apbp": 1
+  },
+  "run_id": "03_43",
+  "settings_counts": {
+    "00": 5,
+    "01": 2,
+    "10": 2,
+    "11": 2
+  },
+  "source_label": "raw_event_table_builder_v2",
+  "source_path": "/mnt/data/nist_raw_fixture_events_v1.csv",
+  "trials_valid": 11,
+  "window": "slots4-8"
+}

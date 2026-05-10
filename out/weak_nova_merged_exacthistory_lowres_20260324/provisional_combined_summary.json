@@ -1,0 +1,21 @@
+{
+  "date": "2026-03-24",
+  "density_mode_geo": "non_markovian_raw_operator_exact_history",
+  "density_mode_sm": "gksl",
+  "steps": 6,
+  "true_energy_substeps": 1,
+  "values": {
+    "NOvA_app_FHC_logged_2026_03_23": 0.245337,
+    "NOvA_app_RHC": -0.03649768094274464,
+    "NOvA_dis_FHC": 3.0756630888444647,
+    "NOvA_dis_RHC": 94.59597896179962,
+    "MINOS_dis_FHC": -0.22554209744521359
+  },
+  "derived": {
+    "NOvA_total_provisional": 97.88048136970134,
+    "weak_total_provisional": 97.65493927225613
+  },
+  "honesty_boundary": {
+    "NOvA_app_FHC_source": "logged completed channel result from merged run before timeout, not rerun as standalone artifact in the 2026-03-24 batch"
+  }
+}

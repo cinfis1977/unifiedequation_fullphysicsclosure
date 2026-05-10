@@ -1,0 +1,78 @@
+{
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "operator_count": 2,
+    "object": {
+      "auxiliary_dim": 11,
+      "joint_dim": 33,
+      "collapse_count": 10,
+      "collapse_norm": 0.38357953252894,
+      "h_joint_hermiticity_error": 0.0,
+      "h_interaction_norm": 0.24700749289753418,
+      "covariance_port_scale": 458.2469020470608,
+      "auxiliary_density_trace": 1.0,
+      "auxiliary_density_min_eig": 0.0,
+      "covariance_trace": 209990.22323572857,
+      "covariance_min_eig": 18734.896886634528
+    },
+    "joint_step": {
+      "initial_trace": 1.0,
+      "final_trace_real": 0.9999999999999987,
+      "final_trace_imag": 0.0,
+      "trace_error": 1.3322676295501878e-15,
+      "hermiticity_error": 0.0,
+      "min_joint_eig": -8.821230261528541e-16
+    },
+    "reduced_system": {
+      "trace_real": 0.9999999999999989,
+      "trace_imag": 0.0,
+      "hermiticity_error": 0.0,
+      "min_eig": 1.272330040404276e-14,
+      "diag": [
+        4.44954955694519e-05,
+        0.9999435207137117,
+        1.1983790717723747e-05
+      ]
+    }
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "operator_count": 4,
+    "object": {
+      "auxiliary_dim": 11,
+      "joint_dim": 33,
+      "collapse_count": 10,
+      "collapse_norm": 0.38357953252894,
+      "h_joint_hermiticity_error": 0.0,
+      "h_interaction_norm": 0.27726701957219785,
+      "covariance_port_scale": 458.2469020470608,
+      "auxiliary_density_trace": 1.0,
+      "auxiliary_density_min_eig": 0.0,
+      "covariance_trace": 209990.22323572857,
+      "covariance_min_eig": 18734.896886634528
+    },
+    "joint_step": {
+      "initial_trace": 1.0,
+      "final_trace_real": 0.9999999999999997,
+      "final_trace_imag": 0.0,
+      "trace_error": 3.3306690738754696e-16,
+      "hermiticity_error": 0.0,
+      "min_joint_eig": -1.2334746337325366e-15
+    },
+    "reduced_system": {
+      "trace_real": 0.9999999999999998,
+      "trace_imag": 0.0,
+      "hermiticity_error": 0.0,
+      "min_eig": 4.124985603129753e-06,
+      "diag": [
+        4.45068224193596e-05,
+        0.999937562966602,
+        1.7930210978420274e-05
+      ]
+    }
+  }
+}

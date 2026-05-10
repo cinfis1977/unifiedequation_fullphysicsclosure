@@ -1,0 +1,70 @@
+{
+  "appearance": {
+    "channel": "appearance",
+    "source_flavor": 1,
+    "target_flavor": 0,
+    "operator_count": 2,
+    "summary": {
+      "port_adjoint_residual_norm": 0.0,
+      "covariance_generator_residual_norm": 0.0,
+      "response_history_norm": 1.168625791895613e-05,
+      "bin_identity_residual_norm": 1.1065867875349792e-18,
+      "bin_identity_relative_residual": 9.469128571430884e-14,
+      "correlation_lag0_min_eig": 0.00067913128542608,
+      "correlation_lag0_norm": 0.002500930805402234,
+      "lag_count": 9
+    },
+    "shapes": {
+      "input_modes": [
+        10,
+        2
+      ],
+      "output_modes": [
+        2,
+        10
+      ],
+      "poisson_matrix": [
+        10,
+        10
+      ],
+      "physical_covariance": [
+        10,
+        10
+      ]
+    }
+  },
+  "disappearance": {
+    "channel": "disappearance",
+    "source_flavor": 1,
+    "target_flavor": 1,
+    "operator_count": 4,
+    "summary": {
+      "port_adjoint_residual_norm": 0.0,
+      "covariance_generator_residual_norm": 0.0,
+      "response_history_norm": 1.2669973369115898e-05,
+      "bin_identity_residual_norm": 1.4365806429250604e-18,
+      "bin_identity_relative_residual": 1.1338466159896152e-13,
+      "correlation_lag0_min_eig": 9.393749232428727e-07,
+      "correlation_lag0_norm": 0.0026977989147030975,
+      "lag_count": 9
+    },
+    "shapes": {
+      "input_modes": [
+        10,
+        4
+      ],
+      "output_modes": [
+        4,
+        10
+      ],
+      "poisson_matrix": [
+        10,
+        10
+      ],
+      "physical_covariance": [
+        10,
+        10
+      ]
+    }
+  }
+}

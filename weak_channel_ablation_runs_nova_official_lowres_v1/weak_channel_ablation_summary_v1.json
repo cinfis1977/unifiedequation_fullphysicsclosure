@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "pack": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\nova_channels_official_merged_explicit_v1.json",
+    "profile": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\weak_observable_profile_from_pack_v3.json",
+    "runner": "c:\\Dropbox\\projects\\new_master_equation_with_gauga_structure_test_git\\weak_closure_native_pack_runner_v2.py",
+    "steps": 40,
+    "true_energy_substeps": 1,
+    "channels": [
+      "NOvA_dis_FHC",
+      "NOvA_app_FHC",
+      "NOvA_dis_RHC",
+      "NOvA_app_RHC"
+    ]
+  },
+  "results": [
+    {
+      "variant": "baseline",
+      "total_dchi2": -2.199,
+      "channels": {
+        "NOvA_app_FHC": -0.607,
+        "NOvA_app_RHC": -0.178,
+        "NOvA_dis_FHC": -0.925,
+        "NOvA_dis_RHC": -0.489
+      },
+      "target_channels": {
+        "NOvA_dis_FHC": -0.925,
+        "NOvA_app_FHC": -0.607,
+        "NOvA_dis_RHC": -0.489,
+        "NOvA_app_RHC": -0.178
+      },
+      "delta_vs_baseline": {
+        "NOvA_app_FHC": 0.0,
+        "NOvA_app_RHC": 0.0,
+        "NOvA_dis_FHC": 0.0,
+        "NOvA_dis_RHC": 0.0
+      },
+      "target_delta_vs_baseline": {
+        "NOvA_dis_FHC": 0.0,
+        "NOvA_app_FHC": 0.0,
+        "NOvA_dis_RHC": 0.0,
+        "NOvA_app_RHC": 0.0
+      }
+    },
+    {
+      "variant": "no_delta",
+      "total_dchi2": -0.107,
+      "channels": {
+        "NOvA_app_FHC": 0.046,
+        "NOvA_app_RHC": -0.091,
+        "NOvA_dis_FHC": 0.046,
+        "NOvA_dis_RHC": -0.108
+      },
+      "target_channels": {
+        "NOvA_dis_FHC": 0.046,
+        "NOvA_app_FHC": 0.046,
+        "NOvA_dis_RHC": -0.108,
+        "NOvA_app_RHC": -0.091
+      },
+      "delta_vs_baseline": {
+        "NOvA_app_FHC": 0.653,
+        "NOvA_app_RHC": 0.087,
+        "NOvA_dis_FHC": 0.9710000000000001,
+        "NOvA_dis_RHC": 0.381
+      },
+      "target_delta_vs_baseline": {
+        "NOvA_dis_FHC": 0.9710000000000001,
+        "NOvA_app_FHC": 0.653,
+        "NOvA_dis_RHC": 0.381,
+        "NOvA_app_RHC": 0.087
+      }
+    },
+    {
+      "variant": "no_omega",
+      "total_dchi2": -2.189,
+      "channels": {
+        "NOvA_app_FHC": -0.598,
+        "NOvA_app_RHC": -0.177,
+        "NOvA_dis_FHC": -0.924,
+        "NOvA_dis_RHC": -0.491
+      },
+      "target_channels": {
+        "NOvA_dis_FHC": -0.924,
+        "NOvA_app_FHC": -0.598,
+        "NOvA_dis_RHC": -0.491,
+        "NOvA_app_RHC": -0.177
+      },
+      "delta_vs_baseline": {
+        "NOvA_app_FHC": 0.009000000000000008,
+        "NOvA_app_RHC": 0.0010000000000000009,
+        "NOvA_dis_FHC": 0.0010000000000000009,
+        "NOvA_dis_RHC": -0.0020000000000000018
+      },
+      "target_delta_vs_baseline": {
+        "NOvA_dis_FHC": 0.0010000000000000009,
+        "NOvA_app_FHC": 0.009000000000000008,
+        "NOvA_dis_RHC": -0.0020000000000000018,
+        "NOvA_app_RHC": 0.0010000000000000009
+      }
+    },
+    {
+      "variant": "no_gate",
+      "total_dchi2": -2.338,
+      "channels": {
+        "NOvA_app_FHC": -0.674,
+        "NOvA_app_RHC": -0.09,
+        "NOvA_dis_FHC": -1.14,
+        "NOvA_dis_RHC": -0.434
+      },
+      "target_channels": {
+        "NOvA_dis_FHC": -1.14,
+        "NOvA_app_FHC": -0.674,
+        "NOvA_dis_RHC": -0.434,
+        "NOvA_app_RHC": -0.09
+      },
+      "delta_vs_baseline": {
+        "NOvA_app_FHC": -0.06700000000000006,
+        "NOvA_app_RHC": 0.088,
+        "NOvA_dis_FHC": -0.21499999999999986,
+        "NOvA_dis_RHC": 0.05499999999999999
+      },
+      "target_delta_vs_baseline": {
+        "NOvA_dis_FHC": -0.21499999999999986,
+        "NOvA_app_FHC": -0.06700000000000006,
+        "NOvA_dis_RHC": 0.05499999999999999,
+        "NOvA_app_RHC": 0.088
+      }
+    },
+    {
+      "variant": "all_off",
+      "total_dchi2": 0.0,
+      "channels": {
+        "NOvA_app_FHC": 0.0,
+        "NOvA_app_RHC": 0.0,
+        "NOvA_dis_FHC": 0.0,
+        "NOvA_dis_RHC": 0.0
+      },
+      "target_channels": {
+        "NOvA_dis_FHC": 0.0,
+        "NOvA_app_FHC": 0.0,
+        "NOvA_dis_RHC": 0.0,
+        "NOvA_app_RHC": 0.0
+      },
+      "delta_vs_baseline": {
+        "NOvA_app_FHC": 0.607,
+        "NOvA_app_RHC": 0.178,
+        "NOvA_dis_FHC": 0.925,
+        "NOvA_dis_RHC": 0.489
+      },
+      "target_delta_vs_baseline": {
+        "NOvA_dis_FHC": 0.925,
+        "NOvA_app_FHC": 0.607,
+        "NOvA_dis_RHC": 0.489,
+        "NOvA_app_RHC": 0.178
+      }
+    }
+  ]
+}

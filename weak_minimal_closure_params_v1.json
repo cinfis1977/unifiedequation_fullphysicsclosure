@@ -1,0 +1,250 @@
+{
+  "schema_version": "weak_minimal_closure_params_v1",
+  "status": "locked_template_not_fitted",
+  "sector": "weak",
+  "closure_mode": "minimal_full_closure",
+  "description": "Physics-first parameter template for the new weak minimal full-closure runner path. This is a transparent, auditable template. It is not a fitted result and does not replace the paper-canonical weak path.",
+  "references": {
+    "paper_canonical_path": {
+      "scorer": "score_nova_minos_t2k_penalty.py",
+      "runner": "nova_mastereq_forward_kernel_BREATH_THREAD_v2.py"
+    },
+    "new_runner_target": "weak_minimal_full_closure"
+  },
+  "contracts": {
+    "density_matrix_dimension": 3,
+    "minimal_core_only": true,
+    "forbid_scalar_legacy_shortcut": true,
+    "forbid_cp_odd_into_dephasing": true,
+    "forbid_gate_as_standalone_noise": true,
+    "forbid_bubble_in_minimal_core": true,
+    "forbid_junction_as_primary_weak_source": true,
+    "forbid_incoherent_hop_channels_in_minimal_core": true,
+    "forbid_sink_state_in_minimal_core": true
+  },
+  "observables": {
+    "required": [
+      "Delta_alpha",
+      "Omega_even_alpha",
+      "Omega_odd_ab",
+      "Lambda_alpha",
+      "DeltaLambda_ab",
+      "Phi_gate_ab",
+      "R_Delta_ab",
+      "R_Lambda_ab",
+      "A_ab"
+    ],
+    "alpha_labels": [
+      "e",
+      "mu",
+      "tau"
+    ],
+    "pair_labels": [
+      "e_mu",
+      "e_tau",
+      "mu_tau"
+    ]
+  },
+  "coefficients": {
+    "diagonal": {
+      "a_Delta": {
+        "family": "constant",
+        "value": 1.0,
+        "units": "arb",
+        "auditable": true
+      },
+      "a_Omega": {
+        "family": "constant",
+        "value": 1.0,
+        "units": "arb",
+        "auditable": true
+      },
+      "a_Lambda": {
+        "family": "constant",
+        "value": 1.0,
+        "units": "arb",
+        "auditable": true
+      }
+    },
+    "off_diagonal_magnitude": {
+      "b_Delta": {
+        "family": "constant",
+        "value": 1.0,
+        "units": "arb",
+        "auditable": true
+      },
+      "b_Lambda": {
+        "family": "constant",
+        "value": 1.0,
+        "units": "arb",
+        "auditable": true
+      }
+    },
+    "off_diagonal_phase": {
+      "phi0": {
+        "e_mu": 0.0,
+        "e_tau": 0.0,
+        "mu_tau": 0.0,
+        "units": "rad",
+        "auditable": true
+      },
+      "c_Omega": {
+        "family": "constant",
+        "value": 1.0,
+        "units": "arb",
+        "auditable": true
+      },
+      "c_lock": {
+        "family": "constant",
+        "value": 1.0,
+        "units": "arb",
+        "auditable": true
+      },
+      "c_TT2": {
+        "family": "constant",
+        "value": 1.0,
+        "units": "arb",
+        "auditable": true
+      }
+    }
+  },
+  "observable_to_hgeo_map": {
+    "epsilon_alpha": "a_Delta*Delta_alpha + a_Omega*Omega_even_alpha + a_Lambda*Lambda_alpha",
+    "J_ab": "b_Delta*R_Delta_ab + b_Lambda*R_Lambda_ab",
+    "Phi_ab": "phi0_ab + c_Omega*Omega_odd_ab + c_lock*DeltaLambda_ab + c_TT2*Phi_gate_ab",
+    "Xi_ab": "J_ab * exp(i * Phi_ab)",
+    "trace_removed_before_propagation": true
+  },
+  "moving_basis_connection": {
+    "enabled": true,
+    "required": true,
+    "symbol": "A_ab",
+    "include_in_total_hamiltonian_as": "H_total = H_vac + H_mat + H_geo_min - A"
+  },
+  "dephasing": {
+    "enabled": true,
+    "minimal_core_only": true,
+    "operators": [
+      "lambda_3",
+      "lambda_8"
+    ],
+    "gamma_3": {
+      "family": "variance_derived",
+      "sources": [
+        "Var_Delta",
+        "Var_Lambda"
+      ],
+      "formula_template": "gamma3 = g3_Delta*Var_Delta + g3_Lambda*Var_Lambda",
+      "g3_Delta": 1.0,
+      "g3_Lambda": 1.0,
+      "nonnegative": true
+    },
+    "gamma_8": {
+      "family": "variance_derived",
+      "sources": [
+        "Var_Delta",
+        "Var_Lambda"
+      ],
+      "formula_template": "gamma8 = g8_Delta*Var_Delta + g8_Lambda*Var_Lambda",
+      "g8_Delta": 1.0,
+      "g8_Lambda": 1.0,
+      "nonnegative": true
+    }
+  },
+  "standard_oscillation_inputs": {
+    "source_policy": "use_external_pack_or_runner_inputs",
+    "pmns": {
+      "theta12_rad": null,
+      "theta13_rad": null,
+      "theta23_rad": null,
+      "delta_cp_rad": null,
+      "note": "Leave null here if standard oscillation parameters are injected by the scorer/pack layer."
+    },
+    "mass_splittings_eV2": {
+      "dm21": null,
+      "dm31": null,
+      "ordering": null
+    },
+    "matter_profile": {
+      "mode": "external_or_callable",
+      "Ve_profile": null
+    },
+    "baseline_km": null,
+    "energy_grid_GeV": null
+  },
+  "solver": {
+    "integrator": "RK4",
+    "step_policy": {
+      "mode": "fixed_or_pack_driven",
+      "n_steps": 2000,
+      "min_steps": 200,
+      "max_steps": 20000
+    },
+    "enforce_hermiticity_every_step": true,
+    "enforce_trace_one_every_step": true,
+    "positivity_audit": true,
+    "negative_eigenvalue_tolerance": 1e-10,
+    "trace_tolerance": 1e-10,
+    "hermiticity_tolerance": 1e-10
+  },
+  "mechanism_switches": {
+    "disable_delta": false,
+    "disable_omega": false,
+    "disable_lambda": false,
+    "disable_gate": false,
+    "disable_A": false,
+    "disable_dephasing": false
+  },
+  "stages": [
+    "load_experiment_inputs",
+    "build_weak_observables",
+    "build_H_geo_min",
+    "build_gamma3_gamma8",
+    "propagate_density_matrix",
+    "extract_probabilities",
+    "score_against_pack"
+  ],
+  "required_outputs": {
+    "weak_obs_profile_csv": "weak_obs_profile.csv",
+    "weak_Hgeo_profile_json": "weak_Hgeo_profile.json",
+    "weak_A_profile_json": "weak_A_profile.json",
+    "weak_gamma_profile_csv": "weak_gamma_profile.csv",
+    "weak_rho_checkpoints_json": "weak_rho_checkpoints.json",
+    "weak_probabilities_csv": "weak_probabilities.csv",
+    "weak_mechanism_flags_json": "weak_mechanism_flags.json",
+    "weak_run_summary_json": "weak_run_summary.json"
+  },
+  "acceptance_criteria": {
+    "emit_observables_explicitly": true,
+    "build_Hgeo_only_from_locked_observables": true,
+    "derive_gamma_from_variances": true,
+    "rho_stays_hermitian": true,
+    "rho_stays_trace_one": true,
+    "flag_positivity_violations": true,
+    "ablation_switches_change_intermediates": true,
+    "no_score_before_density_propagation": true
+  },
+  "extension_modes": {
+    "bubble_memory": {
+      "enabled": false,
+      "note": "Out of minimal core. May later contribute to coherent renormalization and/or extra dephasing."
+    },
+    "junction_mismatch": {
+      "enabled": false,
+      "note": "Out of minimal core. Cannot be the primary weak source."
+    },
+    "incoherent_hops": {
+      "enabled": false,
+      "note": "Out of minimal core. Reserved for unresolved rerouting studies."
+    },
+    "sink_state": {
+      "enabled": false,
+      "note": "Out of minimal 3x3 core. Required only for explicit active-sector loss modeling."
+    }
+  },
+  "notes": [
+    "This file is a transparent template, not a tuned or fitted weak result.",
+    "The new physics-first weak path must remain distinct from the paper-canonical weak performance path.",
+    "All minimal-core coefficients are visible by design so that hidden effective shortcuts are harder to reintroduce."
+  ]
+}

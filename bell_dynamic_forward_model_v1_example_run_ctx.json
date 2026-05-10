@@ -1,0 +1,14 @@
+{
+  "run_id": "03_43",
+  "window": "slots4-8",
+  "settings_counts": {
+    "00": 100000,
+    "01": 100000,
+    "10": 100000,
+    "11": 100000
+  },
+  "gap_metadata": {
+    "gap_center": 0.0,
+    "gap_spread": 0.0
+  }
+}
